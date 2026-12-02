@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-11-27T01:52:18.601289",
+  "last_update": "2026-12-02T12:46:26.596621",
   "records": {
     "http://www.caac.gov.cn/XXGK/XXGK/ZCJD/202512/t20251217_229434.html": {
       "relative_path": "regulation/解读丨《正常类旋翼航空器适航规定》.txt",
@@ -7064,6 +7064,22 @@
     "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202611/t20261126_232133.html": {
       "relative_path": "other/民航专业工程招标投标领域违法违规典型案例通报（第四批）.txt",
       "updated_at": "2026-11-27T01:52:18.600999"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/t20261202_232157.html": {
+      "relative_path": "other/关于中航空港场道工程技术有限公司等2家企业民航专业工程资质动态核查整改材料的公示.pdf",
+      "updated_at": "2026-12-02T12:46:15.236121"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/P020261202377850672933.pdf": {
+      "relative_path": "other/企业资质核查整改材料自查表.pdf.pdf",
+      "updated_at": "2026-12-02T12:46:17.633742"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232154.html": {
+      "relative_path": "regulation/CCAR-45-R4交通运输部关于修改《民用航空器国籍登记规定》的决定.txt",
+      "updated_at": "2026-12-02T12:46:21.743007"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html": {
+      "relative_path": "regulation/CCAR-21-R6交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定.txt",
+      "updated_at": "2026-12-02T12:46:26.596600"
     }
   }
 }

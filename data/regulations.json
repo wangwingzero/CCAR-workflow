@@ -1,7 +1,33 @@
 {
-  "last_check": "2026-12-01T04:27:39.263718",
+  "last_check": "2026-12-02T12:46:36.659933",
   "documents": {
     "9": [
+      {
+        "title": "关于中航空港场道工程技术有限公司等2家企业民航专业工程资质动态核查整改材料的公示",
+        "url": "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/t20261202_232157.html",
+        "category": "通知公告",
+        "category_id": "9",
+        "doc_number": "",
+        "office_unit": "",
+        "sign_date": "",
+        "publish_date": "2026-12-02",
+        "validity": "",
+        "pdf_url": "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/P020261202377850672933.pdf",
+        "has_pdf": true
+      },
+      {
+        "title": "企业资质核查整改材料自查表.pdf",
+        "url": "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/P020261202377850672933.pdf",
+        "category": "通知公告",
+        "category_id": "9",
+        "doc_number": "",
+        "office_unit": "",
+        "sign_date": "",
+        "publish_date": "2026-12-02",
+        "validity": "",
+        "pdf_url": "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/P020261202377850672933.pdf",
+        "has_pdf": true
+      },
       {
         "title": "民航专业工程招标投标领域违法违规典型案例通报（第四批）",
         "url": "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202611/t20261126_232133.html",
@@ -8837,6 +8863,32 @@
       }
     ],
     "13": [
+      {
+        "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+        "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232154.html",
+        "category": "民航规章",
+        "category_id": "13",
+        "doc_number": "CCAR-45-R4",
+        "office_unit": "政策法规司",
+        "sign_date": "",
+        "publish_date": "2026-12-01",
+        "validity": "有效",
+        "pdf_url": "",
+        "has_pdf": false
+      },
+      {
+        "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+        "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html",
+        "category": "民航规章",
+        "category_id": "13",
+        "doc_number": "CCAR-21-R6",
+        "office_unit": "政策法规司",
+        "sign_date": "",
+        "publish_date": "2026-12-01",
+        "validity": "有效",
+        "pdf_url": "",
+        "has_pdf": false
+      },
       {
         "title": "交通运输部关于修改〈运输机场专业工程建设质量和安全生产监督管理规定〉的决定",
         "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202611/t20261124_232124.html",
@@ -22204,6 +22256,28 @@
     "27": []
   },
   "regulations": [
+    {
+      "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+      "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232154.html",
+      "validity": "有效",
+      "doc_number": "CCAR-45-R4",
+      "office_unit": "政策法规司",
+      "doc_type": "regulation",
+      "sign_date": "",
+      "publish_date": "2026-12-01",
+      "pdf_url": ""
+    },
+    {
+      "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+      "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html",
+      "validity": "有效",
+      "doc_number": "CCAR-21-R6",
+      "office_unit": "政策法规司",
+      "doc_type": "regulation",
+      "sign_date": "",
+      "publish_date": "2026-12-01",
+      "pdf_url": ""
+    },
     {
       "title": "交通运输部关于修改〈运输机场专业工程建设质量和安全生产监督管理规定〉的决定",
       "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202611/t20261124_232124.html",
