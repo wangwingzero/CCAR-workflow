@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-02T12:46:26.596621",
+  "last_update": "2026-12-03T17:16:26.144683",
   "records": {
     "http://www.caac.gov.cn/XXGK/XXGK/ZCJD/202512/t20251217_229434.html": {
       "relative_path": "regulation/解读丨《正常类旋翼航空器适航规定》.txt",
@@ -7080,6 +7080,14 @@
     "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html": {
       "relative_path": "regulation/CCAR-21-R6交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定.txt",
       "updated_at": "2026-12-02T12:46:26.596600"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/ZCFB/202612/P020261203324412033353.pdf": {
+      "relative_path": "other/民航局关于运输机场空飘物防治的指导意见.pdf.pdf",
+      "updated_at": "2026-12-03T17:16:20.228657"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202611/t20261124_232123.html": {
+      "relative_path": "regulation/CCAR-398-R2交通运输部关于修改《民用航空安全管理规定》的决定.txt",
+      "updated_at": "2026-12-03T17:16:26.144662"
     }
   }
 }

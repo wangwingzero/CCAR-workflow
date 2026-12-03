@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-02T12:46:36.659933",
+  "last_check": "2026-12-03T17:16:33.396059",
   "documents": {
     "9": [
       {
@@ -13,7 +13,7 @@
         "publish_date": "2026-12-02",
         "validity": "",
         "pdf_url": "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/P020261202377850672933.pdf",
-        "has_pdf": true
+        "has_pdf": false
       },
       {
         "title": "企业资质核查整改材料自查表.pdf",
@@ -3384,6 +3384,19 @@
       }
     ],
     "10": [
+      {
+        "title": "民航局关于运输机场空飘物防治的指导意见.pdf",
+        "url": "http://www.caac.gov.cn/XXGK/XXGK/ZCFB/202612/P020261203324412033353.pdf",
+        "category": "政策发布",
+        "category_id": "10",
+        "doc_number": "",
+        "office_unit": "",
+        "sign_date": "",
+        "publish_date": "2026-12-03",
+        "validity": "",
+        "pdf_url": "http://www.caac.gov.cn/XXGK/XXGK/ZCFB/202612/P020261203324412033353.pdf",
+        "has_pdf": true
+      },
       {
         "title": "解读｜《中国民航局关于为国际航空碳抵消和减排机制的公平有效实施作出贡献》",
         "url": "http://www.caac.gov.cn/XXGK/XXGK/ZCFBJD/202611/t20261123_232121.html",
@@ -8890,7 +8903,7 @@
         "has_pdf": false
       },
       {
-        "title": "交通运输部关于修改〈运输机场专业工程建设质量和安全生产监督管理规定〉的决定",
+        "title": "交通运输部关于修改《运输机场专业工程建设质量和安全生产监督管理规定》的决定",
         "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202611/t20261124_232124.html",
         "category": "民航规章",
         "category_id": "13",
@@ -8898,6 +8911,19 @@
         "office_unit": "政策法规司",
         "sign_date": "",
         "publish_date": "2026-11-24",
+        "validity": "有效",
+        "pdf_url": "",
+        "has_pdf": false
+      },
+      {
+        "title": "交通运输部关于修改《民用航空安全管理规定》的决定",
+        "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202611/t20261124_232123.html",
+        "category": "民航规章",
+        "category_id": "13",
+        "doc_number": "CCAR-398-R2",
+        "office_unit": "政策法规司",
+        "sign_date": "",
+        "publish_date": "2026-11-03",
         "validity": "有效",
         "pdf_url": "",
         "has_pdf": false
@@ -22279,7 +22305,7 @@
       "pdf_url": ""
     },
     {
-      "title": "交通运输部关于修改〈运输机场专业工程建设质量和安全生产监督管理规定〉的决定",
+      "title": "交通运输部关于修改《运输机场专业工程建设质量和安全生产监督管理规定》的决定",
       "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202611/t20261124_232124.html",
       "validity": "有效",
       "doc_number": "CCAR165",
@@ -22287,6 +22313,17 @@
       "doc_type": "regulation",
       "sign_date": "",
       "publish_date": "2026-11-24",
+      "pdf_url": ""
+    },
+    {
+      "title": "交通运输部关于修改《民用航空安全管理规定》的决定",
+      "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202611/t20261124_232123.html",
+      "validity": "有效",
+      "doc_number": "CCAR-398-R2",
+      "office_unit": "政策法规司",
+      "doc_type": "regulation",
+      "sign_date": "",
+      "publish_date": "2026-11-03",
       "pdf_url": ""
     },
     {
