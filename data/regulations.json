@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-08T04:57:29.391065",
+  "last_check": "2026-12-09T03:42:04.216843",
   "documents": {
     "9": [
       {
@@ -8877,11 +8877,11 @@
     ],
     "13": [
       {
-        "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
-        "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232154.html",
+        "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+        "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html",
         "category": "民航规章",
         "category_id": "13",
-        "doc_number": "CCAR-45-R4",
+        "doc_number": "CCAR-21-R6",
         "office_unit": "政策法规司",
         "sign_date": "",
         "publish_date": "2026-12-01",
@@ -8890,11 +8890,11 @@
         "has_pdf": false
       },
       {
-        "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
-        "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html",
+        "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+        "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232154.html",
         "category": "民航规章",
         "category_id": "13",
-        "doc_number": "CCAR-21-R6",
+        "doc_number": "CCAR-45-R4",
         "office_unit": "政策法规司",
         "sign_date": "",
         "publish_date": "2026-12-01",
@@ -22283,10 +22283,10 @@
   },
   "regulations": [
     {
-      "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
-      "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232154.html",
+      "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+      "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html",
       "validity": "有效",
-      "doc_number": "CCAR-45-R4",
+      "doc_number": "CCAR-21-R6",
       "office_unit": "政策法规司",
       "doc_type": "regulation",
       "sign_date": "",
@@ -22294,10 +22294,10 @@
       "pdf_url": ""
     },
     {
-      "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
-      "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html",
+      "title": "交通运输部关于修改《民用航空器国籍登记规定》的决定",
+      "url": "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232154.html",
       "validity": "有效",
-      "doc_number": "CCAR-21-R6",
+      "doc_number": "CCAR-45-R4",
       "office_unit": "政策法规司",
       "doc_type": "regulation",
       "sign_date": "",

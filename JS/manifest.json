@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "CAAC",
-  "lastUpdated": "2026-12-07T20:57:29Z",
+  "lastUpdated": "2026-12-08T19:42:04Z",
   "basePath": "data/v1",
   "files": {
     "regulation": {
@@ -9,7 +9,7 @@
       "filename": "regulation.json",
       "path": "data/v1/regulation.json",
       "count": 315,
-      "sha256": "2c24db57261730257f0c7e16f96d792449ccc7f5d610d551a1ebb6120fde5aef"
+      "sha256": "5fe6f10c3c605f743cee9107a99e2594aa4059dc90f034ff9918b35a3ad2880d"
     },
     "normative": {
       "label": "规范性文件",
