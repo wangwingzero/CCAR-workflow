@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-03T17:16:26.144683",
+  "last_update": "2026-12-10T06:38:50.672898",
   "records": {
     "http://www.caac.gov.cn/XXGK/XXGK/ZCJD/202512/t20251217_229434.html": {
       "relative_path": "regulation/解读丨《正常类旋翼航空器适航规定》.txt",
@@ -7088,6 +7088,10 @@
     "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202611/t20261124_232123.html": {
       "relative_path": "regulation/CCAR-398-R2交通运输部关于修改《民用航空安全管理规定》的决定.txt",
       "updated_at": "2026-12-03T17:16:26.144662"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/t20261209_232193.html": {
+      "relative_path": "other/关于追加云南建投第五建设有限公司等2家企业进行资质核查的通知.txt",
+      "updated_at": "2026-12-10T06:38:50.672873"
     }
   }
 }
