@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-10T06:38:50.672898",
+  "last_update": "2026-12-17T22:34:32.478800",
   "records": {
     "http://www.caac.gov.cn/XXGK/XXGK/ZCJD/202512/t20251217_229434.html": {
       "relative_path": "regulation/解读丨《正常类旋翼航空器适航规定》.txt",
@@ -7092,6 +7092,22 @@
     "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/t20261209_232193.html": {
       "relative_path": "other/关于追加云南建投第五建设有限公司等2家企业进行资质核查的通知.txt",
       "updated_at": "2026-12-10T06:38:50.672873"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/P020261217442095859101.pdf": {
+      "relative_path": "other/2026年第十批民航专业工程建设企业资质申报表 .pdf.pdf",
+      "updated_at": "2026-12-17T22:34:00.185871"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/t20261217_232217.html": {
+      "relative_path": "other/关于2026年第十批民航专业工程建设企业资质申报材料的公示.pdf",
+      "updated_at": "2026-12-17T22:34:15.530154"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/t20261217_232218.html": {
+      "relative_path": "other/关于沈阳汇通智联电子工程设计安装有限公司等2家企业民航专业工程资质动态核查追加材料的公示.pdf",
+      "updated_at": "2026-12-17T22:34:28.654872"
+    },
+    "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202612/P020261217443551391553.pdf": {
+      "relative_path": "other/追加企业资质核查材料自查表 .pdf.pdf",
+      "updated_at": "2026-12-17T22:34:32.478782"
     }
   }
 }
