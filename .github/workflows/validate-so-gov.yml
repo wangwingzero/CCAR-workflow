@@ -49,11 +49,23 @@ jobs:
           uv run python - <<'PY'
           from src.search_api import classify_url, UNCLASSIFIED
           cases = [
+              # 旧版 /XXGK/XXGK/ 路径
               ("http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202604/t20260410_230516.html", "13"),
               ("http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260921_231759.html", "14"),
               ("http://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202610/P020261015625910595786.pdf", "15"),
               ("http://www.caac.gov.cn/XXGK/XXGK/TZTG/202601/t20260101_1.html", "9"),
               ("http://www.caac.gov.cn/local/XNGLJ/XN_XXGK/XN_AQGL/202610/t20261023_231932.html", UNCLASSIFIED),
+              # 新版 /xxgk/fdzdgknr/ 路径
+              ("https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_1.html", "13"),
+              ("https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_1.html", "14"),
+              ("https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_1.html", "15"),
+              ("https://www.caac.gov.cn/xxgk/fdzdgknr/tzgg/art/2026/art_1.html", "9"),
+              ("https://www.caac.gov.cn/xxgk/fdzdgknr/gathz/art/2026/art_1.html", "17"),
+              ("https://www.caac.gov.cn/xxgk/fdzdgknr/jytadf/art/2026/art_1.html", "28"),
+              ("https://www.caac.gov.cn/xxgk/fdzdgknr/flfg/fl/art/2026/art_1.html", "47"),
+              # 索引页与地区管理局子域名应返回 UNCLASSIFIED
+              ("https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/index.html", UNCLASSIFIED),
+              ("https://xn.caac.gov.cn/xxgk/zfxxgknr/aqgl/art/2026/art_1.html", UNCLASSIFIED),
           ]
           bad = 0
           for url, want in cases:
@@ -61,9 +73,89 @@ jobs:
               ok = "OK " if got == want else "FAIL"
               if got != want:
                   bad += 1
-              print(f"  {ok} {got:>3} (want {want:>3}) {url[:80]}")
+              print(f"  {ok} {got:>3} (want {want:>3}) {url[:90]}")
           print("unit check", "PASSED" if bad == 0 else f"FAILED ({bad})")
           raise SystemExit(1 if bad else 0)
+          PY
+
+      - name: Live smoke test - jpaas list API
+        env:
+          DAYS: ${{ env.VALIDATE_DAYS }}
+        run: |
+          uv run python - <<'PY'
+          import json, os, sys, time, traceback
+          import httpx
+          from src.jpaas_api import JpaasListFetcher
+
+          days = max(int(os.environ.get("DAYS", "3")), 30)
+          print(f"jpaas smoke window days = {days}")
+
+          def raw_probe():
+              try:
+                  from src import jpaas_api
+                  url = getattr(
+                      jpaas_api,
+                      "JPAAS_UNIT_URL",
+                      "https://www.caac.gov.cn/api-gateway/jpaas-publish-server/front/page/build/unit",
+                  )
+                  base_params = dict(getattr(jpaas_api, "JPAAS_BASE_PARAMS", {}))
+                  params = {
+                      **base_params,
+                      "tagId": "组配分类list",
+                      "paramJson": json.dumps(
+                          JpaasListFetcher._combination_param("6", 1, 5),
+                          ensure_ascii=False,
+                      ),
+                  }
+                  r = httpx.get(
+                      url,
+                      params=params,
+                      headers={
+                          "Referer": "https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/index.html",
+                          "User-Agent": "Mozilla/5.0 Chrome/120.0",
+                      },
+                      timeout=25,
+                  )
+                  print("RAW jpaas status:", r.status_code)
+                  print("RAW jpaas headers:", {k: r.headers.get(k) for k in ("content-type", "server", "via") if r.headers.get(k)})
+                  print("RAW jpaas body[:800]:", r.text[:800])
+              except Exception as probe_exc:
+                  print("RAW jpaas probe failed:", repr(probe_exc))
+
+          targets = [
+              ("13", "民航规章"),
+              ("14", "规范性文件"),
+              ("9", "通知公告"),
+          ]
+          total = 0
+          errors = []
+          with JpaasListFetcher() as fetcher:
+              for cid, name in targets:
+                  t0 = time.monotonic()
+                  try:
+                      items = fetcher.fetch_recent(cid, days=days)
+                  except Exception as exc:
+                      elapsed = time.monotonic() - t0
+                      print(f"\n[{cid}] {name}: ERROR after {elapsed:.2f}s — {exc!r}")
+                      traceback.print_exc()
+                      errors.append((cid, name, exc))
+                      continue
+
+                  elapsed = time.monotonic() - t0
+                  total += len(items)
+                  extra = ""
+                  if cid == "13":
+                      ccar_count = sum(1 for x in items if "CCAR-" in (x.doc_number or "").upper())
+                      extra = f" | contains CCAR-: {ccar_count > 0} ({ccar_count}/{len(items)})"
+                  print(f"\n[{cid}] {name}: {len(items)} items in {elapsed:.2f}s{extra}")
+                  for item in items[:5]:
+                      print(f"  {item.publish_date or '-'} | {item.doc_number or '-'} | {item.title[:50]} | {item.url[:80]}")
+
+          if errors or total == 0:
+              print(f"\njpaas smoke FAILED (errors={len(errors)}, total={total})")
+              raw_probe()
+              sys.exit(1)
+          print(f"\njpaas smoke PASSED (total={total})")
           PY
 
       - name: Live smoke test - search API
@@ -178,44 +270,89 @@ jobs:
           PY
 
       - name: Probe the two missing documents
+        continue-on-error: true
         run: |
           uv run python - <<'PY'
-          """针对召回漏项做定点探测：确认是检索平台没收录，还是我们的归类/去重丢了。"""
-          import httpx, json
-          from urllib.parse import urlencode
+          """温和诊断探测：比对旧 CMS 404 URL 与新版 /xxgk/fdzdgknr/ 命中情况，不因旧 URL 下线导致工作流误红。"""
+          import httpx
           from src.search_api import SEARCH_API, SITE_CODE, REFERER, classify_url
 
-          TARGET = "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202610/t20261009_231819.html"
+          LEGACY_TARGET = "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202610/t20261009_231819.html"
           TARGET_TITLE = "国际航线审批结果公开"
+
+          try:
+              r_old = httpx.get(
+                  LEGACY_TARGET,
+                  headers={"User-Agent": "Mozilla/5.0 Chrome/120.0"},
+                  timeout=15,
+                  follow_redirects=False,
+              )
+              print(f"legacy URL HTTP status: {r_old.status_code} ({LEGACY_TARGET})")
+          except Exception as exc:
+              print(f"legacy URL probe error: {exc!r}")
 
           def q(qt, days=None, tab="all"):
               payload = {"siteCode": SITE_CODE, "tab": tab, "qt": qt, "page": "1", "pageSize": "20"}
               if days:
                   payload["timeOption"] = "1"
                   payload["days"] = str(days)
-              r = httpx.post(SEARCH_API, data=payload, headers={
-                  "Referer": REFERER, "Content-Type": "application/x-www-form-urlencoded",
-                  "User-Agent": "Mozilla/5.0 Chrome/120.0"}, timeout=30)
+              r = httpx.post(
+                  SEARCH_API,
+                  data=payload,
+                  headers={
+                      "Referer": REFERER,
+                      "Content-Type": "application/x-www-form-urlencoded",
+                      "User-Agent": "Mozilla/5.0 Chrome/120.0",
+                  },
+                  timeout=30,
+              )
               return r.json()
 
-          for kw in ("国际航线", "航线审批", "审批结果", "国际航线审批结果公开"):
-              d = q(kw, days=30)
-              docs = d.get("resultDocs") or []
+          def summarize(docs):
               urls = [((x.get("data") or {}).get("url") or "") for x in docs]
-              hit = TARGET in urls
-              print(f"qt={kw:16} hits={d.get('totalHits')} returned={len(docs)} target_found={hit}")
-              if not hit:
-                  for x in docs[:3]:
+              legacy_urls = [u for u in urls if "/xxgk/xxgk/" in u.lower()]
+              new_urls = [u for u in urls if "/xxgk/fdzdgknr/" in u.lower()]
+              title_matches = [
+                  ((x.get("data") or {}).get("url") or "")
+                  for x in docs
+                  if TARGET_TITLE in str((x.get("data") or {}).get("titleO") or "")
+              ]
+              return LEGACY_TARGET in urls, len(legacy_urls), len(new_urls), title_matches
+
+          for kw in ("国际航线", "航线审批", "审批结果", "国际航线审批结果公开"):
+              try:
+                  d = q(kw, days=30)
+              except Exception as exc:
+                  print(f"qt={kw:16} probe error: {exc!r}")
+                  continue
+              docs = d.get("resultDocs") or []
+              exact_old, n_legacy, n_new, title_matches = summarize(docs)
+              print(
+                  f"qt={kw:16} hits={d.get('totalHits')} returned={len(docs)} "
+                  f"exact_legacy={exact_old} legacy_urls={n_legacy} new_urls={n_new}"
+              )
+              for u in title_matches[:3]:
+                  print(f"      title match [{classify_url(u):>2}]: {u[:90]}")
+              if not title_matches:
+                  for x in docs[:2]:
                       dd = x.get("data") or {}
-                      print(f"      sample: {dd.get('docDate')} {str(dd.get('titleO'))[:44]}")
+                      u = str(dd.get("url") or "")
+                      print(f"      sample: {dd.get('docDate')} [{classify_url(u):>2}] {str(dd.get('titleO'))[:40]} | {u[:70]}")
 
-          # 不带时间窗口，看是否被索引
-          d = q("国际航线", days=None)
-          urls = [((x.get("data") or {}).get("url") or "") for x in (d.get("resultDocs") or [])]
-          print(f"\nno time window: hits={d.get('totalHits')} target_found={TARGET in urls}")
+          try:
+              d = q("国际航线", days=None)
+              docs = d.get("resultDocs") or []
+              exact_old, n_legacy, n_new, title_matches = summarize(docs)
+              print(
+                  f"\nno time window: hits={d.get('totalHits')} exact_legacy={exact_old} "
+                  f"legacy_urls={n_legacy} new_urls={n_new}"
+              )
+              for u in title_matches[:5]:
+                  print(f"      title match [{classify_url(u):>2}]: {u[:90]}")
+          except Exception as exc:
+              print(f"\nno time window probe error: {exc!r}")
 
-          # 检查归类
-          print(f"\nclassify_url(TARGET) = {classify_url(TARGET)}  (expected 9)")
+          print(f"\nclassify_url(LEGACY_TARGET) = {classify_url(LEGACY_TARGET)}  (expected 9)")
           PY
 
       - name: Dry-run full pipeline

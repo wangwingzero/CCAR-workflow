@@ -578,5 +578,134 @@ class RepoPathDefaultsTests(unittest.TestCase):
         self.assertEqual(src_main.DATA_DIR, src_main.PROJECT_ROOT / "data")
 
 
+class UrlMigrationIntegrationTests(unittest.TestCase):
+    """Verify main() upgrades legacy URLs in place and update_state keeps them."""
+
+    OLD_URL = "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t20261201_232155.html"
+    NEW_URL = "https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/202612/t20261201_232155.html"
+    PDF_URL = "https://flighttoolbox.hudawang.cn/regulation/CCAR-21-R6.pdf"
+
+    def _prepare_storage(self, tmp: str):
+        from src.storage import Storage, _write_js_data, _write_json_data
+
+        data_dir = Path(tmp) / "data"
+        js_dir = Path(tmp) / "JS"
+        data_dir.mkdir()
+        js_dir.mkdir()
+        storage = Storage(str(data_dir / "regulations.json"))
+        storage.save(StorageState(
+            last_check="2026-12-01T00:00:00",
+            documents={
+                "13": [{
+                    "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+                    "url": self.OLD_URL,
+                    "category": "民航规章",
+                    "category_id": "13",
+                    "doc_number": "CCAR-21-R6",
+                    "validity": "有效",
+                    "office_unit": "政策法规司",
+                    "pdf_url": self.PDF_URL,
+                }],
+            },
+        ))
+        storage.save_download_index({
+            self.OLD_URL: {"relative_path": "regulation/CCAR-21-R6.pdf", "updated_at": "2026-12-01"},
+        })
+        js_rows = [{
+            "title": "交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+            "url": self.OLD_URL,
+            "doc_type": "CCAR规章",
+            "validity": "有效",
+            "doc_number": "CCAR-21-R6",
+            "office_unit": "政策法规司",
+            "pdf_url": self.PDF_URL,
+        }]
+        _write_js_data(js_dir / "regulation.js", js_rows, "regulationData")
+        _write_json_data(js_dir / "regulation.json", js_rows)
+        return data_dir, js_dir, storage
+
+    def test_main_migrates_legacy_url_without_rollback_or_notification(self):
+        from src.storage import Storage
+
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir, js_dir, _ = self._prepare_storage(tmp)
+            crawled_doc = Document(
+                title="交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+                url=self.NEW_URL,
+                category="民航规章",
+                category_id="13",
+                doc_number="CCAR-21-R6",
+                validity="有效",
+                office_unit="政策法规司",
+            )
+            crawler = mock.MagicMock()
+            crawler.__enter__.return_value = crawler
+            crawler.__exit__.return_value = False
+            crawler.fetch_all_categories.return_value = {"13": [crawled_doc]}
+            crawler.enrich_documents_with_detail_metadata.return_value = 0
+
+            notifier = _FakeNotifier()
+            notifier.sent = None
+
+            with mock.patch.object(src_main, "DATA_DIR", data_dir), \
+                 mock.patch.object(src_main, "JS_DIR", js_dir), \
+                 mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                 mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                 mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                 mock.patch("sys.argv", ["main", "--notify", "0", "--no-download"]), \
+                 mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                exit_code = src_main.main()
+
+            self.assertEqual(0, exit_code)
+            self.assertIsNone(notifier.sent)
+
+            reloaded = Storage(str(data_dir / "regulations.json")).load()
+            urls = [row["url"] for row in reloaded.documents["13"]]
+            self.assertEqual([self.NEW_URL], urls)
+            self.assertEqual(self.PDF_URL, reloaded.documents["13"][0]["pdf_url"])
+
+            js_rows = json.loads((js_dir / "regulation.json").read_text(encoding="utf-8"))
+            self.assertEqual([self.NEW_URL], [row["url"] for row in js_rows])
+            self.assertEqual(self.PDF_URL, js_rows[0]["pdf_url"])
+
+            dl = Storage(str(data_dir / "regulations.json")).load_download_index()
+            self.assertEqual([self.NEW_URL], list(dl))
+
+    def test_main_dry_run_does_not_apply_url_migration(self):
+        from src.storage import Storage
+
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir, js_dir, _ = self._prepare_storage(tmp)
+            crawled_doc = Document(
+                title="交通运输部关于修改《民用航空产品和零部件合格审定规定》的决定",
+                url=self.NEW_URL,
+                category="民航规章",
+                category_id="13",
+                doc_number="CCAR-21-R6",
+                validity="有效",
+                office_unit="政策法规司",
+            )
+            crawler = mock.MagicMock()
+            crawler.__enter__.return_value = crawler
+            crawler.__exit__.return_value = False
+            crawler.fetch_all_categories.return_value = {"13": [crawled_doc]}
+            crawler.enrich_documents_with_detail_metadata.return_value = 0
+
+            with mock.patch.object(src_main, "DATA_DIR", data_dir), \
+                 mock.patch.object(src_main, "JS_DIR", js_dir), \
+                 mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                 mock.patch.object(src_main, "Notifier", lambda: _FakeNotifier()), \
+                 mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                 mock.patch("sys.argv", ["main", "--notify", "0", "--dry-run"]), \
+                 mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                exit_code = src_main.main()
+
+            self.assertEqual(0, exit_code)
+            reloaded = Storage(str(data_dir / "regulations.json")).load()
+            self.assertEqual([self.OLD_URL], [row["url"] for row in reloaded.documents["13"]])
+            js_rows = json.loads((js_dir / "regulation.json").read_text(encoding="utf-8"))
+            self.assertEqual([self.OLD_URL], [row["url"] for row in js_rows])
+
+
 if __name__ == "__main__":
     unittest.main()

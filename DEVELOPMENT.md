@@ -13,7 +13,7 @@ server, notifies subscribers, and commits the new state back to the repo.
 - Python 3.12+ (CI uses 3.12; `requires-python = ">=3.12"`)
 - `uv` for dependency and Python management (`uv.lock` is committed)
 - Patchright (anti-detection Playwright) for WAF-protected pages
-- `httpx` for the so-gov search API and R2 Worker
+- `httpx` for the jpaas list API, so-gov search API, and R2 Worker
 - `BeautifulSoup` + `lxml` for detail-page parsing
 - `loguru` for logging
 
@@ -22,21 +22,30 @@ server, notifies subscribers, and commits the new state back to the repo.
 | Module | Responsibility |
 | --- | --- |
 | `src/main.py` | CLI, 7-step pipeline, download-retry queue, notification filtering |
-| `src/crawler.py` | so-gov + was5 hits → `Document`, detail metadata, attachment download, WAF detection, filename generation |
-| `src/search_api.py` | `api.so-gov.cn/query/s` client, keyword fan-out, column-code → category mapping |
-| `src/was5_api.py` | CAAC was5 column lists (13/14/15), row parsing with 文号/有效性/办文单位 |
+| `src/crawler.py` | jpaas + so-gov hits → `Document`, detail metadata, attachment download, partial-annex fallback, WAF detection, filename generation |
+| `src/search_api.py` | `api.so-gov.cn/query/s` client, keyword fan-out, URL normalization, column-code → category mapping |
+| `src/jpaas_api.py` | CAAC new `jpaas` Ajax list API across all 22 categories (`组配分类list` + `民航规章_list` for category 13) |
+| `src/was5_api.py` | Legacy CAAC was5 column lists (retired with HTTP 404 in 2026-12; retained for historical compatibility) |
 | `src/storage.py` | state load/save, change detection (new/updated/reposted), JS/JSON atomic export, purge |
 | `src/notifier.py` | Email (SMTP_SSL), PushPlus, Telegram (MarkdownV2 with plain fallback) |
 | `src/r2_uploader.py` | PDF upload via Worker proxy, public-URL index, legacy host normalization |
-| `scripts/` | CI artifact merge, download/index verification, category repair |
+| `scripts/` | CI artifact merge, download/index verification, category repair, URL migration (`migrate_urls.py`) |
 
 ## Pipeline (`src/main.py`)
 
-1. **Crawl** — `CaacCrawler.fetch_all_categories()` calls
-   `SoGovSearch.fetch_recent()`, classifies hit URLs by `/XXGK/XXGK/<CODE>/`,
-   and resolves attachment-only hits back to their detail page.
+1. **Crawl** — `CaacCrawler.fetch_all_categories()` combines the authoritative
+   `jpaas` official list (all 22 categories) with `SoGovSearch.fetch_recent()` as
+   fallback. New `/xxgk/fdzdgknr/` URLs are normalized to
+   `https://www.caac.gov.cn/...`, classified by both new `/xxgk/fdzdgknr/<CODE>/`
+   and legacy `/XXGK/XXGK/<CODE>/` paths (falling back to the list item's
+   `category_id` for direct attachment rows such as `统计数据(12)`), and
+   attachment-only hits are resolved back to their detail page.
 2. **Detect** — `Storage.detect_changes()` compares by URL:
    - known URL + tracked-field change → `updated`
+   - unknown new `/xxgk/fdzdgknr/` URL matching a unique legacy `/XXGK/XXGK/`
+     record (same doc number, or same title+date across all 22 categories) →
+     recorded in `migrated_urls` and upgraded in-place (no duplicate notification
+     or re-download; existing R2 `pdf_url` preserved)
    - unknown URL + same 文号 (any category), or same title+date for 13/14/15 →
      `reposted` (ignored)
    - otherwise → `new`
@@ -44,7 +53,8 @@ server, notifies subscribers, and commits the new state back to the repo.
    being notified/downloaded in bulk.
 3. **Download** — reuses `data/downloads.json` paths, renames to the canonical
    `{validity!}{doc_number}{title}{ext}` form, and falls back to `.txt` text
-   extraction only when no attachment can be downloaded.
+   extraction when no attachment can be downloaded (or when a long-body page
+   only carries partial non-PDF supplementary annexes; see *jpaas List Source*).
 4. **R2** — uploads 13/14/15 PDFs and records public URLs; missing URLs for
    newly downloaded PDFs abort the run.
 5. **Export** — writes `JS/{regulation,normative,specification}.{js,json}` and
@@ -94,37 +104,60 @@ exports are untouched (13/14/15 are never re-categorised).
   scans without a time filter and applies the cutoff locally.
 - `date_from_url()` prefers `tYYYYMMDD` / `P0YYYYMMDD` in the URL over the API
   `docDate`, which is sometimes the 成文日期 and would hide new documents.
-- HTTP 403/429 or API `code=-101` raises `SearchBannedError`; the whole run
-  aborts instead of hammering a banning endpoint.
-- Column codes map to categories, e.g. `MHGZ→13`, `GFXWJ→14`, `BZGF→15`,
-  `GJGY→18`, `JYTNDF→28`, `ZFWZNDBB→29`. Unknown codes land in `0`
-  (UNCLASSIFIED) and are not exported.
+- HTTP 403/429 or API `code=-101` raises `SearchBannedError`; in the dual-source
+  pipeline (`jpaas` + `so-gov`), the run only aborts when `so-gov` is banned
+  **and** `jpaas` returns 0 items.
+- `normalize_caac_url()` normalizes new `/xxgk/fdzdgknr/` links (including
+  relative or `http://` links) to `https://www.caac.gov.cn/xxgk/fdzdgknr/...`,
+  while leaving legacy `/XXGK/XXGK/` URLs as `http://www.caac.gov.cn/...` for
+  state compatibility. Regional bureau subdomains (`xn./hd./zn.caac.gov.cn`) and
+  index pages (`/index.html` or trailing `/`) classify as `0` (UNCLASSIFIED).
+- Column codes map to categories for both legacy `/XXGK/XXGK/<CODE>/` and new
+  `/xxgk/fdzdgknr/<CODE>/`, e.g. `MHGZ→13`, `GFXWJ→14`, `BZGF`/`bzgf/xybz`→15,
+  `TZTG`/`tzgg`→9, `GATSHHZ`/`gathz`→17, `GJGY→18`, `JYTNDF`/`jytadf`→28,
+  `ZFWZNDBB→29`, `FLFG`/`flfg/fl`→47. Unknown codes land in `0` (UNCLASSIFIED)
+  and are not exported.
 
-## was5 List Source
+## jpaas List Source
 
-so-gov recall depends on the configured keywords: a document whose title holds
-none of them is never returned. Categories 13/14/15 therefore also read the
-classic CAAC `was5` list service, which serves the complete, date-sorted column
-listing:
+The legacy `/was5/web/search` list endpoint began returning HTTP 404 in 2026-12
+(`src/was5_api.py` is kept only for legacy compatibility). All 22 public
+information categories now read the official CAAC `jpaas` Ajax list source,
+complemented by `so-gov` as fallback:
 
-| Category | URL |
-| --- | --- |
-| 13 民航规章 | `http://www.caac.gov.cn/was5/web/search?page=N&channelid=269689` |
-| 14 规范性文件 | `...?page=N&channelid=211383&fl=14` |
-| 15 标准规范 | `...?page=N&channelid=211383&fl=15` |
+- **Endpoint & params** —
+  `GET https://www.caac.gov.cn/api-gateway/jpaas-publish-server/front/page/build/unit`
+  with `parseType=bulidstatic` (exact upstream spelling — do not change to
+  `buildstatic`) and `unitType=ajax-xxgk`. Responses wrap HTML in
+  `{"success": true, "data": {"html": "..."}}`.
+- **22-category coverage** — `JPAAS_CATEGORY_KEYS` maps every category ID across
+  all 22 columns (including multi-key merges: `法律 + 行政法规 → 47` and
+  `政策发布 + 市场/价格管理 → 10`). For **民航规章 (13)**,
+  `JpaasListFetcher` merges `组配分类list` (`xxgkId="6"`) with `民航规章_list` to
+  combine `CCAR部号` + `有效性` + `发文日期`; detail-page metadata such as
+  `交通运输部令...` never overwrites an existing `CCAR-` doc number.
+- **Dual-source merge & detail visits** — `jpaas` rows take priority over
+  `so-gov` fields when deduplicating by normalized URL, and a `jpaas` outage is
+  logged and tolerated so `so-gov` can still run. Categories 13/14/15 still make
+  at most one detail-page visit while newer than `DETAIL_VISIT_MAX_AGE_DAYS`
+  (30) to fill missing `office_unit` / `sign_date`.
+- **Redesigned detail pages & partial-annex fallback** — Detail parsing handles
+  the new `div.xxgkxx_top` metadata block, `div.artcle-content` (exact upstream
+  spelling, missing `i`) / `#article-content` body containers, and
+  `/cms_files/.../attach/` attachments. When a page has **no `.pdf`**, contains
+  long regulation text (`>= 1000` chars), and only links partial non-PDF
+  annexes, the crawler skips downloading the single supplementary file and saves
+  the full body as `.txt` with all attachment links appended at the end.
+- **URL migration (`scripts/migrate_urls.py`)** — Rewrites historical legacy
+  `/XXGK/XXGK/` URLs to their matched new `/xxgk/fdzdgknr/` URLs across
+  `data/regulations.json`, `data/downloads.json`, and `JS/*` (rebuilding
+  `JS/manifest.json` and asserting zero loss of existing `pdf_url` entries).
+  **Never touches `data/r2_uploads.json`.** Dry-run by default:
 
-- Rows carry 文号 (CCAR部号 / 文号) / 有效性 / 办文单位 / 发文日期, so
-  `was5_api.parse_list_rows()` fills those fields without a detail-page visit.
-- `Was5ListFetcher.fetch_recent()` pages newest-first and stops at the first page
-  entirely older than the window (`WAS5_DAYS`, default 7; `WAS5_MAX_PAGES`,
-  default 10).
-- `CaacCrawler._fetch_was5_list_hits()` merges the rows with the so-gov hits by
-  URL; so-gov values win, was5 only fills gaps. A was5 outage is logged and
-  tolerated — it never fails the run.
-- A complete was5 row still costs one detail visit for 14/15 to read 成文日期
-  (`_needs_detail_visit()`), and only while the document is newer than
-  `DETAIL_VISIT_MAX_AGE_DAYS` (30) so pages without 成文日期 are not re-read
-  forever.
+```bash
+uv run python scripts/migrate_urls.py
+uv run python scripts/migrate_urls.py --categories 13,14,15 --page-size 100 --apply
+```
 
 ## Data Contracts
 
@@ -183,9 +216,10 @@ The accompanying `.json` file contains the same array for direct HTTP loading;
    (see *Fork Workflow* below)
 7. upload `downloads/` as an artifact and prune old workflow runs
 
-`.github/workflows/validate-so-gov.yml` checks `classify_url`, runs a live
-search smoke test, compares recall against the committed state, and finishes
-with a dry run.
+`.github/workflows/validate-so-gov.yml` checks `classify_url` (both legacy and
+new paths), runs live `jpaas` list and `so-gov` search smoke tests, compares
+recall against the committed state, softly probes the legacy 404 URL without
+failing the run, and finishes with a dry run.
 
 Jobs run with `TZ=Asia/Shanghai`; keep date/cutoff logic in Beijing time.
 

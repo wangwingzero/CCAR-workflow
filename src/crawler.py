@@ -20,9 +20,8 @@ from bs4 import BeautifulSoup
 from loguru import logger
 from patchright.sync_api import sync_playwright
 
-from .search_api import SoGovSearch, SearchHit, classify_url, UNCLASSIFIED
-from .was5_api import LIST_CHANNELS as WAS5_LIST_CHANNELS
-from .was5_api import Was5ListFetcher
+from .search_api import SoGovSearch, SearchHit, SearchBannedError, classify_url, UNCLASSIFIED
+from .jpaas_api import JPAAS_CATEGORY_KEYS, JpaasListFetcher
 
 # CAAC website configuration
 BASE_URL = "https://www.caac.gov.cn"
@@ -92,12 +91,19 @@ ATTACHMENT_URL_PATTERN = re.compile(r"\.(pdf|docx?|xlsx?|wps|ofd|zip|rar)$", re.
 DETAIL_METADATA_CATEGORIES = frozenset({"13", "14", "15"})
 DETAIL_METADATA_FIELDS = ("doc_number", "validity", "office_unit", "sign_date", "publish_date")
 # Only documents published within this many days are worth a detail-page visit
-# purely to fill 成文日期 (was5 list rows already carry the other fields).
+# purely to fill 办文单位/成文日期 (jpaas list rows omit 办文单位 and 成文日期).
 DETAIL_VISIT_MAX_AGE_DAYS = 30
-# The was5 list source always looks back at least this far so a skipped run
-# cannot permanently lose documents (the state file dedupes the overlap).
-WAS5_MIN_WINDOW_DAYS = 30
-DETAIL_METADATA_LABELS = frozenset({"文号", "有效性", "办文单位", "成文日期", "发文日期"})
+# The jpaas list source widens the lookback window for 13/14/15 so a skipped
+# run cannot permanently lose documents (the state file dedupes the overlap).
+JPAAS_MIN_WINDOW_DAYS = 30
+DETAIL_HTML_MARKERS = (
+    "article-content",
+    "artcle-content",
+    "xxgkxx_top",
+    "content_nav",
+    "TRS_Editor",
+)
+DETAIL_METADATA_LABELS = frozenset({"主题分类", "文号", "有效性", "办文单位", "成文日期", "发文日期"})
 
 
 def is_attachment_url(url: str) -> bool:
@@ -161,13 +167,10 @@ def find_detail_hit_for_attachment(attachment_hit, candidate_hits):
 def parse_detail_metadata(html_content: str, category_id: str) -> dict[str, str]:
     """Extract 文号/有效性/办文单位/日期 from a CAAC detail page.
 
-    Metadata is rendered as ``<li><b>标签：</b>值</li>`` items. The container
-    differs between templates (``div.content_nav`` on 规范性文件/标准规范, a
-    different wrapper on 民航规章), so items are matched by label instead.
-    Some items are hidden duplicates (发文日期/有效性 appear twice with the
-    same value), so the first non-empty value per label wins.
-    Regulations carry the CCAR part number in a separate "CCAR部号" item,
-    which is what historical filenames use (e.g. ``CCAR-290-R4``).
+    Compatible with both legacy ``<li><b>标签：</b>值</li>`` items and the new
+    JPAAS ``<div class="xxgkxx_top"><p><b>标签：</b><span>值</span></p></div>``
+    layout.  The first non-empty value per label wins, and regulations prefer
+    the ``CCAR部号`` field over the ministry decree number.
 
     Returns only the fields that were found, keyed by Document attribute.
     """
@@ -176,15 +179,19 @@ def parse_detail_metadata(html_content: str, category_id: str) -> dict[str, str]
 
     soup = BeautifulSoup(html_content, "lxml")
     value_by_label: dict[str, str] = {}
-    for label_tag in soup.select("li > b"):
+    for label_tag in soup.select("li > b, div.xxgkxx_top p > b"):
         label_match = re.match(r"^(.*?)[：:]\s*$", label_tag.get_text("", strip=True))
         if not label_match:
             continue
         label = re.sub(r"\s+", "", label_match.group(1))
         if label not in DETAIL_METADATA_LABELS and not label.endswith("部号"):
             continue
-        item_text = label_tag.parent.get_text("", strip=True)
-        value = re.sub(r"^.*?[：:]", "", item_text, count=1).strip()
+        sibling_span = label_tag.find_next_sibling("span")
+        if sibling_span is not None:
+            value = sibling_span.get_text(" ", strip=True)
+        else:
+            item_text = label_tag.parent.get_text("", strip=True)
+            value = re.sub(r"^.*?[：:]", "", item_text, count=1).strip()
         if value and label not in value_by_label:
             value_by_label[label] = value
 
@@ -433,7 +440,8 @@ class CaacCrawler:
                     
                     try:
                         page.wait_for_selector(
-                            "table.t_table, .article-content, .TRS_Editor, .content",
+                            "table.t_table, #article-content, .artcle-content, .xxgkxx_top, "
+                            ".article-content, .TRS_Editor, .content",
                             timeout=10000
                         )
                     except Exception:
@@ -464,6 +472,22 @@ class CaacCrawler:
         logger.error(f"Failed to fetch page after all retries: {last_error}")
         return ""
 
+    def _fetch_detail_html(self, url: str) -> str:
+        """Fetch a detail page via httpx first, falling back to Patchright."""
+        try:
+            response = self._get_http_client().get(url)
+            if response.status_code == 200:
+                html_content = response.text or ""
+                if (
+                    html_content
+                    and not _looks_like_waf_block(html_content)
+                    and any(marker in html_content for marker in DETAIL_HTML_MARKERS)
+                ):
+                    return html_content
+        except Exception as error:  # noqa: BLE001 - fall back to browser
+            logger.debug(f"HTTP detail fetch failed, falling back to browser: {url} ({error})")
+        return self._fetch_with_browser(url)
+
     def _random_delay(self, min_sec: float = 1.0, max_sec: float = 3.0):
         """Random delay to avoid rate limiting"""
         delay = random.uniform(min_sec, max_sec)
@@ -471,7 +495,7 @@ class CaacCrawler:
         time.sleep(delay)
 
     # ------------------------------------------------------------------
-    # 取数层：so-gov 统一检索 + was5 栏目列表（13/14/15 的权威补充源）
+    # 取数层：jpaas 栏目列表（主源，覆盖 22 分类） + so-gov 统一检索（兜底）
     # ------------------------------------------------------------------
 
     @staticmethod
@@ -485,7 +509,7 @@ class CaacCrawler:
             if existing is None:
                 merged[hit.url] = hit
                 continue
-            for field in ("title", "doc_date", "doc_number", "validity", "office_unit"):
+            for field in ("title", "doc_date", "doc_number", "validity", "office_unit", "category_id"):
                 if not getattr(existing, field, "") and getattr(hit, field, ""):
                     setattr(existing, field, getattr(hit, field))
         return list(merged.values())
@@ -524,25 +548,23 @@ class CaacCrawler:
 
     @staticmethod
     def _needs_detail_visit(document: Document) -> bool:
-        """True when spending a browser visit on this document adds information.
+        """True when spending a detail-page visit on this document adds information.
 
-        A was5 list row already carries 文号/有效性/办文单位, so the generic
-        ``needs_detail_metadata`` says "done".  规范性文件/标准规范 pages also
-        expose 成文日期, which is exported to the site, so those are still worth
-        one visit — but only for documents currently in flight (never for the
-        historical rows scanned by --repair-metadata).
+        JPAAS list rows omit ``办文单位`` (for 13/14/15) and ``成文日期`` (for
+        14/15).  Fresh documents still missing either field get one visit;
+        stale documents are skipped so a page that genuinely lacks a field is
+        not re-visited on every run.
         """
         if CaacCrawler.needs_detail_metadata(document):
             return True
-        if document.category_id not in ("14", "15"):
+        if document.category_id not in DETAIL_METADATA_CATEGORIES:
             return False
         if is_attachment_url(document.url):
             return False
-        has_list_metadata = document.doc_number and document.validity and document.office_unit
-        if not has_list_metadata or document.sign_date:
+        missing_office_unit = not document.office_unit
+        missing_sign_date = document.category_id in ("14", "15") and not document.sign_date
+        if not (missing_office_unit or missing_sign_date):
             return False
-        # Only chase 成文日期 for documents that are still fresh: a page that
-        # genuinely has no 成文日期 must not be re-visited on every run.
         try:
             published = datetime.strptime(document.publish_date[:10], "%Y-%m-%d").date()
         except (ValueError, AttributeError):
@@ -552,7 +574,7 @@ class CaacCrawler:
     def apply_detail_metadata(self, document: Document) -> bool:
         """Read 文号/有效性/办文单位/日期 from the detail page into the document."""
         self._random_delay(2.0, 5.0)
-        html_content = self._fetch_with_browser(document.url)
+        html_content = self._fetch_detail_html(document.url)
         if not html_content:
             logger.warning(f"Detail page unavailable, metadata not filled: {document.url}")
             return False
@@ -564,6 +586,14 @@ class CaacCrawler:
             return False
 
         for field_name, value in metadata.items():
+            # 保护来自民航规章_list 的 CCAR 部号，避免被详情页部令文号覆盖
+            if (
+                field_name == "doc_number"
+                and document.category_id == "13"
+                and document.doc_number.strip().upper().startswith("CCAR")
+                and not value.strip().upper().startswith("CCAR")
+            ):
+                continue
             setattr(document, field_name, value)
         logger.info(
             f"Detail metadata: [{document.category}] {document.doc_number or '(无文号)'} "
@@ -650,33 +680,32 @@ class CaacCrawler:
 
         return resolved_hits, outcome_counts
 
-    def _fetch_was5_list_hits(self, wanted: set[str], days: int) -> list[SearchHit]:
-        """Pull the authoritative was5 lists for categories 13/14/15.
+    def _fetch_jpaas_list_hits(self, wanted: set[str], days: int) -> list[SearchHit]:
+        """Pull the authoritative JPAAS lists for all requested categories.
 
-        The window is widened to ``WAS5_MIN_WINDOW_DAYS`` so a run that was
-        skipped (CI outage, holiday) does not permanently lose the documents
-        published in the gap: anything already known is deduped against the
-        state file anyway.
-
-        Returns [] (and logs) on any failure: this source is a supplement, so a
-        was5 outage must never take down the whole crawl.
+        Categories 13/14/15 widen the lookback window to
+        ``JPAAS_MIN_WINDOW_DAYS`` so a skipped run cannot permanently lose
+        documents; other categories use ``max(days, 14)``.  Any per-category or
+        source-wide error logs a WARNING and returns whatever rows succeeded so
+        the so-gov fallback can keep the run alive.
         """
-        categories = [cid for cid in WAS5_LIST_CHANNELS if cid in wanted]
+        categories = [cid for cid in JPAAS_CATEGORY_KEYS if cid in wanted]
         if not categories:
             return []
-        window = max(days, WAS5_MIN_WINDOW_DAYS)
         hits: list[SearchHit] = []
         fetcher = None
         try:
-            fetcher = Was5ListFetcher()
+            fetcher = JpaasListFetcher()
             for category_id in categories:
+                min_window = JPAAS_MIN_WINDOW_DAYS if category_id in DETAIL_METADATA_CATEGORIES else 14
+                window = max(days, min_window)
                 try:
                     items = fetcher.fetch_recent(category_id, days=window)
-                except Exception as error:  # noqa: BLE001 - supplement only
-                    logger.warning(f"[was5] list fetch failed for category {category_id}: {error}")
+                except Exception as error:  # noqa: BLE001 - keep other categories and so-gov alive
+                    logger.warning(f"[jpaas] list fetch failed for category {category_id}: {error}")
                     continue
                 logger.info(
-                    f"[was5] category {CATEGORIES.get(category_id, category_id)} "
+                    f"[jpaas] category {CATEGORIES.get(category_id, category_id)} "
                     f"(ID: {category_id}): {len(items)} items in last {window} day(s)"
                 )
                 for item in items:
@@ -690,10 +719,11 @@ class CaacCrawler:
                             doc_number=item.doc_number,
                             validity=item.validity,
                             office_unit=item.office_unit,
+                            category_id=item.category_id or category_id,
                         )
                     )
-        except Exception as error:  # noqa: BLE001 - supplement only
-            logger.warning(f"[was5] list source unavailable: {error}")
+        except Exception as error:  # noqa: BLE001 - keep so-gov fallback alive
+            logger.warning(f"[jpaas] list source unavailable: {error}")
         finally:
             if fetcher is not None:
                 fetcher.close()
@@ -705,18 +735,14 @@ class CaacCrawler:
         perpage: int = 50,
         days: Optional[int] = None,
     ) -> dict[str, list[Document]]:
-        """用 so-gov 统一检索拉取近 N 天文档，再按 URL 路径分流到各分类。
+        """双源拉取近 N 天文档：so-gov 统一检索 + JPAAS 官方栏目列表。
 
-        说明：新检索 API 不支持按栏目过滤（channelid/fl/column 全部无效），
-        只能"多关键词 + 时间窗口"取回一批，再按 URL 里的 /XXGK/XXGK/<栏目代码>/
-        自行归类。因此：
-          * 时间窗口默认 7 天，可用环境变量 SO_GOV_DAYS 覆盖；
-          * 单关键词最多 10 页 × 20 条 = 200 条（站点 maxPage 限制），
-            靠多关键词并集提升召回。
+        合并时 JPAAS 权威字段（文号/有效性/发文日期/分类 ID/标题）优先于 so-gov。
+        仅当 so-gov 抛出 ``SearchBannedError`` 且 JPAAS 返回 0 条时才向上抛出封禁异常。
 
         Args:
             category_ids: 需要返回的分类 ID 列表；None = 全部已定义分类
-            perpage: 兼容旧签名，新 API 固定每页 20，此参数不再生效
+            perpage: 兼容旧签名，不再对新 API 生效
             days: 时间窗口天数；None 时读 SO_GOV_DAYS，再不行默认 7
 
         Returns:
@@ -736,8 +762,21 @@ class CaacCrawler:
 
         logger.info(f"[so-gov] Fetching last {days} day(s) via unified search...")
 
-        searcher = SoGovSearch()
+        hits: list[SearchHit] = []
+        regular_hits: list[SearchHit] = []
+        resolved_hits: list[SearchHit] = []
+        orphan_attachment_hits: list[SearchHit] = []
+        attachment_outcomes = {
+            "already_listed": 0,
+            "detail_found": 0,
+            "kept_attachment": 0,
+            "skipped": 0,
+        }
+        so_gov_ban_error: Optional[SearchBannedError] = None
+
+        searcher = None
         try:
+            searcher = SoGovSearch()
             hits = searcher.fetch_recent(days=days)
 
             # 13/14/15 的附件结果要先找回所属详情页，否则文号/有效性无从读取
@@ -753,18 +792,27 @@ class CaacCrawler:
             resolved_hits, attachment_outcomes = self._resolve_orphan_attachments(
                 orphan_attachment_hits, list(regular_hits), searcher
             )
+        except SearchBannedError as error:
+            so_gov_ban_error = error
+            logger.warning(f"[so-gov] search blocked, trying jpaas list source: {error}")
+        except Exception as error:  # noqa: BLE001 - fall back to jpaas
+            logger.warning(f"[so-gov] search failed, falling back to jpaas: {error}")
         finally:
-            searcher.close()
+            if searcher is not None:
+                searcher.close()
 
-        # was5 栏目列表是 13/14/15 的权威、按日期排序的补充源：so-gov 的关键词
-        # 召回会漏掉标题不含任何关键词的文档，两者取并集才完整。
-        was5_hits = self._fetch_was5_list_hits(wanted, days)
-        was5_row_count = len(was5_hits)
-        if was5_hits:
+        # JPAAS 官方栏目列表覆盖全部 22 分类，且字段更权威，作为合并主源。
+        jpaas_hits = self._fetch_jpaas_list_hits(wanted, days)
+        jpaas_row_count = len(jpaas_hits)
+
+        if so_gov_ban_error is not None and not jpaas_hits:
+            raise so_gov_ban_error
+
+        if jpaas_hits:
             before = len(regular_hits) + len(resolved_hits)
-            merged = self._merge_search_hits(regular_hits + resolved_hits, was5_hits)
+            merged = self._merge_search_hits(jpaas_hits, regular_hits + resolved_hits)
             logger.info(
-                f"[was5] merged {len(was5_hits)} list rows into search hits "
+                f"[jpaas] merged {jpaas_row_count} list rows with search hits "
                 f"({before} -> {len(merged)})"
             )
             regular_hits = merged
@@ -781,6 +829,8 @@ class CaacCrawler:
                 continue
             seen_urls.add(hit.url)
             cid = classify_url(hit.url)
+            if (cid == UNCLASSIFIED or cid not in CATEGORIES) and hit.category_id in CATEGORIES:
+                cid = hit.category_id
             if cid == UNCLASSIFIED or cid not in CATEGORIES:
                 skipped_unknown += 1
                 if UNCLASSIFIED in wanted:
@@ -803,7 +853,7 @@ class CaacCrawler:
         total = sum(len(v) for v in results.values())
         logger.info(
             f"Total: {total} documents from {len([k for k, v in results.items() if v])} "
-            f"categories (so_gov_hits={len(hits)}, was5_rows={was5_row_count}, "
+            f"categories (so_gov_hits={len(hits)}, jpaas_rows={jpaas_row_count}, "
             f"unmapped_url={skipped_unknown}, "
             f"other_category={skipped_other}, attachments={len(orphan_attachment_hits)} "
             f"{attachment_outcomes})"
@@ -812,8 +862,8 @@ class CaacCrawler:
         if total == 0:
             logger.error(
                 "No documents matched any monitored category. "
-                "Either the search API is blocked, or no updates in the window. "
-                "Check the [so-gov] log lines above."
+                "Either both discovery sources failed, or no updates in the window. "
+                "Check the [so-gov] and [jpaas] log lines above."
             )
 
         return results
@@ -965,14 +1015,22 @@ class CaacCrawler:
             html_content = self._detail_html_by_url.get(document.url, "")
             if not html_content:
                 self._random_delay(0.5, 1.5)
-                html_content = self._fetch_with_browser(document.url)
+                html_content = self._fetch_detail_html(document.url)
 
             if not html_content:
                 logger.warning("Failed to access detail page")
                 return None
 
             soup = BeautifulSoup(html_content, "lxml")
-            attachment_link = self._find_attachment_link(soup, document.url)
+            file_links = self._collect_attachment_links(soup, document.url)
+            if self._is_partial_annex_page(soup, document.title, file_links):
+                logger.info(
+                    f"Partial annex page detected ({len(file_links)} non-PDF attachment(s)), "
+                    f"saving full text instead: {document.url}"
+                )
+                attachment_link = None
+            else:
+                attachment_link = self._find_attachment_link(soup, document.url)
 
             if attachment_link:
                 file_ext = self._guess_file_extension(attachment_link, preferred_ext)
@@ -1066,9 +1124,10 @@ class CaacCrawler:
     ) -> bool:
         """Download binary file: browser session first, httpx as fallback."""
         if referer:
-            browser = self._get_browser()
-            context = browser.new_context()
+            context = None
             try:
+                browser = self._get_browser()
+                context = browser.new_context()
                 page = context.new_page()
                 page.goto(referer, wait_until="domcontentloaded", timeout=30000)
                 page.wait_for_timeout(1000)
@@ -1077,7 +1136,8 @@ class CaacCrawler:
             except Exception as e:
                 logger.warning(f"Browser download setup failed: {e}")
             finally:
-                context.close()
+                if context is not None:
+                    context.close()
 
         logger.info(f"Downloading via HTTP: {file_url}")
         try:
@@ -1154,8 +1214,10 @@ class CaacCrawler:
                 score += 2
             if "附件" in text or "下载" in text:
                 score += 2
-            if "/XXGK/" in href:
+            if "/xxgk/" in href.lower():
                 score += 1
+            if "/cms_files/" in path or "/attach/" in path:
+                score += 2
             if href.lower().startswith("http"):
                 score += 1
             if any(k in text for k in ("相关链接", "相关政策", "相关新闻")):
@@ -1205,25 +1267,97 @@ class CaacCrawler:
 
         return best_url
 
+    def _collect_attachment_links(self, soup: BeautifulSoup, doc_url: str) -> list[tuple[str, str]]:
+        """Collect deduplicated downloadable attachment links (name, full_url)."""
+        collected: list[tuple[str, str]] = []
+        seen_urls: set[str] = set()
+        for link in soup.find_all("a", href=True):
+            href = link.get("href", "") or ""
+            text = re.sub(r"\s+", " ", link.get_text(" ", strip=True)).strip()
+            if any(k in text for k in ("相关链接", "相关政策", "相关新闻")):
+                continue
+            full_url = self._build_full_url(href, doc_url)
+            if not full_url or full_url in seen_urls:
+                continue
+            path = urlparse(full_url).path.lower()
+            if not (ATTACHMENT_URL_PATTERN.search(path) or "/attach/" in path):
+                continue
+            seen_urls.add(full_url)
+            name = text or os.path.basename(path) or full_url
+            collected.append((name, full_url))
+        return collected
+
+    @staticmethod
+    def _extract_body_node_text(node) -> str:
+        """Return text of a content container after removing ``div.xxgkxx_top``."""
+        cloned = BeautifulSoup(str(node), "lxml")
+        for top in cloned.select("div.xxgkxx_top"):
+            top.decompose()
+        return cloned.get_text(separator="\n", strip=True)
+
+    def _is_partial_annex_page(
+        self,
+        soup: BeautifulSoup,
+        document_title: str,
+        file_links: list[tuple[str, str]],
+    ) -> bool:
+        """True when a page has full article text plus partial non-PDF annex files."""
+        if not file_links:
+            return False
+        if any(urlparse(url).path.lower().endswith(".pdf") for _, url in file_links):
+            return False
+
+        container = (
+            soup.find("div", class_="artcle-content")
+            or soup.find(id="article-content")
+            or soup.find("div", class_="content")
+            or soup.find("div", class_="article")
+        )
+        if container is None:
+            return False
+        body_text = self._extract_body_node_text(container)
+        if len(body_text) < 1000:
+            return False
+
+        if len(file_links) >= 2:
+            return True
+        if any(re.sub(r"\s+", "", name).startswith("附件") for name, _ in file_links):
+            return True
+
+        norm_title = normalize_title_for_match(document_title)
+        has_regulation_markers = any(m in body_text for m in ("第一条", "第一章", "总则"))
+        if has_regulation_markers and norm_title:
+            for name, _ in file_links:
+                norm_name = normalize_title_for_match(name)
+                if norm_name and norm_name not in norm_title and norm_title not in norm_name:
+                    return True
+        return False
+
     def _extract_and_save_text_content(self, document: Document, soup: BeautifulSoup, txt_path: str) -> bool:
         """Extract main text from detail page and save as .txt"""
         try:
+            attachment_links = self._collect_attachment_links(soup, document.url)
             content_text = ""
 
-            main_content = soup.find("div", class_="content") or soup.find("div", class_="main-content")
+            main_content = (
+                soup.find("div", class_="artcle-content")
+                or soup.find(id="article-content")
+                or soup.find("div", class_="content")
+                or soup.find("div", class_="main-content")
+            )
             if main_content:
-                content_text = main_content.get_text(separator="\n", strip=True)
+                content_text = self._extract_body_node_text(main_content)
 
             if not content_text:
                 article_content = soup.find("div", class_="article") or soup.find("article")
                 if article_content:
-                    content_text = article_content.get_text(separator="\n", strip=True)
+                    content_text = self._extract_body_node_text(article_content)
 
             if not content_text:
                 for div in soup.find_all("div"):
                     div_text = div.get_text(strip=True)
                     if len(div_text) > 500 and ("第一条" in div_text or "总则" in div_text or "第一章" in div_text):
-                        content_text = div.get_text(separator="\n", strip=True)
+                        content_text = self._extract_body_node_text(div)
                         break
 
             if not content_text:
@@ -1246,6 +1380,9 @@ class CaacCrawler:
             normalized = "\n".join(lines)
             if len(normalized) > 50000:
                 normalized = normalized[:50000] + "\n\n[内容过长，已截取前50KB]"
+            if attachment_links:
+                annex_lines = [f"- {name}: {url}" for name, url in attachment_links]
+                normalized = f"{normalized}\n\n相关附件链接:\n" + "\n".join(annex_lines)
 
             os.makedirs(os.path.dirname(txt_path) or ".", exist_ok=True)
             with open(txt_path, "w", encoding="utf-8", newline="\n") as f:

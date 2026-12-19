@@ -1,4 +1,8 @@
+import os
+import tempfile
 import unittest
+from datetime import datetime, timedelta
+from unittest import mock
 
 from src.crawler import (
     CaacCrawler,
@@ -10,7 +14,8 @@ from src.crawler import (
     parse_detail_metadata,
     strip_attachment_extension,
 )
-from src.search_api import SearchHit
+from src.jpaas_api import JpaasItem
+from src.search_api import SearchBannedError, SearchHit
 
 
 STANDARD_DETAIL_HTML = """
@@ -56,6 +61,22 @@ REGULATION_DETAIL_HTML = """
 """
 
 
+NEW_DETAIL_HTML = """
+<div class="artcle-content mt-30">
+  <div class="xxgkxx_top">
+    <p><b>主题分类：</b><span>民航规章</span></p>
+    <p><b>办文单位：</b><span>政策法规司</span></p>
+    <p><b>成文日期：</b><span>2026-12-16</span></p>
+    <p><b>发文日期：</b><span>2026-12-16</span></p>
+    <p><b>名称：</b><span>民用航空器驾驶员学校合格审定规则</span></p>
+    <p><b>文号：</b><span>交通运输部令2026年第27号</span></p>
+    <p><b>有效性：</b><span>有效</span></p>
+  </div>
+  <p>正文内容</p>
+</div>
+"""
+
+
 class DetailMetadataParsingTests(unittest.TestCase):
     def test_standard_page_yields_doc_number_and_validity(self):
         metadata = parse_detail_metadata(STANDARD_DETAIL_HTML, "15")
@@ -90,6 +111,73 @@ class DetailMetadataParsingTests(unittest.TestCase):
             setattr(document, field_name, value)
 
         self.assertEqual("MH_T 4067-2026航班唯一飞行标识符数据规范.pdf", generate_filename(document))
+
+    def test_new_jpaas_xxgkxx_top_metadata_is_parsed(self):
+        metadata = parse_detail_metadata(NEW_DETAIL_HTML, "13")
+
+        self.assertEqual("交通运输部令2026年第27号", metadata["doc_number"])
+        self.assertEqual("有效", metadata["validity"])
+        self.assertEqual("政策法规司", metadata["office_unit"])
+        self.assertEqual("2026-12-16", metadata["sign_date"])
+        self.assertEqual("2026-12-16", metadata["publish_date"])
+
+
+class ApplyDetailMetadataProtectionTests(unittest.TestCase):
+    def test_preserves_ccar_number_when_detail_page_only_has_decree_number(self):
+        crawler = CaacCrawler()
+        document = Document(
+            title="民用航空器驾驶员学校合格审定规则",
+            url="https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_1.html",
+            category="民航规章",
+            category_id="13",
+            doc_number="CCAR-141-R4",
+            office_unit="",
+            validity="有效",
+            publish_date="2026-12-16",
+        )
+        with (
+            mock.patch.object(crawler, "_random_delay"),
+            mock.patch.object(crawler, "_fetch_detail_html", return_value=NEW_DETAIL_HTML),
+        ):
+            ok = crawler.apply_detail_metadata(document)
+
+        self.assertTrue(ok)
+        self.assertEqual("CCAR-141-R4", document.doc_number)
+        self.assertEqual("政策法规司", document.office_unit)
+        self.assertEqual("2026-12-16", document.sign_date)
+        self.assertIn(document.url, crawler._detail_html_by_url)
+
+    def test_fills_doc_number_when_missing_or_newer_ccar(self):
+        crawler = CaacCrawler()
+        empty_doc = Document(
+            title="规章",
+            url="https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_2.html",
+            category="民航规章",
+            category_id="13",
+            doc_number="",
+            office_unit="",
+        )
+        with (
+            mock.patch.object(crawler, "_random_delay"),
+            mock.patch.object(crawler, "_fetch_detail_html", return_value=NEW_DETAIL_HTML),
+        ):
+            crawler.apply_detail_metadata(empty_doc)
+        self.assertEqual("交通运输部令2026年第27号", empty_doc.doc_number)
+
+        ccar_doc = Document(
+            title="规章",
+            url="https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_3.html",
+            category="民航规章",
+            category_id="13",
+            doc_number="CCAR-290-R3",
+            office_unit="",
+        )
+        with (
+            mock.patch.object(crawler, "_random_delay"),
+            mock.patch.object(crawler, "_fetch_detail_html", return_value=REGULATION_DETAIL_HTML),
+        ):
+            crawler.apply_detail_metadata(ccar_doc)
+        self.assertEqual("CCAR-290-R4", ccar_doc.doc_number)
 
 
 class AttachmentUrlTests(unittest.TestCase):
@@ -399,16 +487,17 @@ class Was5DocumentConversionTests(unittest.TestCase):
 
 class NeedsDetailVisitTests(unittest.TestCase):
     def _doc(self, category_id, **overrides):
+        recent = (datetime.now().date() - timedelta(days=5)).isoformat()
         base = dict(
             title="t",
-            url="http://x/XXGK/XXGK/MHGZ/t1.html",
+            url="https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_1.html",
             category="c",
             category_id=category_id,
             doc_number="",
             validity="",
             office_unit="",
             sign_date="",
-            publish_date="2026-11-10",
+            publish_date=recent,
         )
         base.update(overrides)
         return Document(**base)
@@ -422,6 +511,17 @@ class NeedsDetailVisitTests(unittest.TestCase):
         self.assertFalse(CaacCrawler._needs_detail_visit(document))
         self.assertFalse(CaacCrawler.needs_detail_metadata(document))
 
+    def test_fresh_jpaas_row_missing_office_unit_gets_one_visit(self):
+        doc_13 = self._doc("13", doc_number="CCAR-141-R4", validity="有效", office_unit="")
+        doc_14 = self._doc("14", doc_number="民航规〔2026〕24号", validity="", office_unit="")
+        stale_13 = self._doc(
+            "13", doc_number="CCAR-141-R4", validity="有效", office_unit="", publish_date="2020-01-01"
+        )
+
+        self.assertTrue(CaacCrawler._needs_detail_visit(doc_13))
+        self.assertTrue(CaacCrawler._needs_detail_visit(doc_14))
+        self.assertFalse(CaacCrawler._needs_detail_visit(stale_13))
+
     def test_complete_15_list_row_without_sign_date_still_gets_one_visit(self):
         document = self._doc(
             "15", doc_number="MH/T 4067-2026", validity="有效", office_unit="适航司"
@@ -431,12 +531,13 @@ class NeedsDetailVisitTests(unittest.TestCase):
         self.assertFalse(CaacCrawler.needs_detail_metadata(document))
 
     def test_complete_row_with_sign_date_needs_no_visit(self):
+        recent_sign = (datetime.now().date() - timedelta(days=6)).isoformat()
         document = self._doc(
             "15",
             doc_number="MH/T 4067-2026",
             validity="有效",
             office_unit="适航司",
-            sign_date="2026-11-08",
+            sign_date=recent_sign,
         )
 
         self.assertFalse(CaacCrawler._needs_detail_visit(document))
@@ -453,39 +554,36 @@ class NeedsDetailVisitTests(unittest.TestCase):
         self.assertFalse(CaacCrawler._needs_detail_visit(document))
 
     def test_attachment_rows_are_never_visited(self):
-        document = self._doc("15", url="http://x/XXGK/XXGK/BZGF/P0202611.pdf")
+        document = self._doc("15", url="https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/P0202611.pdf")
 
         self.assertFalse(CaacCrawler._needs_detail_visit(document))
 
 
-class Was5ListHitFetchTests(unittest.TestCase):
+class JpaasListHitFetchTests(unittest.TestCase):
     def test_returns_empty_when_category_not_requested(self):
         crawler = CaacCrawler()
 
-        self.assertEqual([], crawler._fetch_was5_list_hits({"9"}, days=7))
+        self.assertEqual([], crawler._fetch_jpaas_list_hits({"999"}, days=7))
 
     def test_failure_is_tolerated(self):
-        from unittest import mock
-
         crawler = CaacCrawler()
-        with mock.patch("src.crawler.Was5ListFetcher", side_effect=RuntimeError("down")):
-            self.assertEqual([], crawler._fetch_was5_list_hits({"13"}, days=7))
+        with mock.patch("src.crawler.JpaasListFetcher", side_effect=RuntimeError("down")):
+            self.assertEqual([], crawler._fetch_jpaas_list_hits({"13"}, days=7))
 
-    def test_converts_items_into_hits(self):
-        from unittest import mock
-
-        from src.was5_api import Was5Item
+    def test_converts_items_into_hits_with_category_and_window(self):
+        seen_windows = {}
 
         class FakeFetcher:
             def fetch_recent(self, category_id, days=None):
+                seen_windows[category_id] = days
                 return [
-                    Was5Item(
+                    JpaasItem(
                         title="规定",
-                        url="https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202607/t1.html",
-                        publish_date="2026-07-01",
-                        doc_number="CCAR-290-R4",
+                        url="https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_1.html",
+                        publish_date="2026-12-16",
+                        doc_number="CCAR-141-R4",
                         validity="有效",
-                        office_unit="政策法规司",
+                        office_unit="",
                         category_id=category_id,
                     )
                 ]
@@ -494,15 +592,269 @@ class Was5ListHitFetchTests(unittest.TestCase):
                 pass
 
         crawler = CaacCrawler()
-        with mock.patch("src.crawler.Was5ListFetcher", return_value=FakeFetcher()):
-            hits = crawler._fetch_was5_list_hits({"13"}, days=30)
+        with mock.patch("src.crawler.JpaasListFetcher", return_value=FakeFetcher()):
+            hits = crawler._fetch_jpaas_list_hits({"9", "13"}, days=7)
 
-        self.assertEqual(1, len(hits))
-        self.assertEqual("CCAR-290-R4", hits[0].doc_number)
-        self.assertEqual("2026-07-01", hits[0].doc_date)
+        self.assertEqual({"9": 14, "13": 30}, seen_windows)
+        self.assertEqual(2, len(hits))
+        by_cat = {hit.category_id: hit for hit in hits}
+        self.assertEqual("CCAR-141-R4", by_cat["13"].doc_number)
+        self.assertEqual("有效", by_cat["13"].validity)
+        self.assertEqual("2026-12-16", by_cat["13"].doc_date)
+
+
+class FetchDetailHtmlFallbackTests(unittest.TestCase):
+    def test_returns_http_html_without_browser_when_markers_present(self):
+        crawler = CaacCrawler()
+        fake_resp = mock.Mock(status_code=200, text=NEW_DETAIL_HTML)
+        fake_client = mock.Mock()
+        fake_client.get.return_value = fake_resp
+
+        with (
+            mock.patch.object(crawler, "_get_http_client", return_value=fake_client),
+            mock.patch.object(crawler, "_fetch_with_browser") as browser_mock,
+        ):
+            html = crawler._fetch_detail_html("https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/1.html")
+
+        self.assertEqual(NEW_DETAIL_HTML, html)
+        browser_mock.assert_not_called()
+
+    def test_falls_back_to_browser_on_waf_or_missing_markers_or_error(self):
+        waf_html = "<html>502 Bad Gateway 云防护节点 Event ID: 1</html>"
+        for side_effect, resp in (
+            (None, mock.Mock(status_code=200, text=waf_html)),
+            (None, mock.Mock(status_code=200, text="<html><body>loading</body></html>")),
+            (RuntimeError("network"), None),
+        ):
+            crawler = CaacCrawler()
+            fake_client = mock.Mock()
+            if side_effect is not None:
+                fake_client.get.side_effect = side_effect
+            else:
+                fake_client.get.return_value = resp
+            with (
+                mock.patch.object(crawler, "_get_http_client", return_value=fake_client),
+                mock.patch.object(crawler, "_fetch_with_browser", return_value=NEW_DETAIL_HTML) as browser_mock,
+            ):
+                html = crawler._fetch_detail_html("https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/1.html")
+
+            self.assertEqual(NEW_DETAIL_HTML, html)
+            browser_mock.assert_called_once()
+
+
+class FetchAllCategoriesDualSourceTests(unittest.TestCase):
+    def test_jpaas_fields_win_and_stat_pdf_uses_hit_category_id(self):
+        reg_url = "https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_1.html"
+        stat_pdf_url = "https://www.caac.gov.cn/cms_files/filemanager/1/attach/202611/stat.pdf"
+        misc_pdf_url = "https://www.caac.gov.cn/cms_files/filemanager/1/attach/202611/misc.pdf"
+        regional_url = "https://xn.caac.gov.cn/xxgk/fdzdgknr/tzgg/art/2026/art_2.html"
+
+        class FakeSearcher:
+            def fetch_recent(self, days):
+                return [
+                    SearchHit(
+                        title="so-gov 旧标题",
+                        url=reg_url,
+                        doc_date="2026-12-01",
+                        site_name="",
+                        file_type="",
+                        doc_number="交通运输部令2026年第27号",
+                    ),
+                    SearchHit(title="杂项附件", url=misc_pdf_url, doc_date="2026-12-10", site_name="", file_type="pdf"),
+                    SearchHit(title="地区局通知", url=regional_url, doc_date="2026-12-10", site_name="", file_type=""),
+                ]
+
+            def close(self):
+                pass
+
+        jpaas_hits = [
+            SearchHit(
+                title="权威规章标题",
+                url=reg_url,
+                doc_date="2026-12-16",
+                site_name="中国民用航空局",
+                file_type="",
+                doc_number="CCAR-141-R4",
+                validity="有效",
+                category_id="13",
+            ),
+            SearchHit(
+                title="2026年10月份主要生产指标统计",
+                url=stat_pdf_url,
+                doc_date="2026-11-21",
+                site_name="中国民用航空局",
+                file_type="",
+                category_id="12",
+            ),
+        ]
+        crawler = CaacCrawler()
+        with (
+            mock.patch("src.crawler.SoGovSearch", return_value=FakeSearcher()),
+            mock.patch.object(crawler, "_fetch_jpaas_list_hits", return_value=jpaas_hits),
+        ):
+            results = crawler.fetch_all_categories(["9", "12", "13"], days=7)
+
+        self.assertEqual(1, len(results["13"]))
+        self.assertEqual("CCAR-141-R4", results["13"][0].doc_number)
+        self.assertEqual("权威规章标题", results["13"][0].title)
+        self.assertEqual("2026-12-16", results["13"][0].publish_date)
+        self.assertEqual("有效", results["13"][0].validity)
+        self.assertEqual(1, len(results["12"]))
+        self.assertTrue(results["12"][0].has_pdf)
+        self.assertEqual([], results["9"])
+
+    def test_so_gov_ban_survives_when_jpaas_returns_hits(self):
+        class BannedSearcher:
+            def fetch_recent(self, days):
+                raise SearchBannedError("HTTP 403")
+
+            def close(self):
+                pass
+
+        jpaas_hits = [
+            SearchHit(
+                title="规章",
+                url="https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_1.html",
+                doc_date="2026-12-16",
+                site_name="中国民用航空局",
+                file_type="",
+                doc_number="CCAR-141-R4",
+                validity="有效",
+                category_id="13",
+            )
+        ]
+        crawler = CaacCrawler()
+        with (
+            mock.patch("src.crawler.SoGovSearch", return_value=BannedSearcher()),
+            mock.patch.object(crawler, "_fetch_jpaas_list_hits", return_value=jpaas_hits),
+        ):
+            results = crawler.fetch_all_categories(["13"], days=7)
+
+        self.assertEqual(1, len(results["13"]))
+
+    def test_so_gov_ban_raises_when_jpaas_returns_empty(self):
+        class BannedSearcher:
+            def fetch_recent(self, days):
+                raise SearchBannedError("HTTP 403")
+
+            def close(self):
+                pass
+
+        crawler = CaacCrawler()
+        with (
+            mock.patch("src.crawler.SoGovSearch", return_value=BannedSearcher()),
+            mock.patch.object(crawler, "_fetch_jpaas_list_hits", return_value=[]),
+            self.assertRaises(SearchBannedError),
+        ):
+            crawler.fetch_all_categories(["13"], days=7)
+
+
+class PartialAnnexAndTextExtractionTests(unittest.TestCase):
+    DETAIL_URL = "https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_1.html"
+
+    def test_scores_cms_files_attach_links_higher(self):
+        from bs4 import BeautifulSoup
+
+        html = """
+        <div>
+          <a href="/xxgk/fdzdgknr/mhgz/art/2025/old.pdf">相关链接：旧文件</a>
+          <a href="/cms_files/filemanager/2113174473/attach/202612/main.pdf">标准正文.pdf</a>
+        </div>
+        """
+        crawler = CaacCrawler()
+        link = crawler._find_attachment_link(BeautifulSoup(html, "lxml"), self.DETAIL_URL)
         self.assertEqual(
-            "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202607/t1.html", hits[0].url
+            "https://www.caac.gov.cn/cms_files/filemanager/2113174473/attach/202612/main.pdf",
+            link,
         )
+
+    def test_partial_annex_page_saves_full_text_with_annex_links(self):
+        long_body = "第一章 总则\n" + ("第一条 为了规范民用航空器驾驶员学校合格审定，制定本规则。\n" * 60)
+        html = f"""
+        <html><body>
+          <div class="artcle-content mt-30">
+            <div class="xxgkxx_top">
+              <p><b>办文单位：</b><span>政策法规司</span></p>
+              <p><b>文号：</b><span>交通运输部令2026年第27号</span></p>
+            </div>
+            <p>{long_body}</p>
+            <p><a href="/cms_files/filemanager/2113174473/attach/202612/A.docx">附件A：定义.docx</a></p>
+            <p><a href="/cms_files/filemanager/2113174473/attach/202612/B.docx">附件B：训练管理手册.docx</a></p>
+          </div>
+        </body></html>
+        """
+        crawler = CaacCrawler()
+        crawler._detail_html_by_url[self.DETAIL_URL] = html
+        document = Document(
+            title="民用航空器驾驶员学校合格审定规则",
+            url=self.DETAIL_URL,
+            category="民航规章",
+            category_id="13",
+            doc_number="CCAR-141-R4",
+            office_unit="政策法规司",
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            base_path = os.path.join(tmpdir, "CCAR-141-R4")
+            with mock.patch.object(crawler, "_download_binary_file") as dl_mock:
+                saved = crawler.download_document_file(document, base_path)
+
+            dl_mock.assert_not_called()
+            self.assertEqual(f"{base_path}.txt", saved)
+            self.assertFalse(document.has_pdf)
+            with open(saved, "r", encoding="utf-8") as fh:
+                content = fh.read()
+
+        self.assertIn("第一章 总则", content)
+        self.assertNotIn("办文单位：", content)
+        self.assertIn("相关附件链接:", content)
+        self.assertIn("附件A：定义.docx: https://www.caac.gov.cn/cms_files/filemanager/2113174473/attach/202612/A.docx", content)
+        self.assertIn("附件B：训练管理手册.docx: https://www.caac.gov.cn/cms_files/filemanager/2113174473/attach/202612/B.docx", content)
+
+    def test_pdf_attachment_is_not_treated_as_partial_annex(self):
+        from bs4 import BeautifulSoup
+
+        long_body = "第一章 总则\n" + ("条文内容" * 400)
+        html = f"""
+        <div class="artcle-content">
+          <p>{long_body}</p>
+          <a href="/cms_files/filemanager/1/attach/202612/full.pdf">附件1：全文.pdf</a>
+          <a href="/cms_files/filemanager/1/attach/202612/a.docx">附件2：表格.docx</a>
+        </div>
+        """
+        crawler = CaacCrawler()
+        soup = BeautifulSoup(html, "lxml")
+        links = crawler._collect_attachment_links(soup, self.DETAIL_URL)
+        self.assertFalse(crawler._is_partial_annex_page(soup, "某规定", links))
+
+    def test_overlong_text_keeps_annex_links_after_truncation(self):
+        from bs4 import BeautifulSoup
+
+        huge_body = "甲" * 51000
+        html = f"""
+        <div class="artcle-content">
+          <p>{huge_body}</p>
+          <a href="/cms_files/filemanager/1/attach/202612/A.docx">附件A：定义.docx</a>
+        </div>
+        """
+        crawler = CaacCrawler()
+        document = Document(
+            title="超长规章",
+            url=self.DETAIL_URL,
+            category="民航规章",
+            category_id="13",
+            doc_number="CCAR-141-R4",
+            office_unit="政策法规司",
+        )
+        with tempfile.TemporaryDirectory() as tmpdir:
+            txt_path = os.path.join(tmpdir, "out.txt")
+            ok = crawler._extract_and_save_text_content(document, BeautifulSoup(html, "lxml"), txt_path)
+            self.assertTrue(ok)
+            with open(txt_path, "r", encoding="utf-8") as fh:
+                content = fh.read()
+
+        self.assertIn("[内容过长，已截取前50KB]", content)
+        self.assertIn("相关附件链接:", content)
+        self.assertIn("附件A：定义.docx", content)
 
 
 if __name__ == "__main__":

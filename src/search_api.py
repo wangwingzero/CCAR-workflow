@@ -24,6 +24,7 @@ import re
 import time
 from dataclasses import dataclass
 from typing import Iterable, Optional
+from urllib.parse import urlsplit, urlunsplit
 
 import httpx
 from loguru import logger
@@ -72,6 +73,34 @@ COLUMN_CODE_TO_CATEGORY = {
 
 UNCLASSIFIED = "0"
 
+CAAC_HOSTS = frozenset({"www.caac.gov.cn", "caac.gov.cn"})
+
+# 新版栏目代码 → 分类 ID（URL 里的 /xxgk/fdzdgknr/<CODE>/，大小写不敏感）
+NEW_COLUMN_CODE_TO_CATEGORY = {
+    "TZGG": "9",      # 通知公告
+    "ZCFB": "10",     # 政策发布
+    "ZCJD": "11",     # 政策解读
+    "TJSJ": "12",     # 统计数据
+    "FLFG": "47",     # 法律法规
+    "MHGZ": "13",     # 民航规章
+    "GFXWJ": "14",    # 规范性文件
+    "BZGF": "15",     # 标准规范
+    "DWGX": "16",     # 对外关系
+    "GATHZ": "17",    # 港澳台合作
+    "GJGY": "18",     # 国际公约
+    "RSXX": "19",     # 人事信息
+    "CZXX": "20",     # 财政信息
+    "FZGH": "21",     # 发展规划
+    "ZDXM": "22",     # 重大项目
+    "XZQL": "23",     # 行政权力
+    "ZFGW": "24",     # 政府公文
+    "JGZN": "25",     # 机构职能
+    "DWZC": "26",     # 对外政策
+    "ZFDXAL": "27",   # 执法典型案例
+    "JYTADF": "28",   # 建议提案答复
+    "ZFWZNDBB": "29", # 政府网站年度报表
+}
+
 # 用于"拉全量"的宽关键词。检索 API 必须带 qt，没有"列出全部"的能力，
 # 所以靠多关键词并集 + timeOption/days 窗口来覆盖近 N 天的更新。
 # 召回测试（30 天窗口，对照 data/regulations.json 已知 17 篇）漏了
@@ -92,22 +121,66 @@ class SearchHit:
     doc_date: str
     site_name: str
     file_type: str
-    # Optional metadata supplied by authoritative list sources (was5).  so-gov
-    # hits leave these empty and rely on the detail-page enrichment instead.
+    # Optional metadata supplied by authoritative list sources (jpaas / was5).
+    # so-gov hits leave these empty and rely on detail-page enrichment instead.
     doc_number: str = ""
     validity: str = ""
     office_unit: str = ""
+    category_id: str = ""
+
+
+def normalize_caac_url(url: str) -> str:
+    """规范化民航局文档 URL，用于跨源精确去重。
+
+    - 新版 ``/xxgk/fdzdgknr/`` 链接统一为 ``https://www.caac.gov.cn``，保留原始 path；
+    - 旧版 ``/XXGK/XXGK/`` 链接保持 ``http://www.caac.gov.cn``（兼容历史 state 与 was5）；
+    - 其他域名（如地区管理局子域名）或空串原样返回。
+    """
+    cleaned = (url or "").strip()
+    if not cleaned:
+        return ""
+    parsed = urlsplit(cleaned)
+    path = parsed.path or ""
+    path_lower = path.lower()
+    host = (parsed.hostname or "").lower()
+
+    is_caac_or_relative = (not parsed.scheme and not parsed.netloc) or (host in CAAC_HOSTS)
+    if not is_caac_or_relative:
+        return cleaned
+
+    if path_lower.startswith("/xxgk/fdzdgknr/"):
+        return urlunsplit(("https", "www.caac.gov.cn", path, parsed.query, parsed.fragment))
+    if path_lower.startswith("/xxgk/xxgk/"):
+        return urlunsplit(("http", "www.caac.gov.cn", path, parsed.query, parsed.fragment))
+    return cleaned
 
 
 def classify_url(url: str) -> str:
     """按 URL 路径把文档归到分类 ID；无法识别返回 UNCLASSIFIED。"""
     if not url:
         return UNCLASSIFIED
+    cleaned = url.strip()
     marker = "/XXGK/XXGK/"
-    if marker in url:
-        tail = url.split(marker, 1)[1]
+    if marker in cleaned:
+        tail = cleaned.split(marker, 1)[1]
         code = tail.split("/", 1)[0].upper()
         return COLUMN_CODE_TO_CATEGORY.get(code, UNCLASSIFIED)
+
+    parsed = urlsplit(cleaned)
+    path = parsed.path or ""
+    path_lower = path.lower()
+    new_marker = "/xxgk/fdzdgknr/"
+    if new_marker in path_lower:
+        host = (parsed.hostname or "").lower()
+        if host and host not in CAAC_HOSTS:
+            return UNCLASSIFIED
+        if path_lower.endswith("/") or path_lower.endswith("/index.html"):
+            return UNCLASSIFIED
+        tail = path_lower.split(new_marker, 1)[1]
+        if "/" not in tail:
+            return UNCLASSIFIED
+        code = tail.split("/", 1)[0].upper()
+        return NEW_COLUMN_CODE_TO_CATEGORY.get(code, UNCLASSIFIED)
     return UNCLASSIFIED
 
 
@@ -255,7 +328,7 @@ class SoGovSearch:
             if not docs:
                 break
 
-            first_url = ((docs[0].get("data") or {}).get("url") or "")
+            first_url = normalize_caac_url((docs[0].get("data") or {}).get("url") or "")
             if page > 1 and first_url in seen_first:
                 # 超过 maxPage 后服务端会回到第 1 页，说明已到上限
                 logger.info(f"[so-gov] keyword={keyword} hit maxPage at page={page}, stop")
@@ -265,7 +338,7 @@ class SoGovSearch:
 
             for item in docs:
                 raw = item.get("data") or {}
-                url = (raw.get("url") or "").strip()
+                url = normalize_caac_url((raw.get("url") or "").strip())
                 if not url:
                     continue
                 api_date = (raw.get("docDate") or "").strip()
@@ -315,7 +388,7 @@ class SoGovSearch:
             fresh = 0
             for item in docs:
                 raw = item.get("data") or {}
-                url = (raw.get("url") or "").strip()
+                url = normalize_caac_url((raw.get("url") or "").strip())
                 if not url:
                     continue
                 api_date = (raw.get("docDate") or "").strip()
@@ -352,7 +425,7 @@ class SoGovSearch:
         hits: list[SearchHit] = []
         for item in data.get("resultDocs") or []:
             raw = item.get("data") or {}
-            url = (raw.get("url") or "").strip()
+            url = normalize_caac_url((raw.get("url") or "").strip())
             if not url:
                 continue
             api_date = (raw.get("docDate") or "").strip()

@@ -351,5 +351,368 @@ class StorageLoadFailureTests(unittest.TestCase):
                     storage.load()
 
 
+class LegacyUrlMigrationDetectionTests(unittest.TestCase):
+    def test_url_path_helpers(self):
+        from src.storage import is_legacy_xxgk_url, is_new_xxgk_url
+
+        self.assertTrue(is_legacy_xxgk_url("http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t1.html"))
+        self.assertFalse(is_legacy_xxgk_url("https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/202612/t1.html"))
+        self.assertTrue(is_new_xxgk_url("https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/202612/t1.html"))
+        self.assertFalse(is_new_xxgk_url("http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t1.html"))
+
+    def test_detect_changes_migrates_by_doc_number_and_suppresses_notification(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            storage = Storage(str(Path(tmp) / "regulations.json"))
+            old_url = "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202610/t20261027_231948.html"
+            new_url = "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/202610/t20261027_231948.html"
+            storage.save(StorageState(
+                last_check="2026-10-27T00:00:00",
+                documents={
+                    "14": [{
+                        "title": "关于加强民航专业工程施工工期管理的通知",
+                        "url": old_url,
+                        "category": "规范性文件",
+                        "category_id": "14",
+                        "doc_number": "民航规〔2026〕24 号",
+                        "publish_date": "2026-10-23",
+                    }],
+                },
+            ))
+            incoming = Document(
+                title="关于加强民航专业工程施工工期管理的通知",
+                url=new_url,
+                category="规范性文件",
+                category_id="14",
+                doc_number="民航规〔2026〕24号",
+                office_unit="",
+                publish_date="2026-10-23",
+            )
+
+            changes = storage.detect_changes({"14": [incoming]})
+
+            self.assertEqual(0, changes.new_count)
+            self.assertEqual(1, changes.reposted_count)
+            self.assertEqual({old_url: new_url}, changes.migrated_urls)
+
+    def test_detect_changes_disambiguates_duplicate_doc_number_or_skips(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            storage = Storage(str(Path(tmp) / "regulations.json"))
+            old_a = "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202601/t1.html"
+            old_b = "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202602/t2.html"
+            storage.save(StorageState(
+                last_check="2026-02-01T00:00:00",
+                documents={
+                    "9": [
+                        {
+                            "title": "关于开展冬季运行保障专项检查的通知",
+                            "url": old_a,
+                            "category_id": "9",
+                            "doc_number": "民航电〔2026〕1号",
+                            "publish_date": "2026-01-10",
+                        },
+                        {
+                            "title": "关于开展春季运行保障专项检查的通知",
+                            "url": old_b,
+                            "category_id": "9",
+                            "doc_number": "民航电〔2026〕1号",
+                            "publish_date": "2026-02-10",
+                        },
+                    ],
+                },
+            ))
+            unique_match = Document(
+                title="关于开展春季运行保障专项检查的通知",
+                url="https://www.caac.gov.cn/xxgk/fdzdgknr/tzgg/202602/t2.html",
+                category="通知公告",
+                category_id="9",
+                doc_number="民航电〔2026〕1号",
+                office_unit="",
+                publish_date="2026-02-10",
+            )
+            changes = storage.detect_changes({"9": [unique_match]})
+            self.assertEqual({old_b: unique_match.url}, changes.migrated_urls)
+            self.assertEqual(0, changes.new_count)
+
+            ambiguous = Document(
+                title="关于其他事项的补充通知文件",
+                url="https://www.caac.gov.cn/xxgk/fdzdgknr/tzgg/202603/t3.html",
+                category="通知公告",
+                category_id="9",
+                doc_number="民航电〔2026〕1号",
+                office_unit="",
+                publish_date="2026-03-10",
+            )
+            changes_amb = storage.detect_changes({"9": [ambiguous]})
+            self.assertEqual({}, changes_amb.migrated_urls)
+
+    def test_detect_changes_migrates_title_and_date_across_all_categories(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            storage = Storage(str(Path(tmp) / "regulations.json"))
+            old_notice = "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202611/t100.html"
+            new_notice = "https://www.caac.gov.cn/xxgk/fdzdgknr/tzgg/202611/t100.html"
+            old_short = "http://www.caac.gov.cn/XXGK/XXGK/TZTG/202611/t101.html"
+            new_short = "https://www.caac.gov.cn/xxgk/fdzdgknr/tzgg/202611/t101.html"
+            old_reply = "http://www.caac.gov.cn/XXGK/XXGK/JYTADF/202611/t200.html"
+            new_reply = "https://www.caac.gov.cn/xxgk/fdzdgknr/jytadf/202611/t200.html"
+            storage.save(StorageState(
+                last_check="2026-11-11T00:00:00",
+                documents={
+                    "9": [
+                        {
+                            "title": "关于开展专项检查的通知",
+                            "url": old_notice,
+                            "category_id": "9",
+                            "doc_number": "",
+                            "publish_date": "2026-11-11",
+                        },
+                        {
+                            "title": "重要通知",
+                            "url": old_short,
+                            "category_id": "9",
+                            "doc_number": "",
+                            "publish_date": "2026-11-11",
+                        },
+                    ],
+                    "28": [{
+                        "title": "对十四届全国人大三次会议第1234号建议的答复",
+                        "url": old_reply,
+                        "category_id": "28",
+                        "doc_number": "",
+                        "sign_date": "2026-11-05",
+                    }],
+                },
+            ))
+
+            changes = storage.detect_changes({
+                "9": [
+                    Document(
+                        title="关于开展专项检查的通知",
+                        url=new_notice,
+                        category="通知公告",
+                        category_id="9",
+                        doc_number="",
+                        office_unit="",
+                        publish_date="2026-11-11",
+                    ),
+                    Document(
+                        title="重要通知",
+                        url=new_short,
+                        category="通知公告",
+                        category_id="9",
+                        doc_number="",
+                        office_unit="",
+                        publish_date="2026-11-11",
+                    ),
+                ],
+                "28": [
+                    Document(
+                        title="对十四届全国人大三次会议第1234号建议的答复",
+                        url=new_reply,
+                        category="建议提案答复",
+                        category_id="28",
+                        doc_number="",
+                        office_unit="",
+                        sign_date="2026-11-05",
+                    ),
+                ],
+            })
+
+            self.assertEqual(
+                {old_notice: new_notice, old_reply: new_reply},
+                changes.migrated_urls,
+            )
+            self.assertEqual(1, changes.new_count)
+            self.assertEqual(new_short, changes.new_documents["9"][0].url)
+            self.assertEqual(2, changes.reposted_count)
+
+    def test_non_legacy_to_new_in_notice_category_still_counts_as_new(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            storage = Storage(str(Path(tmp) / "regulations.json"))
+            storage.save(StorageState(
+                last_check="2026-11-11T00:00:00",
+                documents={
+                    "9": [{
+                        "title": "关于开展专项检查的通知",
+                        "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/tzgg/202611/t1.html",
+                        "category_id": "9",
+                        "doc_number": "",
+                        "publish_date": "2026-11-11",
+                    }],
+                },
+            ))
+            changes = storage.detect_changes({
+                "9": [Document(
+                    title="关于开展专项检查的通知",
+                    url="https://www.caac.gov.cn/xxgk/fdzdgknr/tzgg/202611/t2.html",
+                    category="通知公告",
+                    category_id="9",
+                    doc_number="",
+                    office_unit="",
+                    publish_date="2026-11-11",
+                )],
+            })
+            self.assertEqual({}, changes.migrated_urls)
+            self.assertEqual(1, changes.new_count)
+            self.assertEqual(0, changes.reposted_count)
+
+
+class ApplyUrlMigrationsTests(unittest.TestCase):
+    def test_updates_state_downloads_js_preserves_pdf_and_leaves_r2_untouched(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = Path(tmp) / "data"
+            js_dir = Path(tmp) / "JS"
+            data_dir.mkdir()
+            js_dir.mkdir()
+            storage = Storage(str(data_dir / "regulations.json"))
+
+            old_reg = "http://www.caac.gov.cn/XXGK/XXGK/MHGZ/202612/t1.html"
+            new_reg = "https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/202612/t1.html"
+            old_norm = "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202610/t2.html"
+            new_norm = "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/202610/t2.html"
+            old_coll = "http://www.caac.gov.cn/XXGK/XXGK/BZGF/202611/t3.html"
+            new_coll = "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/202611/t3.html"
+
+            storage.save(StorageState(
+                last_check="2026-12-01T00:00:00",
+                documents={
+                    "13": [{
+                        "title": "规章一",
+                        "url": old_reg,
+                        "doc_number": "CCAR-21-R6",
+                        "validity": "有效",
+                        "office_unit": "政策法规司",
+                        "pdf_url": "https://flighttoolbox.hudawang.cn/regulation/ccar21.pdf",
+                    }],
+                    "14": [{
+                        "title": "规范一",
+                        "url": old_norm,
+                        "doc_number": "民航规〔2026〕24号",
+                        "validity": "有效",
+                        "publish_date": "2026-10-23",
+                    }],
+                    "15": [
+                        {
+                            "title": "标准三（旧）",
+                            "url": old_coll,
+                            "doc_number": "MH/T 100-2026",
+                            "office_unit": "适航司",
+                            "pdf_url": "https://flighttoolbox.hudawang.cn/specification/mht100.pdf",
+                        },
+                        {
+                            "title": "标准三（新）",
+                            "url": new_coll,
+                            "doc_number": "MH/T 100-2026",
+                            "office_unit": "",
+                        },
+                        # Unrelated preexisting duplicate should not be touched
+                        {"title": "无关重复1", "url": "https://example.test/keep-dup"},
+                        {"title": "无关重复2", "url": "https://example.test/keep-dup"},
+                    ],
+                },
+            ))
+
+            storage.save_download_index({
+                old_reg: {"relative_path": "regulation/ccar21.pdf", "updated_at": "2026-12-01"},
+                old_coll: {"relative_path": "specification/old.pdf", "updated_at": "2026-11-01"},
+                new_coll: {"relative_path": "specification/new.pdf", "updated_at": "2026-11-02"},
+            })
+
+            r2_path = data_dir / "r2_uploads.json"
+            r2_raw = '{"records": {"regulation/ccar21.pdf": {"r2_url": "https://flighttoolbox.hudawang.cn/regulation/ccar21.pdf"}}}\n'
+            r2_path.write_text(r2_raw, encoding="utf-8", newline="\n")
+
+            from src.storage import _write_js_data, _write_json_data
+
+            norm_rows = [{
+                "title": "规范一",
+                "url": old_norm,
+                "doc_type": "规范性文件",
+                "validity": "有效",
+                "sign_date": "2026年10月23日",
+                "publish_date": "2026年10月23日",
+                "doc_number": "民航规〔2026〕24号",
+                "office_unit": "机场司",
+                "file_number": "文号：民航规〔2026〕24号",
+                "pdf_url": "https://flighttoolbox.hudawang.cn/normative/n1.pdf",
+            }]
+            _write_js_data(js_dir / "normative.js", norm_rows, "normativeData")
+            _write_json_data(js_dir / "normative.json", norm_rows)
+
+            spec_rows = [
+                {
+                    "title": "标准三（旧）",
+                    "url": old_coll,
+                    "doc_type": "标准规范",
+                    "validity": "有效",
+                    "publish_date": "2026年11月01日",
+                    "doc_number": "MH/T 100-2026",
+                    "office_unit": "适航司",
+                    "pdf_url": "https://flighttoolbox.hudawang.cn/specification/mht100.pdf",
+                },
+                {
+                    "title": "标准三（新）",
+                    "url": new_coll,
+                    "doc_type": "标准规范",
+                    "validity": "有效",
+                    "publish_date": "2026年11月01日",
+                    "doc_number": "MH/T 100-2026",
+                    "office_unit": "",
+                },
+            ]
+            _write_js_data(js_dir / "specification.js", spec_rows, "standardData")
+            _write_json_data(js_dir / "specification.json", spec_rows)
+
+            counts = storage.apply_url_migrations(
+                {old_reg: new_reg, old_norm: new_norm, old_coll: new_coll},
+                js_dir=str(js_dir),
+            )
+
+            self.assertEqual({"state": 3, "downloads": 2, "js": 2}, counts)
+            self.assertEqual(r2_raw, r2_path.read_text(encoding="utf-8"))
+
+            # Verify state documents + legacy top-level arrays
+            raw_state = json.loads((data_dir / "regulations.json").read_text(encoding="utf-8"))
+            self.assertEqual([new_reg], [r["url"] for r in raw_state["documents"]["13"]])
+            self.assertEqual([new_reg], [r["url"] for r in raw_state["regulations"]])
+            self.assertEqual([new_norm], [r["url"] for r in raw_state["normatives"]])
+            spec_state = raw_state["documents"]["15"]
+            self.assertEqual(3, len(spec_state))
+            self.assertEqual(new_coll, spec_state[0]["url"])
+            self.assertEqual("标准三（新）", spec_state[0]["title"])
+            self.assertEqual("适航司", spec_state[0]["office_unit"])
+            self.assertEqual(
+                "https://flighttoolbox.hudawang.cn/specification/mht100.pdf",
+                spec_state[0]["pdf_url"],
+            )
+            # In-memory cache refreshed too
+            self.assertEqual([new_reg], [r["url"] for r in storage.load().documents["13"]])
+
+            # Verify downloads.json: relative_path kept, existing new_coll not overwritten
+            dl = storage.load_download_index()
+            self.assertNotIn(old_reg, dl)
+            self.assertNotIn(old_coll, dl)
+            self.assertEqual("regulation/ccar21.pdf", dl[new_reg]["relative_path"])
+            self.assertEqual("specification/new.pdf", dl[new_coll]["relative_path"])
+
+            # Verify JS preserves key order, file_number, and pdf_url
+            migrated_norm = json.loads((js_dir / "normative.json").read_text(encoding="utf-8"))
+            self.assertEqual(new_norm, migrated_norm[0]["url"])
+            self.assertEqual(list(norm_rows[0].keys()), list(migrated_norm[0].keys()))
+            self.assertEqual("文号：民航规〔2026〕24号", migrated_norm[0]["file_number"])
+            self.assertEqual(
+                "https://flighttoolbox.hudawang.cn/normative/n1.pdf",
+                migrated_norm[0]["pdf_url"],
+            )
+            migrated_spec = json.loads((js_dir / "specification.json").read_text(encoding="utf-8"))
+            self.assertEqual(1, len(migrated_spec))
+            self.assertEqual(new_coll, migrated_spec[0]["url"])
+            self.assertEqual(
+                "https://flighttoolbox.hudawang.cn/specification/mht100.pdf",
+                migrated_spec[0]["pdf_url"],
+            )
+            # Confirm JS file is LF only
+            self.assertNotIn("\r\n", (js_dir / "normative.js").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()

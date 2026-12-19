@@ -697,6 +697,27 @@ def main() -> int:
                         if cat not in baseline_categories
                     }
 
+                # Upgrade retired /XXGK/XXGK/ URLs in place when their new
+                # /xxgk/fdzdgknr/ equivalents appear. apply_url_migrations()
+                # refreshes storage._state so update_state() keeps the new URLs
+                # even after the matched docs are filtered out via reposted_urls.
+                if changes.migrated_urls and not args.dry_run:
+                    migration_counts = storage.apply_url_migrations(
+                        changes.migrated_urls, js_dir=str(JS_DIR)
+                    )
+                    stored_documents = storage.load().documents
+                    logger.info(
+                        f"Migrated {len(changes.migrated_urls)} legacy URL(s) in place "
+                        f"(state={migration_counts.get('state', 0)}, "
+                        f"downloads={migration_counts.get('downloads', 0)}, "
+                        f"js={migration_counts.get('js', 0)})"
+                    )
+                elif changes.migrated_urls and args.dry_run:
+                    logger.info(
+                        f"Dry-run: would migrate {len(changes.migrated_urls)} "
+                        "legacy URL(s) in place"
+                    )
+
                 # Drop CAAC re-posts (same document re-published under a new
                 # URL) so they never reach state, JS export, or notifications.
                 reposted_urls = {

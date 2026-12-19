@@ -70,6 +70,28 @@ def _compact(value: str) -> str:
     return re.sub(r"\s+", "", value or "")
 
 
+def _normalize_date_for_match(value: str) -> str:
+    """Normalize YYYY-MM-DD / YYYY年M月D日 / YYYY/M/D dates to ISO YYYY-MM-DD."""
+    text = (value or "").strip()
+    if not text:
+        return ""
+    match = re.fullmatch(r"(\d{4})[-/年](\d{1,2})[-/月](\d{1,2})日?", text)
+    if match:
+        year, month, day = match.groups()
+        return f"{year}-{month.zfill(2)}-{day.zfill(2)}"
+    return text
+
+
+def is_legacy_xxgk_url(url: str) -> bool:
+    """True if URL uses the retired CAAC /XXGK/XXGK/ path."""
+    return "/xxgk/xxgk/" in (url or "").lower()
+
+
+def is_new_xxgk_url(url: str) -> bool:
+    """True if URL uses the new CAAC /xxgk/fdzdgknr/ path."""
+    return "/xxgk/fdzdgknr/" in (url or "").lower()
+
+
 def build_pdf_url_fallback(data_path: str) -> tuple[dict[str, str], dict[str, str]]:
     """Reconstruct historical PDF URLs from the committed data indexes.
 
@@ -175,6 +197,7 @@ class ChangeResult:
     new_documents: dict = field(default_factory=dict)
     updated_documents: dict = field(default_factory=dict)
     reposted_documents: dict = field(default_factory=dict)
+    migrated_urls: dict[str, str] = field(default_factory=dict)
 
     @property
     def has_changes(self) -> bool:
@@ -297,6 +320,130 @@ def _doc_field_value(doc_data: Any, field_name: str) -> str:
 def _doc_signature(doc_data: Any) -> tuple[str, ...]:
     """Build a comparable signature for change detection"""
     return tuple(_doc_field_value(doc_data, name) for name in TRACKED_CHANGE_FIELDS)
+
+
+def _unique_doc_url(docs: list) -> str:
+    """Return the single URL shared by docs, or empty string if zero or multiple."""
+    urls = {
+        url for item in docs
+        if (url := _doc_field_value(item, "url"))
+    }
+    return next(iter(urls)) if len(urls) == 1 else ""
+
+
+def _find_migrated_legacy_match(doc: Any, known_docs: list) -> str:
+    """Find the unique legacy /XXGK/XXGK/ URL superseded by a new /xxgk/fdzdgknr/ URL.
+
+    Applies strictly to legacy -> new transitions across all 22 categories:
+    1. Same non-empty _compact(doc_number); if ambiguous, disambiguate with
+       _compact(title) + publish_date, otherwise skip.
+    2. Same non-empty _compact(title) (length >= 6) plus matching publish_date
+       or sign_date.
+    """
+    new_url = _doc_field_value(doc, "url")
+    if not is_new_xxgk_url(new_url):
+        return ""
+
+    legacy_docs = [
+        known for known in known_docs
+        if is_legacy_xxgk_url(_doc_field_value(known, "url"))
+    ]
+    if not legacy_docs:
+        return ""
+
+    doc_number = _compact(_doc_field_value(doc, "doc_number"))
+    doc_title = _compact(_doc_field_value(doc, "title"))
+    publish_date = _normalize_date_for_match(_doc_field_value(doc, "publish_date"))
+    sign_date = _normalize_date_for_match(_doc_field_value(doc, "sign_date"))
+
+    if doc_number:
+        number_matches = [
+            known for known in legacy_docs
+            if _compact(_doc_field_value(known, "doc_number")) == doc_number
+        ]
+        if number_matches:
+            unique_url = _unique_doc_url(number_matches)
+            if unique_url:
+                return unique_url
+            if doc_title and publish_date:
+                narrowed = [
+                    known for known in number_matches
+                    if _compact(_doc_field_value(known, "title")) == doc_title
+                    and _normalize_date_for_match(_doc_field_value(known, "publish_date")) == publish_date
+                ]
+                return _unique_doc_url(narrowed)
+            return ""
+
+    if len(doc_title) >= 6 and (publish_date or sign_date):
+        title_date_matches = []
+        for known in legacy_docs:
+            if _compact(_doc_field_value(known, "title")) != doc_title:
+                continue
+            known_pub = _normalize_date_for_match(_doc_field_value(known, "publish_date"))
+            known_sign = _normalize_date_for_match(_doc_field_value(known, "sign_date"))
+            if (publish_date and publish_date == known_pub) or (sign_date and sign_date == known_sign):
+                title_date_matches.append(known)
+        return _unique_doc_url(title_date_matches)
+
+    return ""
+
+
+def _merge_migrated_row(preferred: dict, fallback: dict) -> dict:
+    """Merge two rows collapsing onto the same URL, keeping non-empty fields."""
+    merged = dict(preferred)
+    pref_pdf = _normalize_pdf_url(str(merged.get("pdf_url", "") or "").strip())
+    fb_pdf = _normalize_pdf_url(str(fallback.get("pdf_url", "") or "").strip())
+    if pref_pdf:
+        merged["pdf_url"] = pref_pdf
+    elif fb_pdf:
+        merged["pdf_url"] = fb_pdf
+
+    for key, value in fallback.items():
+        if key in ("url", "pdf_url"):
+            continue
+        if not str(merged.get(key, "") or "").strip() and str(value or "").strip():
+            merged[key] = value
+    return merged
+
+
+def _migrate_row_list(rows: list, clean_map: dict[str, str]) -> tuple[list, int]:
+    """Replace mapped URLs in a row list and merge collisions on target URLs."""
+    target_urls = set(clean_map.values())
+    result: list = []
+    index_by_url: dict[str, tuple[int, bool]] = {}
+    migrated_count = 0
+
+    for row in rows:
+        if not isinstance(row, dict):
+            result.append(row)
+            continue
+
+        orig_url = str(row.get("url", "")).strip()
+        target_url = clean_map.get(orig_url, orig_url)
+        is_migrated = target_url != orig_url
+        updated_row = dict(row)
+        if is_migrated:
+            updated_row["url"] = target_url
+            migrated_count += 1
+
+        if target_url in target_urls:
+            if target_url in index_by_url:
+                idx, prev_is_migrated = index_by_url[target_url]
+                prev_row = result[idx]
+                if is_migrated:
+                    result[idx] = _merge_migrated_row(prev_row, updated_row)
+                elif prev_is_migrated:
+                    result[idx] = _merge_migrated_row(updated_row, prev_row)
+                    index_by_url[target_url] = (idx, False)
+                else:
+                    result[idx] = _merge_migrated_row(prev_row, updated_row)
+            else:
+                index_by_url[target_url] = (len(result), is_migrated)
+                result.append(updated_row)
+        else:
+            result.append(updated_row)
+
+    return result, migrated_count
 
 
 def _is_repost(doc: Any, known_docs: list) -> bool:
@@ -555,6 +702,7 @@ class Storage:
         new_documents = {}
         updated_documents = {}
         reposted_documents = {}
+        migrated_urls: dict[str, str] = {}
 
         for cat_id, docs in current_documents.items():
             known_by_url = {}
@@ -571,7 +719,12 @@ class Storage:
             for doc in docs:
                 known_doc = known_by_url.get(doc.url)
                 if known_doc is None:
-                    if _is_repost(doc, known_docs):
+                    migrated_old_url = _find_migrated_legacy_match(doc, known_docs)
+                    if migrated_old_url:
+                        if migrated_old_url not in migrated_urls:
+                            migrated_urls[migrated_old_url] = doc.url
+                        reposted_docs.append(doc)
+                    elif _is_repost(doc, known_docs):
                         reposted_docs.append(doc)
                     else:
                         new_docs.append(doc)
@@ -600,7 +753,11 @@ class Storage:
             new_documents=new_documents,
             updated_documents=updated_documents,
             reposted_documents=reposted_documents,
+            migrated_urls=migrated_urls,
         )
+
+        if migrated_urls:
+            logger.info(f"Detected {len(migrated_urls)} legacy -> new URL migrations")
         
         if result.has_changes:
             logger.info(
@@ -649,6 +806,80 @@ class Storage:
         }
         atomic_write_json(self.download_index_path, payload)
         logger.info(f"Download index saved: {len(records)} entries")
+
+    def apply_url_migrations(self, url_map: dict[str, str], js_dir: str = "JS") -> dict[str, int]:
+        """Replace legacy URLs with new URLs in state, downloads index, and JS exports.
+
+        Merges duplicate rows when the target URL already exists while preserving
+        existing ``pdf_url`` and non-empty metadata fields (including ``file_number``).
+        Never modifies ``data/r2_uploads.json``.
+
+        Returns per-store replacement counts.
+        """
+        counts = {"state": 0, "downloads": 0, "js": 0}
+        clean_map = {
+            str(old).strip(): str(new).strip()
+            for old, new in (url_map or {}).items()
+            if str(old).strip() and str(new).strip() and str(old).strip() != str(new).strip()
+        }
+        if not clean_map:
+            return counts
+
+        state = self.load()
+        updated_documents: dict[str, list] = {}
+        for cat_id, rows in state.documents.items():
+            if not isinstance(rows, list):
+                updated_documents[cat_id] = rows
+                continue
+            new_rows, migrated = _migrate_row_list(rows, clean_map)
+            counts["state"] += migrated
+            updated_documents[cat_id] = new_rows
+        if counts["state"]:
+            # save() refreshes both top-level legacy arrays and self._state.
+            self.save(StorageState(last_check=state.last_check, documents=updated_documents))
+
+        download_index = self.load_download_index()
+        if download_index:
+            updated_downloads: dict[str, dict] = {}
+            for url, record in download_index.items():
+                if url in clean_map:
+                    new_url = clean_map[url]
+                    counts["downloads"] += 1
+                    if new_url in download_index or new_url in updated_downloads:
+                        continue
+                    updated_downloads[new_url] = record
+                else:
+                    updated_downloads[url] = record
+            if counts["downloads"]:
+                self.save_download_index(updated_downloads)
+
+        js_root = Path(js_dir)
+        for config in JS_EXPORT_CONFIG.values():
+            js_path = js_root / config["filename"]
+            json_path = js_path.with_suffix(".json")
+            existing_rows = _read_js_data(js_path)
+            if not existing_rows and not js_path.exists() and json_path.exists():
+                try:
+                    parsed = json.loads(json_path.read_text(encoding="utf-8"))
+                    if isinstance(parsed, list):
+                        existing_rows = [row for row in parsed if isinstance(row, dict)]
+                except (OSError, json.JSONDecodeError) as e:
+                    logger.warning(f"Failed to read JSON file {json_path}: {e}")
+                    existing_rows = []
+            if not existing_rows:
+                continue
+            new_rows, migrated = _migrate_row_list(existing_rows, clean_map)
+            if not migrated:
+                continue
+            counts["js"] += migrated
+            _write_js_data(js_path, new_rows, config["export_name"])
+            _write_json_data(json_path, new_rows)
+
+        logger.info(
+            "Applied URL migrations: "
+            + ", ".join(f"{store}={count}" for store, count in counts.items())
+        )
+        return counts
 
     def purge_documents(self, urls: set[str], js_dir: str = "JS") -> dict[str, int]:
         """Remove documents by URL from state, download/R2 indexes and JS exports.
