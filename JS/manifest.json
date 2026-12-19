@@ -1,22 +1,22 @@
 {
   "version": 1,
   "source": "CAAC",
-  "lastUpdated": "2026-12-19T14:54:16Z",
+  "lastUpdated": "2026-12-19T15:18:31Z",
   "basePath": "data/v1",
   "files": {
     "regulation": {
       "label": "民航规章",
       "filename": "regulation.json",
       "path": "data/v1/regulation.json",
-      "count": 315,
-      "sha256": "826e4f053700ac994fd441bbdfaefd15ab2dc150fbfc5f946540f8aec7f8302a"
+      "count": 320,
+      "sha256": "6b63a0e7e608a99d4a22a2a95e9bd49859ca67cc7683dde1d8bb66d11cd5ef46"
     },
     "normative": {
       "label": "规范性文件",
       "filename": "normative.json",
       "path": "data/v1/normative.json",
-      "count": 1375,
-      "sha256": "65619901db7e9d013d9537c9dc4731f40f7d2ebb2cf81dc357bdaba8a47f599a"
+      "count": 1378,
+      "sha256": "766e2d90542f76a5cf6de76cfc8ef218aa5a2c75108f437fc5cec4d6549b2e8a"
     },
     "specification": {
       "label": "标准规范",
@@ -26,5 +26,5 @@
       "sha256": "f568cef2fe73afcc0cf512e28e0b0ea7cd47430a2cbc58462f8593f17b14ad9f"
     }
   },
-  "totalCount": 2859
+  "totalCount": 2867
 }

@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-17T22:34:36.884567",
+  "last_update": "2026-12-19T23:18:22.127233",
   "records": {
     "regulation/交通运输部令2025年第9号运输类旋翼航空器适航规定.pdf": {
       "r2_url": "https://flighttoolbox.hudawang.cn/regulation/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8%E4%BB%A42025%E5%B9%B4%E7%AC%AC9%E5%8F%B7%E8%BF%90%E8%BE%93%E7%B1%BB%E6%97%8B%E7%BF%BC%E8%88%AA%E7%A9%BA%E5%99%A8%E9%80%82%E8%88%AA%E8%A7%84%E5%AE%9A.pdf",
@@ -11976,6 +11976,18 @@
     "other/追加企业资质核查材料自查表 .pdf.pdf": {
       "r2_url": "https://flighttoolbox.hudawang.cn/other/%E8%BF%BD%E5%8A%A0%E4%BC%81%E4%B8%9A%E8%B5%84%E8%B4%A8%E6%A0%B8%E6%9F%A5%E6%9D%90%E6%96%99%E8%87%AA%E6%9F%A5%E8%A1%A8%20.pdf.pdf",
       "file_size": 231416
+    },
+    "normative/民航规〔2026〕33 号民用航空油料供应企业适航批准书合格审定程序.pdf": {
+      "r2_url": "https://flighttoolbox.hudawang.cn/normative/%E6%B0%91%E8%88%AA%E8%A7%84%E3%80%942026%E3%80%9533%20%E5%8F%B7%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E6%B2%B9%E6%96%99%E4%BE%9B%E5%BA%94%E4%BC%81%E4%B8%9A%E9%80%82%E8%88%AA%E6%89%B9%E5%87%86%E4%B9%A6%E5%90%88%E6%A0%BC%E5%AE%A1%E5%AE%9A%E7%A8%8B%E5%BA%8F.pdf",
+      "file_size": 862488
+    },
+    "normative/民航规〔2026〕31 号民用航空器适航批准和管理程序.pdf": {
+      "r2_url": "https://flighttoolbox.hudawang.cn/normative/%E6%B0%91%E8%88%AA%E8%A7%84%E3%80%942026%E3%80%9531%20%E5%8F%B7%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%99%A8%E9%80%82%E8%88%AA%E6%89%B9%E5%87%86%E5%92%8C%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F.pdf",
+      "file_size": 1450287
+    },
+    "normative/民航规〔2026〕32 号民用航空器国籍登记和民用无人驾驶航空器实名登记管理程序.pdf": {
+      "r2_url": "https://flighttoolbox.hudawang.cn/normative/%E6%B0%91%E8%88%AA%E8%A7%84%E3%80%942026%E3%80%9532%20%E5%8F%B7%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E5%99%A8%E5%9B%BD%E7%B1%8D%E7%99%BB%E8%AE%B0%E5%92%8C%E6%B0%91%E7%94%A8%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E8%88%AA%E7%A9%BA%E5%99%A8%E5%AE%9E%E5%90%8D%E7%99%BB%E8%AE%B0%E7%AE%A1%E7%90%86%E7%A8%8B%E5%BA%8F.pdf",
+      "file_size": 807605
     }
   }
 }
