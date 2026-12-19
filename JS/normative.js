@@ -1,7 +1,7 @@
 var data = [
   {
     "title": "关于加强民航专业工程施工工期管理的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202610/t20261027_231948.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_5dd0f0ae37c24dd5a86b4a7be82c8277.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年10月23日",
@@ -13,7 +13,7 @@ var data = [
   },
   {
     "title": "民航专业工程建设项目 《建设工程质量管理条例》第六十四条行政处罚裁量基准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260923_231775.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912841294.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年09月21日",
@@ -25,7 +25,7 @@ var data = [
   },
   {
     "title": "民航局关于印发 《民航专业工程建设项目远程异地评标工作细则》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260921_231761.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912841259.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年09月21日",
@@ -37,7 +37,7 @@ var data = [
   },
   {
     "title": "《雨中着陆》运行安全通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260921_231759.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912841236.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年09月20日",
@@ -49,7 +49,7 @@ var data = [
   },
   {
     "title": "设计保证系统建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260921_231762.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912841260.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年09月17日",
@@ -61,7 +61,7 @@ var data = [
   },
   {
     "title": "使用过的航材采购与送修管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202610/t20261008_231812.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912842066.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年09月10日",
@@ -73,7 +73,7 @@ var data = [
   },
   {
     "title": "民用航空飞行气象情报发布与交换规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260917_231740.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912841196.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年09月08日",
@@ -85,7 +85,7 @@ var data = [
   },
   {
     "title": "航空器拆解",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202610/t20261008_231811.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912842065.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年09月07日",
@@ -97,7 +97,7 @@ var data = [
   },
   {
     "title": "基于飞行视角的运输机场运行保障能力反馈工作机制实施办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202608/t20260825_231600.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912840111.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年08月25日",
@@ -109,7 +109,7 @@ var data = [
   },
   {
     "title": "型号合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260701_231208.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836275.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -121,7 +121,7 @@ var data = [
   },
   {
     "title": "补充型号合格证和改装设计批准书合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260701_231201.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836268.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -133,7 +133,7 @@ var data = [
   },
   {
     "title": "技术标准规定项目批准书合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260701_231205.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836272.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -145,7 +145,7 @@ var data = [
   },
   {
     "title": "批准放行证书的签发和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260701_231206.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836273.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -157,7 +157,7 @@ var data = [
   },
   {
     "title": "生产机构审定和监督程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260701_231207.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836274.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -169,7 +169,7 @@ var data = [
   },
   {
     "title": "飞行训练中心质量管理体系建设要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260703_231219.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836307.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -181,7 +181,7 @@ var data = [
   },
   {
     "title": "设计机构审定和监督程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260701_231203.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836270.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -193,7 +193,7 @@ var data = [
   },
   {
     "title": "无生产机构许可证生产的监管程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260701_231204.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836271.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -205,7 +205,7 @@ var data = [
   },
   {
     "title": "民用航空器国籍登记和民用无人驾驶航空器实名登记管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260701_231202.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836269.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月25日",
@@ -217,7 +217,7 @@ var data = [
   },
   {
     "title": "关于加强残疾人航空运输保障能力的若干措施",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202607/t20260709_231243.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912836394.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年06月15日",
@@ -229,7 +229,7 @@ var data = [
   },
   {
     "title": "运输类飞机GNSS 干扰处置指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202605/t20260512_230807.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912812249.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年05月12日",
@@ -241,7 +241,7 @@ var data = [
   },
   {
     "title": "民用航空人员安全用药指南（第一版）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202604/t20260407_230423.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912808463.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年04月07日",
@@ -277,7 +277,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《民航专业工程质量事故报告和调查处理办法（试行）》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202604/t20260417_230571.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912809577.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年03月31日",
@@ -289,7 +289,7 @@ var data = [
   },
   {
     "title": "中国民航飞行员岗位胜任力评估专家组工作规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202603/t20260324_230326.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912807505.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年03月17日",
@@ -301,7 +301,7 @@ var data = [
   },
   {
     "title": "动力提升航空器适航标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260226_230118.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912805554.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年02月12日",
@@ -313,7 +313,7 @@ var data = [
   },
   {
     "title": "循证训练（EBT）实施管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260212_230052.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912804711.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年02月12日",
@@ -325,7 +325,7 @@ var data = [
   },
   {
     "title": "限用类无人驾驶航空器系统适航标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260226_230117.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912805553.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年02月12日",
@@ -337,7 +337,7 @@ var data = [
   },
   {
     "title": "最后进近阶段相关飞行技术",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260206_229996.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912158086.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年01月29日",
@@ -349,7 +349,7 @@ var data = [
   },
   {
     "title": "全天候运行规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260203_229954.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912157960.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年01月27日",
@@ -361,7 +361,7 @@ var data = [
   },
   {
     "title": "民航残损航空器搬移实训基地认定管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260226_230116.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912805552.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年01月26日",
@@ -372,7 +372,7 @@ var data = [
   },
   {
     "title": "运输机场飞行区地面设备自用流动加油管理指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260224_230104.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912805519.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年01月23日",
@@ -383,7 +383,7 @@ var data = [
   },
   {
     "title": "《地面运行安全间距保持指南》运行安全通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260224_230102.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912805517.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年01月20日",
@@ -394,7 +394,7 @@ var data = [
   },
   {
     "title": "基于计算机的民用无人驾驶航空器运行控制系统管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260202_229945.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912157930.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年01月16日",
@@ -406,7 +406,7 @@ var data = [
   },
   {
     "title": "民航飞行学生体能训练与锻炼指南（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202601/t20260126_229877.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912157064.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年01月12日",
@@ -418,7 +418,7 @@ var data = [
   },
   {
     "title": "航空发动机道路运输安全技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202603/t20260324_230341.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912807562.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2026年01月04日",
@@ -430,7 +430,7 @@ var data = [
   },
   {
     "title": "国外维修单位的申请和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260203_229957.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912157963.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月29日",
@@ -442,7 +442,7 @@ var data = [
   },
   {
     "title": "民航突发公共卫生事件应急演练指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202601/t20260126_229876.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912157063.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月29日",
@@ -454,7 +454,7 @@ var data = [
   },
   {
     "title": "民用机场助航灯光监控系统检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/t20251231_229637.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912155018.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月26日",
@@ -466,7 +466,7 @@ var data = [
   },
   {
     "title": "机场助航灯光系统低电流供电实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/t20251231_229638.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912155019.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月26日",
@@ -478,7 +478,7 @@ var data = [
   },
   {
     "title": "进口民用航空产品和零部件认可审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202601/t20260115_229764.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912156069.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月25日",
@@ -490,7 +490,7 @@ var data = [
   },
   {
     "title": "发动机孔探检查管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202602/t20260224_230103.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912805518.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月18日",
@@ -501,7 +501,7 @@ var data = [
   },
   {
     "title": "基于卫星定位的机场地面车辆和人员跑道侵入防范系统技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202601/t20260119_229779.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912156105.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月17日",
@@ -513,7 +513,7 @@ var data = [
   },
   {
     "title": "航空卫生培训管理办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202601/t20260126_229875.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912157062.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月16日",
@@ -525,7 +525,7 @@ var data = [
   },
   {
     "title": "航空器地面服务设备年度评估技术指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/t20251216_229414.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912153031.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月12日",
@@ -537,7 +537,7 @@ var data = [
   },
   {
     "title": "民航安全文化建设管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/t20251226_229589.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912154214.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月08日",
@@ -549,7 +549,7 @@ var data = [
   },
   {
     "title": "民航从业人员安全工作作风建设管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/t20251226_229590.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912154236.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月08日",
@@ -561,7 +561,7 @@ var data = [
   },
   {
     "title": "驾驶员资格规范（PQS）应用指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/t20251210_229378.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912152260.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月04日",
@@ -573,7 +573,7 @@ var data = [
   },
   {
     "title": "民用机场专用设备质量一致性审核办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/t20251217_229438.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912153097.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年12月01日",
@@ -585,7 +585,7 @@ var data = [
   },
   {
     "title": "民航机组成员定期疗养工作指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202511/t20251126_229211.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912151106.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年11月18日",
@@ -597,7 +597,7 @@ var data = [
   },
   {
     "title": "《飞行标准监察员手册》-飞行签派员资质管理和训练机构（FSIH V2-5）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260902_231666.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912840303.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年11月17日",
@@ -609,7 +609,7 @@ var data = [
   },
   {
     "title": "《飞行标准监察员手册》-飞行训练机构和设备（FSIH V2-4）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260902_231665.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912840302.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年11月17日",
@@ -621,7 +621,7 @@ var data = [
   },
   {
     "title": "《飞行标准监察员手册》-驾驶员和飞行机械员资质管理（FSIH V2-3）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260902_231664.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912840301.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年11月17日",
@@ -633,7 +633,7 @@ var data = [
   },
   {
     "title": "《飞行标准监察员手册》-非商业运输航空运营人（FSIH V2-2）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260902_231663.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912840300.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年11月17日",
@@ -645,7 +645,7 @@ var data = [
   },
   {
     "title": "《飞行标准监察员手册》-商业航空运输运营人（FSIH V2-1）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202609/t20260902_231662.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912840299.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年11月17日",
@@ -657,7 +657,7 @@ var data = [
   },
   {
     "title": "涡轮发动机飞机排放审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202601/t20260105_229657.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912155080.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年11月14日",
@@ -669,7 +669,7 @@ var data = [
   },
   {
     "title": "民航空勤人员膳食指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202511/t20251120_229188.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912150369.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年11月07日",
@@ -681,7 +681,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员岗位培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202511/t20251105_229082.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912149402.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年10月22日",
@@ -693,7 +693,7 @@ var data = [
   },
   {
     "title": "民用航空航行通告系列管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202510/t20251031_229014.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912149187.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年10月22日",
@@ -705,7 +705,7 @@ var data = [
   },
   {
     "title": "事件信息填报和处理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202510/t20251022_228922.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912128074.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年10月22日",
@@ -717,7 +717,7 @@ var data = [
   },
   {
     "title": "民航重大安全隐患判定标准 (2025 年修订版 )",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202512/t20251223_229546.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912154087.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年09月23日",
@@ -729,7 +729,7 @@ var data = [
   },
   {
     "title": "正常类旋翼航空器审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202509/t20250922_228683.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912125378.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年09月16日",
@@ -741,7 +741,7 @@ var data = [
   },
   {
     "title": "运输类旋翼航空器审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202509/t20250922_228684.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912125379.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年09月16日",
@@ -753,7 +753,7 @@ var data = [
   },
   {
     "title": "空中游览市场管理暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202509/t20250915_228609.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912125136.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年09月15日",
@@ -765,7 +765,7 @@ var data = [
   },
   {
     "title": "跳伞飞行服务市场管理暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202509/t20250915_228608.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912125135.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年09月15日",
@@ -777,7 +777,7 @@ var data = [
   },
   {
     "title": "民用机场航空燃油供应安全运营管理办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202510/t20251020_228913.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912128044.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年08月27日",
@@ -789,7 +789,7 @@ var data = [
   },
   {
     "title": "民用航空器维修人员执照实作培训实施规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202509/t20250909_228577.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912124390.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年08月22日",
@@ -801,7 +801,7 @@ var data = [
   },
   {
     "title": "机载航空数据处理及相关数据库符合性指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202508/t20250827_228406.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912123211.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年08月20日",
@@ -813,7 +813,7 @@ var data = [
   },
   {
     "title": "目视进近程序图制作指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202509/t20250909_228576.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912124389.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年08月18日",
@@ -825,7 +825,7 @@ var data = [
   },
   {
     "title": "跑道状态灯灯光子系统技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202508/t20250825_228370.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912122461.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年08月14日",
@@ -837,7 +837,7 @@ var data = [
   },
   {
     "title": "关于修订《旅客登机梯检测规范》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/t20250721_228013.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912119395.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年07月17日",
@@ -849,7 +849,7 @@ var data = [
   },
   {
     "title": "降低运输机场飞行区运行风险设计指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/t20250717_228005.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912119366.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年07月14日",
@@ -861,7 +861,7 @@ var data = [
   },
   {
     "title": "民航使用空域管理业务培训管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/t20250710_227912.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912098252.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年06月27日",
@@ -873,7 +873,7 @@ var data = [
   },
   {
     "title": "民用机场飞行区场地基础性维护技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202507/t20250709_227909.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2025/art_912098228.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年06月21日",
@@ -885,7 +885,7 @@ var data = [
   },
   {
     "title": "民用机场沥青混凝土道面维护技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/BZGF/HYBZ/202507/t20250709_227907.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2025/art_912098226.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年06月21日",
@@ -897,7 +897,7 @@ var data = [
   },
   {
     "title": "空中游览和体验带飞",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/t20250625_227802.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912097260.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年06月21日",
@@ -909,7 +909,7 @@ var data = [
   },
   {
     "title": "正常类和通勤类飞艇的型号合格审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/t20250630_227822.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912097322.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年06月13日",
@@ -921,7 +921,7 @@ var data = [
   },
   {
     "title": "运输类飞艇的型号合格审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/t20250630_227821.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912097321.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年06月13日",
@@ -933,7 +933,7 @@ var data = [
   },
   {
     "title": "民航应急演练管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202507/t20250702_227841.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912097383.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年06月11日",
@@ -944,7 +944,7 @@ var data = [
   },
   {
     "title": "锂电池机上应急处置指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/t20250611_227695.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912095620.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年06月04日",
@@ -956,7 +956,7 @@ var data = [
   },
   {
     "title": "民用航空安全信息主动报告管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/t20250606_227668.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912095530.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年05月30日",
@@ -968,7 +968,7 @@ var data = [
   },
   {
     "title": "航空器维修基础知识和实作培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/t20250619_227771.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912096515.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年05月29日",
@@ -980,7 +980,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器事件信息管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/t20250605_227657.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912095498.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年05月26日",
@@ -992,7 +992,7 @@ var data = [
   },
   {
     "title": "涡轮发动机飞机旅客供氧要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202505/t20250520_227542.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912094501.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年05月16日",
@@ -1004,7 +1004,7 @@ var data = [
   },
   {
     "title": "运输机场旅客航站区无障碍环境规划建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202505/t20250516_227530.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912094468.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年05月16日",
@@ -1016,7 +1016,7 @@ var data = [
   },
   {
     "title": "全天候运行驾驶员训练指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202505/t20250515_227518.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912094414.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年05月15日",
@@ -1028,7 +1028,7 @@ var data = [
   },
   {
     "title": "国内航线航空器蚊虫、鼠类等病媒生物防制指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202505/t20250516_227529.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912094446.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年04月21日",
@@ -1040,7 +1040,7 @@ var data = [
   },
   {
     "title": "基于性能导航（PBN）运行和批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202504/t20250407_227123.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912090596.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年04月02日",
@@ -1052,7 +1052,7 @@ var data = [
   },
   {
     "title": "飞行学生心理健康工作管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202504/t20250410_227149.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912090664.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年03月27日",
@@ -1064,7 +1064,7 @@ var data = [
   },
   {
     "title": "民航数据共享管理办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202503/t20250331_227079.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912089796.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年03月24日",
@@ -1076,7 +1076,7 @@ var data = [
   },
   {
     "title": "民航数据管理办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202503/t20250331_227078.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912089795.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年03月24日",
@@ -1088,7 +1088,7 @@ var data = [
   },
   {
     "title": "民用航空体检鉴定医学标准实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202503/t20250317_226952.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912068585.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年02月26日",
@@ -1100,7 +1100,7 @@ var data = [
   },
   {
     "title": "农用无人驾驶航空器操控员培训管理规定（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202502/t20250207_226616.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912065582.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年01月23日",
@@ -1112,7 +1112,7 @@ var data = [
   },
   {
     "title": "训练模块提要样例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202502/t20250206_226611.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912065577.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年01月23日",
@@ -1124,7 +1124,7 @@ var data = [
   },
   {
     "title": "运输航空驾驶员训练大纲制定和实施管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202502/t20250210_226669.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912065740.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年01月22日",
@@ -1136,7 +1136,7 @@ var data = [
   },
   {
     "title": "公共航空危险品运输培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202502/t20250208_226655.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912065705.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年01月22日",
@@ -1148,7 +1148,7 @@ var data = [
   },
   {
     "title": "绿色QAR实施方法指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250120_226476.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912063846.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年01月06日",
@@ -1160,7 +1160,7 @@ var data = [
   },
   {
     "title": "航空器运行-航空器操作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202502/t20250207_226615.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912065581.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年01月04日",
@@ -1172,7 +1172,7 @@ var data = [
   },
   {
     "title": "无管制机场飞行运行规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250113_226395.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062946.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年01月04日",
@@ -1184,7 +1184,7 @@ var data = [
   },
   {
     "title": "合格的航材",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202502/t20250218_226726.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912066574.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2025年01月01日",
@@ -1196,7 +1196,7 @@ var data = [
   },
   {
     "title": "航材分销商评估",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250122_226490.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912063902.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月31日",
@@ -1208,7 +1208,7 @@ var data = [
   },
   {
     "title": "运输机场残损航空器搬移管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241231_226279.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912061927.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月28日",
@@ -1220,7 +1220,7 @@ var data = [
   },
   {
     "title": "飞行标准管理手册(FSMH) 第五卷-航空器评审手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202506/t20250619_227777.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912096521.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月26日",
@@ -1232,7 +1232,7 @@ var data = [
   },
   {
     "title": "威胁与差错管理（TEM）模型应用指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202503/t20250320_226996.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912068713.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月23日",
@@ -1244,7 +1244,7 @@ var data = [
   },
   {
     "title": "中国民航循证训练（EBT）数据报告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202503/t20250320_226995.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912068712.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月23日",
@@ -1256,7 +1256,7 @@ var data = [
   },
   {
     "title": "航空器运行-飞行程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250126_226578.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912064809.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月21日",
@@ -1268,7 +1268,7 @@ var data = [
   },
   {
     "title": "飞行数据分析方案实施与管理要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250124_226528.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912064654.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月21日",
@@ -1280,7 +1280,7 @@ var data = [
   },
   {
     "title": "航空器存储管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250122_226489.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912063880.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月20日",
@@ -1292,7 +1292,7 @@ var data = [
   },
   {
     "title": "直升机医疗救护运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241224_226225.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912061768.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月20日",
@@ -1304,7 +1304,7 @@ var data = [
   },
   {
     "title": "空管防跑道侵入技术应用指导意见",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241220_226184.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060992.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月20日",
@@ -1316,7 +1316,7 @@ var data = [
   },
   {
     "title": "公共航空危险品运输批准和豁免管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241219_226166.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060932.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月19日",
@@ -1328,7 +1328,7 @@ var data = [
   },
   {
     "title": "公共航空危险品运输事件判定和报告管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241219_226167.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060933.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月19日",
@@ -1340,7 +1340,7 @@ var data = [
   },
   {
     "title": "内地至香港、澳门航线航班管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241219_226169.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060935.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月19日",
@@ -1352,7 +1352,7 @@ var data = [
   },
   {
     "title": "旅客行李处理系统 （系统集成）检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241219_226165.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060931.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月19日",
@@ -1364,7 +1364,7 @@ var data = [
   },
   {
     "title": "航空器地面服务设备勤务接头安全联锁技术要求和检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241219_226164.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060930.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月19日",
@@ -1376,7 +1376,7 @@ var data = [
   },
   {
     "title": "民用机场助航灯光监控系统技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241219_226163.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060929.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月19日",
@@ -1388,7 +1388,7 @@ var data = [
   },
   {
     "title": "公共航空危险品运输数据报送管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250109_226368.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062856.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月18日",
@@ -1400,7 +1400,7 @@ var data = [
   },
   {
     "title": "航空器主最低设备清单的制订和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250106_226327.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062731.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月18日",
@@ -1412,7 +1412,7 @@ var data = [
   },
   {
     "title": "连续下降最后进近（CDFA）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241224_226224.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912061767.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2024年12月17日",
@@ -1424,7 +1424,7 @@ var data = [
   },
   {
     "title": "客舱运行管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241217_226149.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060873.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月07日",
@@ -1436,7 +1436,7 @@ var data = [
   },
   {
     "title": "民用航空安全自愿报告管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241217_226148.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912060872.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月07日",
@@ -1448,7 +1448,7 @@ var data = [
   },
   {
     "title": "航空器的运行文件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250106_226326.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062730.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月06日",
@@ -1460,7 +1460,7 @@ var data = [
   },
   {
     "title": "维修人员机型资格规范评审及评审结论的应用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250106_226325.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062729.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月06日",
@@ -1472,7 +1472,7 @@ var data = [
   },
   {
     "title": "航空器计划维修要求的编制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250106_226324.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062728.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月06日",
@@ -1484,7 +1484,7 @@ var data = [
   },
   {
     "title": "驾驶员机型资格规范评审及评审结论的应用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250106_226323.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062727.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月06日",
@@ -1496,7 +1496,7 @@ var data = [
   },
   {
     "title": "航空器的持续适航文件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250106_226322.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062726.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月06日",
@@ -1508,7 +1508,7 @@ var data = [
   },
   {
     "title": "国产航空器的运行符合性评审",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250106_226320.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062724.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月05日",
@@ -1520,7 +1520,7 @@ var data = [
   },
   {
     "title": "进口航空器的运行符合性评审",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250106_226321.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912062725.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月05日",
@@ -1532,7 +1532,7 @@ var data = [
   },
   {
     "title": "飞机国际通用航空运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241204_226009.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912059788.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年12月02日",
@@ -1544,7 +1544,7 @@ var data = [
   },
   {
     "title": "直升机国际运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241204_226007.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912059786.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年11月20日",
@@ -1556,7 +1556,7 @@ var data = [
   },
   {
     "title": "运输机场专业工程施工组织设计编制指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202411/t20241120_225896.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912037961.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年11月13日",
@@ -1568,7 +1568,7 @@ var data = [
   },
   {
     "title": "民用航空通信监视设备开放与运行管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202412/t20241206_226047.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912059910.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年11月08日",
@@ -1580,7 +1580,7 @@ var data = [
   },
   {
     "title": "飞行签派员和飞行员联合训练指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202411/t20241108_225789.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912036972.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年11月07日",
@@ -1592,7 +1592,7 @@ var data = [
   },
   {
     "title": "地面结冰条件下的运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202411/t20241107_225782.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912036965.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年11月04日",
@@ -1604,7 +1604,7 @@ var data = [
   },
   {
     "title": "飞行品质监控信息管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202410/t20241031_225739.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912036817.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年10月24日",
@@ -1616,7 +1616,7 @@ var data = [
   },
   {
     "title": "机场地图数据集(AMDB)制作及发布规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202410/t20241024_225682.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912036004.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年10月23日",
@@ -1628,7 +1628,7 @@ var data = [
   },
   {
     "title": "飞行签派实践应用虚拟案例汇编",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202410/t20241024_225683.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912036005.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年10月22日",
@@ -1640,7 +1640,7 @@ var data = [
   },
   {
     "title": "飞行签派员航空理论知识点汇编",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240926_225491.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912034112.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年09月24日",
@@ -1652,7 +1652,7 @@ var data = [
   },
   {
     "title": "飞行员心理健康促进工作指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202410/t20241010_225577.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912035017.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年09月14日",
@@ -1664,7 +1664,7 @@ var data = [
   },
   {
     "title": "平行仪表跑道EoR运行规程（暂行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202501/t20250124_226542.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912064710.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年09月04日",
@@ -1676,7 +1676,7 @@ var data = [
   },
   {
     "title": "电动式航空器地面服务设备通用技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240923_225453.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912033990.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年09月04日",
@@ -1688,7 +1688,7 @@ var data = [
   },
   {
     "title": "大型飞机公共航空运输航空卫生工作要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240905_225291.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912032190.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年08月30日",
@@ -1700,7 +1700,7 @@ var data = [
   },
   {
     "title": "循证训练（EBT）相关人员培训规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240829_225194.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912031232.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年08月27日",
@@ -1712,7 +1712,7 @@ var data = [
   },
   {
     "title": "民用机场专用设备检验办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240823_225160.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912031135.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年08月16日",
@@ -1724,7 +1724,7 @@ var data = [
   },
   {
     "title": "电推进系统专用条件编制指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240819_225096.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912030273.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年08月13日",
@@ -1736,7 +1736,7 @@ var data = [
   },
   {
     "title": "民用机场专用设备检验机构认定和管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240821_225122.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912031013.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年08月09日",
@@ -1748,7 +1748,7 @@ var data = [
   },
   {
     "title": "公共航空危险品运输地面服务代理人备案管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240809_224989.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912009103.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年07月30日",
@@ -1760,7 +1760,7 @@ var data = [
   },
   {
     "title": "民用航空体检鉴定医学标准实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240807_224975.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912009068.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2024年07月24日",
@@ -1772,7 +1772,7 @@ var data = [
   },
   {
     "title": "民用航空招收飞行学生体检鉴定管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240807_224976.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912009069.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年07月24日",
@@ -1784,7 +1784,7 @@ var data = [
   },
   {
     "title": "中型民用无人驾驶航空器系统适航标准及符合性指导材料（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240807_224974.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912009067.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年07月23日",
@@ -1796,7 +1796,7 @@ var data = [
   },
   {
     "title": "公共航空运输承运人危险品航空运输许可管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240809_224990.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912009125.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年07月19日",
@@ -1808,7 +1808,7 @@ var data = [
   },
   {
     "title": "民航安全管理体系审核员培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240904_225287.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912032165.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年07月12日",
@@ -1820,7 +1820,7 @@ var data = [
   },
   {
     "title": "民航安全管理体系审核管理办法（2024年修订版）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240904_225286.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912032164.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年07月08日",
@@ -1832,7 +1832,7 @@ var data = [
   },
   {
     "title": "外国公共航空运输承运人运行评估管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202406/t20240620_224532.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912005097.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年06月04日",
@@ -1844,7 +1844,7 @@ var data = [
   },
   {
     "title": "外国公共航空运输承运人CCAR-129部运行规范管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202406/t20240620_224536.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912005101.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年06月04日",
@@ -1856,7 +1856,7 @@ var data = [
   },
   {
     "title": "机场道面外来物探测设备技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202406/t20240621_224545.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912005131.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年06月03日",
@@ -1868,7 +1868,7 @@ var data = [
   },
   {
     "title": "运输机场工程设计变更及概算调整管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202406/t20240606_224407.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912004048.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年05月30日",
@@ -1880,7 +1880,7 @@ var data = [
   },
   {
     "title": "航空发动机审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202406/t20240618_224488.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912004297.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年05月20日",
@@ -1892,7 +1892,7 @@ var data = [
   },
   {
     "title": "运输机场鸟击及动物侵入防范方案（范本）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/t20240521_224231.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912002213.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年05月07日",
@@ -1904,7 +1904,7 @@ var data = [
   },
   {
     "title": "运输机场飞行区土面区植被建植指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/t20240521_224230.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912002212.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年05月07日",
@@ -1916,7 +1916,7 @@ var data = [
   },
   {
     "title": "民用运输机场建筑信息模型应用管理指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/t20240506_224062.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912000385.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月30日",
@@ -1928,7 +1928,7 @@ var data = [
   },
   {
     "title": "运输机场职工工间休息区规划设计指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/t20240430_224045.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912000326.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月29日",
@@ -1940,7 +1940,7 @@ var data = [
   },
   {
     "title": "民航局关于印发 《民航专业工程建设项目评标专家和专家库管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/t20240529_224309.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912003089.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月19日",
@@ -1952,7 +1952,7 @@ var data = [
   },
   {
     "title": "飞行标准监察员手册（第二卷）-运行监察员手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240311_223177.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911971591.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2024年04月24日",
@@ -1964,7 +1964,7 @@ var data = [
   },
   {
     "title": "放射性物品航空运输管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/t20240424_223961.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911979242.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月24日",
@@ -1976,7 +1976,7 @@ var data = [
   },
   {
     "title": "飞行标准管理手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240228_223050.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911970561.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月23日",
@@ -1988,7 +1988,7 @@ var data = [
   },
   {
     "title": "民用航空协同运行管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/t20240506_224063.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912000386.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月17日",
@@ -1999,7 +1999,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器固定设施设备巡检标准场景",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202505/t20250523_227558.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912094538.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月16日",
@@ -2011,7 +2011,7 @@ var data = [
   },
   {
     "title": "飞行记录器管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202407/t20240724_224839.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912007987.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月12日",
@@ -2023,7 +2023,7 @@ var data = [
   },
   {
     "title": "民用机场地面活动引导与控制系统（SMGCS）建设及运行指南实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/t20240415_223518.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911975250.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月11日",
@@ -2035,7 +2035,7 @@ var data = [
   },
   {
     "title": "运输机场跑道表面状况评估操作规程（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202504/t20250428_227357.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2025/art_912092615.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月10日",
@@ -2047,7 +2047,7 @@ var data = [
   },
   {
     "title": "民用航空情报质量管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/t20240517_224204.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912002123.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月09日",
@@ -2059,7 +2059,7 @@ var data = [
   },
   {
     "title": "最低监视引导高度规程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/t20240513_224149.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912001291.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月09日",
@@ -2071,7 +2071,7 @@ var data = [
   },
   {
     "title": "飞行标准监察员手册(FSIH) 第四卷-飞行程序监察员手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202406/t20240620_224527.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912005071.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月01日",
@@ -2083,7 +2083,7 @@ var data = [
   },
   {
     "title": "民用航空情报岗位培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202405/t20240517_224203.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912002122.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月01日",
@@ -2095,7 +2095,7 @@ var data = [
   },
   {
     "title": "运输机场选址数字化辅助技术应用指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/t20240403_223415.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911974286.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月28日",
@@ -2107,7 +2107,7 @@ var data = [
   },
   {
     "title": "危险品监察员手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/t20240417_223555.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911975371.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月27日",
@@ -2119,7 +2119,7 @@ var data = [
   },
   {
     "title": "2023年通用和小型运输运行概况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240923_225462.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912034020.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月21日",
@@ -2131,7 +2131,7 @@ var data = [
   },
   {
     "title": "民航空管收费行为规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240320_223258.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911972491.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月20日",
@@ -2143,7 +2143,7 @@ var data = [
   },
   {
     "title": "中国民航国内航线航班评审规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240321_223277.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911972552.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月19日",
@@ -2155,7 +2155,7 @@ var data = [
   },
   {
     "title": "航站楼旅客便携式电子设备充电设施建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240319_223253.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911972486.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月11日",
@@ -2167,7 +2167,7 @@ var data = [
   },
   {
     "title": "民用航空产品设计批准过程中局方审查范围和深度的确定准则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240319_223252.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911972485.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月05日",
@@ -2179,7 +2179,7 @@ var data = [
   },
   {
     "title": "CCAR121部合格证持有人的疲劳管理要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240311_223179.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911971593.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月01日",
@@ -2191,7 +2191,7 @@ var data = [
   },
   {
     "title": "机组标准操作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240319_223250.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911972483.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月01日",
@@ -2203,7 +2203,7 @@ var data = [
   },
   {
     "title": "飞行标准监察员手册（第八卷）-外航监察员手册（FSIH V8）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240311_223178.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911971592.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年03月01日",
@@ -2215,7 +2215,7 @@ var data = [
   },
   {
     "title": "关于运输机场航空地面服务业务运营秩序有关问题的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240305_223123.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911971432.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月28日",
@@ -2226,7 +2226,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《民航专业工程建设项目招标投标管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240315_223235.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911972426.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月26日",
@@ -2238,7 +2238,7 @@ var data = [
   },
   {
     "title": "A 类通用机场运行安全管理实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240306_223132.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911971462.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月23日",
@@ -2250,7 +2250,7 @@ var data = [
   },
   {
     "title": "进近管制区划设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202605/t20260526_230913.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_912813237.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月21日",
@@ -2262,7 +2262,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视新技术应用管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202408/t20240806_224954.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912009005.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月09日",
@@ -2274,7 +2274,7 @@ var data = [
   },
   {
     "title": "航空运营人安全管理体系（SMS）建设要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240328_223346.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911973419.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月08日",
@@ -2286,7 +2286,7 @@ var data = [
   },
   {
     "title": "民航安全培训机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240227_223036.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911970505.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月08日",
@@ -2298,7 +2298,7 @@ var data = [
   },
   {
     "title": "中国民用航空局关于印发《通用航空安全保卫工作实施办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240906_225304.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912032875.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月06日",
@@ -2310,7 +2310,7 @@ var data = [
   },
   {
     "title": "民用机场航空器突发事件应急救援实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240221_223002.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911970408.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月06日",
@@ -2322,7 +2322,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器系统适航安全评定指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240226_223030.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911970499.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年02月05日",
@@ -2334,7 +2334,7 @@ var data = [
   },
   {
     "title": "中国民用航空局关于印发《通用航空活动禁限带物品目录》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240906_225303.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912032874.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月30日",
@@ -2346,7 +2346,7 @@ var data = [
   },
   {
     "title": "运输机场地面车辆和人员跑道侵入防范管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222792.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947623.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月23日",
@@ -2358,7 +2358,7 @@ var data = [
   },
   {
     "title": "运输机场飞行区场地管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222790.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947621.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月23日",
@@ -2370,7 +2370,7 @@ var data = [
   },
   {
     "title": "民用机场使用许可实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222788.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947598.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月19日",
@@ -2406,7 +2406,7 @@ var data = [
   },
   {
     "title": "《民用机场使用手册》编制、审查与生效规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222791.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947622.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月12日",
@@ -2418,7 +2418,7 @@ var data = [
   },
   {
     "title": "飞行程序设计单位备案管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240218_222966.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911949456.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月10日",
@@ -2430,7 +2430,7 @@ var data = [
   },
   {
     "title": "民用运输机场仪表飞行程序质量保证管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240218_222964.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911949454.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月10日",
@@ -2442,7 +2442,7 @@ var data = [
   },
   {
     "title": "飞行程序设计单位质量管理体系",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240218_222965.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911949455.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月10日",
@@ -2454,7 +2454,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制培训机构审定和监察程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240115_222641.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911946506.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月08日",
@@ -2466,7 +2466,7 @@ var data = [
   },
   {
     "title": "基于飞行视角的运输机场运行保障能力反馈工作机制实施办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222796.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947627.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2024年01月03日",
@@ -2478,7 +2478,7 @@ var data = [
   },
   {
     "title": "国际运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222798.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947629.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月03日",
@@ -2490,7 +2490,7 @@ var data = [
   },
   {
     "title": "民用机场地面活动引导与控制系统（SMGCS）建设和运行指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222797.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947628.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月03日",
@@ -2502,7 +2502,7 @@ var data = [
   },
   {
     "title": "关于管制员英语无线电通信能力的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240108_222596.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911945705.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月03日",
@@ -2514,7 +2514,7 @@ var data = [
   },
   {
     "title": "航空人员执照考试考点技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/t20240403_223403.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911974253.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月28日",
@@ -2526,7 +2526,7 @@ var data = [
   },
   {
     "title": "飞行标准管理手册第三卷（维修监察员手册）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221116.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911822.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月28日",
@@ -2538,7 +2538,7 @@ var data = [
   },
   {
     "title": "运输类飞机审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240110_222622.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911946445.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月27日",
@@ -2550,7 +2550,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制培训机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240105_222577.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911945644.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月27日",
@@ -2562,7 +2562,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通流量管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231204_222224.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911942603.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月27日",
@@ -2622,7 +2622,7 @@ var data = [
   },
   {
     "title": "空中交通管制容量评估管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240105_222574.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911945641.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月27日",
@@ -2634,7 +2634,7 @@ var data = [
   },
   {
     "title": "关于修订发布 《民用航空产品和零部件申请获得国外当局对我设计批准接受或认可的指南》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240103_222559.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911945584.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月27日",
@@ -2646,7 +2646,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制员选用指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231204_222220.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911942599.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月25日",
@@ -2658,7 +2658,7 @@ var data = [
   },
   {
     "title": "民航空中交通服务应急计划管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231204_222226.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911942605.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月25日",
@@ -2670,7 +2670,7 @@ var data = [
   },
   {
     "title": "空中交通服务协调工作补充规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231204_222222.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911942601.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月25日",
@@ -2682,7 +2682,7 @@ var data = [
   },
   {
     "title": "空中交通服务通信设施补充规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231204_222221.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911942600.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月25日",
@@ -2694,7 +2694,7 @@ var data = [
   },
   {
     "title": "管制员航空器驾驶员数据链通信和契约式自动相关监视空中交通服务规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231204_222223.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911942602.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月25日",
@@ -2706,7 +2706,7 @@ var data = [
   },
   {
     "title": "电动式航空器地面服务设备通用技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240115_222640.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911946505.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月22日",
@@ -2718,7 +2718,7 @@ var data = [
   },
   {
     "title": "民用机场无人驾驶旅客登机桥技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240115_222639.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911946483.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月22日",
@@ -2730,7 +2730,7 @@ var data = [
   },
   {
     "title": "民用机场无人驾驶旅客登机桥检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240115_222638.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911946482.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月22日",
@@ -2742,7 +2742,7 @@ var data = [
   },
   {
     "title": "民用航空器事件技术调查安全建议管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222795.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947626.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月19日",
@@ -2754,7 +2754,7 @@ var data = [
   },
   {
     "title": "民用航空器事件调查员培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202401/t20240126_222794.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911947625.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月19日",
@@ -2766,7 +2766,7 @@ var data = [
   },
   {
     "title": "民航局印发《关于落实民航安全责任的管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231221_222407.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944466.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月15日",
@@ -2778,7 +2778,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《通用航空短途运输运营服务管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231221_222394.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911943781.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月13日",
@@ -2790,7 +2790,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231221_222393.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911943780.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月08日",
@@ -2802,7 +2802,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制检查员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231221_222392.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911943779.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月08日",
@@ -2814,7 +2814,7 @@ var data = [
   },
   {
     "title": "进口民用航空产品和零部件认可审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222433.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944555.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月06日",
@@ -2826,7 +2826,7 @@ var data = [
   },
   {
     "title": "民用航空器适航批准审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222430.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944552.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2838,7 +2838,7 @@ var data = [
   },
   {
     "title": "型号合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222437.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944559.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2850,7 +2850,7 @@ var data = [
   },
   {
     "title": "民用航空器国籍登记管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222436.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944558.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2862,7 +2862,7 @@ var data = [
   },
   {
     "title": "适航指令的颁发和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222435.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944557.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2874,7 +2874,7 @@ var data = [
   },
   {
     "title": "轻小型航空器生产许可及适航批准审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222434.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944556.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2886,7 +2886,7 @@ var data = [
   },
   {
     "title": "民用航空产品和零部件持续适航事件报告和处理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222432.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944554.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2898,7 +2898,7 @@ var data = [
   },
   {
     "title": "民用航空产品补充型号合格证和改装设计批准书合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222429.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944530.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2910,7 +2910,7 @@ var data = [
   },
   {
     "title": "颁发专用条件、批准豁免和做出等效安全水平结论的程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222428.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944529.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2922,7 +2922,7 @@ var data = [
   },
   {
     "title": "生产批准和监督程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222427.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944528.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月06日",
@@ -2934,7 +2934,7 @@ var data = [
   },
   {
     "title": "民航局关于修订印发 《关于民用航空产品合格审定的细化要求》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231223_222426.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911944527.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月04日",
@@ -2946,7 +2946,7 @@ var data = [
   },
   {
     "title": "民航局关于印发 《民用航空企业及机场联合重组改制备案管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231208_222265.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911942728.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年12月01日",
@@ -2958,7 +2958,7 @@ var data = [
   },
   {
     "title": "正常类旋翼航空器审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231228_222508.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911945428.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年12月01日",
@@ -2970,7 +2970,7 @@ var data = [
   },
   {
     "title": "运输类旋翼航空器审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231228_222507.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911945427.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年12月01日",
@@ -2982,7 +2982,7 @@ var data = [
   },
   {
     "title": "事件样例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202312/t20231219_222386.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911943752.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年11月27日",
@@ -2994,7 +2994,7 @@ var data = [
   },
   {
     "title": "民用航空器事件技术调查手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240222_223010.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911970437.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年11月23日",
@@ -3006,7 +3006,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制员执照技能考核管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202311/t20231124_222134.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911941673.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年11月23日",
@@ -3018,7 +3018,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制员执照理论考试手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202311/t20231124_222133.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911941672.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年11月23日",
@@ -3030,7 +3030,7 @@ var data = [
   },
   {
     "title": "民用航空器事件调查员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202402/t20240222_223009.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911970415.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年11月21日",
@@ -3042,7 +3042,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制员、航空情报员执照理论考试题库管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/t20240403_223402.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911974252.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年11月09日",
@@ -3054,7 +3054,7 @@ var data = [
   },
   {
     "title": "民航局印发《关于加强民航专业工程建设 质量管理工作的二十条措施》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202310/t20231030_221863.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911918701.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年10月30日",
@@ -3066,7 +3066,7 @@ var data = [
   },
   {
     "title": "合格的航材",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202311/t20231124_222135.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911941674.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年09月27日",
@@ -3078,7 +3078,7 @@ var data = [
   },
   {
     "title": "活体动物航空运输工作指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202309/t20230926_221572.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911915848.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年09月25日",
@@ -3090,7 +3090,7 @@ var data = [
   },
   {
     "title": "航行通告系列划分规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202311/t20231120_222090.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911940894.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年09月13日",
@@ -3102,7 +3102,7 @@ var data = [
   },
   {
     "title": "中国民用航空局关于印发《国内通程航班管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202309/t20230915_221387.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911913962.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年09月12日",
@@ -3114,7 +3114,7 @@ var data = [
   },
   {
     "title": "中国民航局关于印发《运输机场场道工程建设质量检测管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202309/t20230913_221346.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911913837.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年09月11日",
@@ -3126,7 +3126,7 @@ var data = [
   },
   {
     "title": "民用运输机场BIM技术应用实践案例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202309/t20230921_221502.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911915631.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年09月08日",
@@ -3138,7 +3138,7 @@ var data = [
   },
   {
     "title": "中国民航局关于印发《民用机场名称管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202309/t20230920_221472.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911914887.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年09月08日",
@@ -3150,7 +3150,7 @@ var data = [
   },
   {
     "title": "民用航空运输机场停机位置图编绘规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202309/t20230912_221341.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911913832.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年09月04日",
@@ -3162,7 +3162,7 @@ var data = [
   },
   {
     "title": "民用航空运输机场机场图编绘规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202309/t20230912_221340.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911913831.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年09月04日",
@@ -3174,7 +3174,7 @@ var data = [
   },
   {
     "title": "民用直升机场运行最低标准制定与实施准则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221099.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911112.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年08月16日",
@@ -3186,7 +3186,7 @@ var data = [
   },
   {
     "title": "航空货物装卸工作规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221098.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911111.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年08月09日",
@@ -3198,7 +3198,7 @@ var data = [
   },
   {
     "title": "外国航空承运人在中国境内的运行和维修规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202310/t20231017_221741.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911917676.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年08月03日",
@@ -3210,7 +3210,7 @@ var data = [
   },
   {
     "title": "发动机孔探检查管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202311/t20231128_222163.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911941765.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年07月21日",
@@ -3222,7 +3222,7 @@ var data = [
   },
   {
     "title": "事件信息填报要素及示例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230830_221195.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911912069.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年07月09日",
@@ -3234,7 +3234,7 @@ var data = [
   },
   {
     "title": "运输机场不停航施工管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202306/t20230628_220468.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911885071.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年06月28日",
@@ -3246,7 +3246,7 @@ var data = [
   },
   {
     "title": "民用机场专用设备违法失信信息公布办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202310/t20231016_221727.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911917620.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年06月20日",
@@ -3258,7 +3258,7 @@ var data = [
   },
   {
     "title": "国际民航组织仪表飞行程序专家组第 16-1/2 次会议技术发展报告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202306/t20230627_220447.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911885008.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年06月15日",
@@ -3269,7 +3269,7 @@ var data = [
   },
   {
     "title": "运输机场控制区人员通行证管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202409/t20240906_225305.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_912032876.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年05月30日",
@@ -3281,7 +3281,7 @@ var data = [
   },
   {
     "title": "民用机场母婴室规划建设和设施设备配置指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202305/t20230519_219955.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911234440.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年05月19日",
@@ -3293,7 +3293,7 @@ var data = [
   },
   {
     "title": "国外维修单位的申请和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202307/t20230727_220776.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911887983.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年05月10日",
@@ -3305,7 +3305,7 @@ var data = [
   },
   {
     "title": "智慧民航数据治理典型实践案例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202305/t20230506_218494.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911199967.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年05月04日",
@@ -3328,7 +3328,7 @@ var data = [
   },
   {
     "title": "民用航空器驾驶员执照理论考试",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202304/t20230421_218299.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911198050.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年04月15日",
@@ -3340,7 +3340,7 @@ var data = [
   },
   {
     "title": "小型航空器和运输类直升机实施定期载客飞行安全运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202304/t20230421_218298.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911198049.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年04月06日",
@@ -3352,7 +3352,7 @@ var data = [
   },
   {
     "title": "直升机水上平台运行规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202304/t20230421_218297.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911198048.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年04月06日",
@@ -3364,7 +3364,7 @@ var data = [
   },
   {
     "title": "航空器及其部件维修技术文件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202304/t20230418_218243.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911197889.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年04月06日",
@@ -3376,7 +3376,7 @@ var data = [
   },
   {
     "title": "民航局关于修订《通用航空企业诚信经营评价管理暂行办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202304/t20230410_218016.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911195877.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年03月24日",
@@ -3388,7 +3388,7 @@ var data = [
   },
   {
     "title": "运输机场目视助航设施管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202303/t20230309_217498.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911170180.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年03月01日",
@@ -3400,7 +3400,7 @@ var data = [
   },
   {
     "title": "进入运输航空副驾驶训练人员的资格要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230224_217383.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169183.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月15日",
@@ -3412,7 +3412,7 @@ var data = [
   },
   {
     "title": "航线运输驾驶员(飞机)整体课程训练要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230224_217382.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169182.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月15日",
@@ -3424,7 +3424,7 @@ var data = [
   },
   {
     "title": "飞行签派员执照实践考试管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230224_217379.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169158.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月15日",
@@ -3436,7 +3436,7 @@ var data = [
   },
   {
     "title": "2022通用和小型运输概况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221106.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911791.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月14日",
@@ -3448,7 +3448,7 @@ var data = [
   },
   {
     "title": "中国民用航空规章第141部训练许可的申请和颁发",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230224_217385.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169185.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月06日",
@@ -3460,7 +3460,7 @@ var data = [
   },
   {
     "title": "中国民用航空规章第136部运行许可的申请和颁发",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230224_217384.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169184.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月06日",
@@ -3472,7 +3472,7 @@ var data = [
   },
   {
     "title": "高性能多发飞机训练要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230224_217381.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169181.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月06日",
@@ -3484,7 +3484,7 @@ var data = [
   },
   {
     "title": "基于平疫结合的航站楼适应性规划设计",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230203_217079.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911166275.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月02日",
@@ -3496,7 +3496,7 @@ var data = [
   },
   {
     "title": "飞行签派员执照颁发及管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230203_217090.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911166328.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年02月01日",
@@ -3508,7 +3508,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器国籍登记管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202305/t20230526_220103.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911881997.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年01月20日",
@@ -3520,7 +3520,7 @@ var data = [
   },
   {
     "title": "民用机场助航灯光飞行校验管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230202_217073.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911166269.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年01月17日",
@@ -3532,7 +3532,7 @@ var data = [
   },
   {
     "title": "铁路、城市轨道交通下穿机场航站区影响分析研究",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202301/t20230129_217004.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911166053.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年01月17日",
@@ -3544,7 +3544,7 @@ var data = [
   },
   {
     "title": "发布 | 关于印发《危险品货物航空运输临时存放管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/ZCFB/202301/t20230104_216759.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/zcfb/art/2023/art_911143149.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年01月04日",
@@ -3555,7 +3555,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器系统适航审定分级分类和系统安全性分析指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230213_217211.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911168003.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年12月21日",
@@ -3567,7 +3567,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器系统适航审定管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230213_217212.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911168004.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年12月19日",
@@ -3579,7 +3579,7 @@ var data = [
   },
   {
     "title": "目视停靠引导系统技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230210_217183.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911167261.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年12月16日",
@@ -3591,7 +3591,7 @@ var data = [
   },
   {
     "title": "基于计算机的飞行训练记录系统的申请和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230222_217339.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169034.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年12月02日",
@@ -3603,7 +3603,7 @@ var data = [
   },
   {
     "title": "高级航空训练设备使用要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230222_217328.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169002.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年12月02日",
@@ -3615,7 +3615,7 @@ var data = [
   },
   {
     "title": "民用航空用化学产品设计生产批准函合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230213_217214.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911168006.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年12月01日",
@@ -3627,7 +3627,7 @@ var data = [
   },
   {
     "title": "民用航空油料检测单位批准函合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230213_217213.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911168005.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年12月01日",
@@ -3639,7 +3639,7 @@ var data = [
   },
   {
     "title": "民用航空安全信息管理人员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202301/t20230112_216852.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911144103.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年11月23日",
@@ -3651,7 +3651,7 @@ var data = [
   },
   {
     "title": "民用机场卫生间规划建设和设施设备配置指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202211/t20221118_216486.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911140356.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年11月18日",
@@ -3663,7 +3663,7 @@ var data = [
   },
   {
     "title": "直升机机外载荷作业飞行规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202304/t20230426_218411.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911199716.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年10月28日",
@@ -3675,7 +3675,7 @@ var data = [
   },
   {
     "title": "民用航空器驾驶员电子执照管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202302/t20230222_217327.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911169001.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年10月28日",
@@ -3687,7 +3687,7 @@ var data = [
   },
   {
     "title": "直升机基本仪表飞行的训练和考试要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202211/t20221109_216385.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911139394.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年10月28日",
@@ -3699,7 +3699,7 @@ var data = [
   },
   {
     "title": "运动驾驶员执照的申请和管理要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202211/t20221109_216384.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911139393.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年10月28日",
@@ -3711,7 +3711,7 @@ var data = [
   },
   {
     "title": "飞行签派实践应用虚拟案例汇编",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221017_215654.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911112392.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年10月13日",
@@ -3723,7 +3723,7 @@ var data = [
   },
   {
     "title": "中国民用航空局关于修订印发《民航安全从业人员工作作风长效机制建设指南》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221020_215679.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911112459.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年10月05日",
@@ -3735,7 +3735,7 @@ var data = [
   },
   {
     "title": "铁路、城市轨道交通下穿机场飞行区影响分析研究",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221026_215732.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911113289.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月30日",
@@ -3747,7 +3747,7 @@ var data = [
   },
   {
     "title": "关于印发《运输机场专职消防人员训练与考核管理规定》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202211/t20221103_216291.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911138460.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月29日",
@@ -3759,7 +3759,7 @@ var data = [
   },
   {
     "title": "关于印发《运输机场消防队管理规定》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202211/t20221103_216290.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911138459.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月29日",
@@ -3771,7 +3771,7 @@ var data = [
   },
   {
     "title": "一般运行航空器的维修管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221018_215674.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911112454.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月28日",
@@ -3783,7 +3783,7 @@ var data = [
   },
   {
     "title": "CCAR-135部航空运营人维修系统的设置",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221018_215673.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911112453.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月28日",
@@ -3795,7 +3795,7 @@ var data = [
   },
   {
     "title": "民航单位法定自查工作规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220929_215506.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911111278.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月28日",
@@ -3807,7 +3807,7 @@ var data = [
   },
   {
     "title": "中国民用航空局直属单位建设项目管理实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221026_215744.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911113322.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月27日",
@@ -3819,7 +3819,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《关于民用航空产品合格审定的细化要求》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220927_215452.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911110468.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月27日",
@@ -3831,7 +3831,7 @@ var data = [
   },
   {
     "title": "民用航空器适航批准审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221026_215731.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911113288.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年09月23日",
@@ -3843,7 +3843,7 @@ var data = [
   },
   {
     "title": "生产批准和监督程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221026_215730.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911113287.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年09月23日",
@@ -3855,7 +3855,7 @@ var data = [
   },
   {
     "title": "《批准放行证书/适航批准标签》的签发与管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221026_215729.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911113265.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月23日",
@@ -3866,7 +3866,7 @@ var data = [
   },
   {
     "title": "民航空中交通管理运行单位安全评估管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221011_215572.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911111491.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月22日",
@@ -3878,7 +3878,7 @@ var data = [
   },
   {
     "title": "航空发动机审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202211/t20221111_216426.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911140170.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月16日",
@@ -3890,7 +3890,7 @@ var data = [
   },
   {
     "title": "民航空中交通管理运行单位安全检查管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221011_215573.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911111492.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月16日",
@@ -3902,7 +3902,7 @@ var data = [
   },
   {
     "title": "直升机巡航下降区域程序运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202304/t20230426_218413.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911199718.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月15日",
@@ -3914,7 +3914,7 @@ var data = [
   },
   {
     "title": "农林喷洒作业飞行运行规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202304/t20230426_218412.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911199717.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月15日",
@@ -3926,7 +3926,7 @@ var data = [
   },
   {
     "title": "中国民用航空规章第135部运行规范的申请和颁发",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202303/t20230302_217440.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911170017.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月15日",
@@ -3938,7 +3938,7 @@ var data = [
   },
   {
     "title": "飞机地面勤务",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202210/t20221018_215672.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911112452.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月15日",
@@ -3950,7 +3950,7 @@ var data = [
   },
   {
     "title": "数据驱动的循证训练（EBT）课程研发指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221103.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911788.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月09日",
@@ -3962,7 +3962,7 @@ var data = [
   },
   {
     "title": "飞行签派员执照理论考试管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220909_215279.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911108615.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年09月04日",
@@ -3974,7 +3974,7 @@ var data = [
   },
   {
     "title": "民用航空产品补充型号合格证和改装设计批准书合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220927_215451.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911110467.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年08月31日",
@@ -3986,7 +3986,7 @@ var data = [
   },
   {
     "title": "民用航空器国籍登记管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220927_215450.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911110466.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年08月31日",
@@ -3998,7 +3998,7 @@ var data = [
   },
   {
     "title": "型号合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220927_215449.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911110444.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年08月31日",
@@ -4010,7 +4010,7 @@ var data = [
   },
   {
     "title": "依据型号合格证生产的监管程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220927_215448.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911110443.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月31日",
@@ -4022,7 +4022,7 @@ var data = [
   },
   {
     "title": "民航局安全生产行政约见实施办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220914_215319.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911109390.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月31日",
@@ -4034,7 +4034,7 @@ var data = [
   },
   {
     "title": "民航安全风险分级管控和隐患排查治理双重预防工作机制管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220914_215318.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911109389.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月31日",
@@ -4046,7 +4046,7 @@ var data = [
   },
   {
     "title": "运输机场净空保护管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220906_215234.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911108486.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月31日",
@@ -4058,7 +4058,7 @@ var data = [
   },
   {
     "title": "运输机场使用许可实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220906_215233.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911108485.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年08月31日",
@@ -4070,7 +4070,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《民航专业工程施工图设计文件审查及备案管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220902_215215.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911108425.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月30日",
@@ -4082,7 +4082,7 @@ var data = [
   },
   {
     "title": "民用轻小型无人驾驶航空器物流配送试运行审定指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220916_215341.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911109475.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月29日",
@@ -4094,7 +4094,7 @@ var data = [
   },
   {
     "title": "民航局直属单位建设项目全过程工程咨询服务实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220915_215333.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911109446.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月24日",
@@ -4106,7 +4106,7 @@ var data = [
   },
   {
     "title": "循证训练（EBT）评分系统建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221102.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911787.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月23日",
@@ -4118,7 +4118,7 @@ var data = [
   },
   {
     "title": "民用航空产品和零部件故障、失效和缺陷报告处理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220927_215447.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911110442.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年08月19日",
@@ -4130,7 +4130,7 @@ var data = [
   },
   {
     "title": "民航维修电子记录和电子手册使用规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220819_215007.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911106474.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月19日",
@@ -4142,7 +4142,7 @@ var data = [
   },
   {
     "title": "国内维修单位的申请和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220819_215006.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911106473.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月19日",
@@ -4154,7 +4154,7 @@ var data = [
   },
   {
     "title": "民用航空安全预警实施办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220826_215130.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911107521.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年08月16日",
@@ -4166,7 +4166,7 @@ var data = [
   },
   {
     "title": "飞行签派员航空理论知识点汇编",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220815_214957.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911085487.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年08月12日",
@@ -4178,7 +4178,7 @@ var data = [
   },
   {
     "title": "民用航空安全信息主动报告管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220808_214895.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911084648.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年08月08日",
@@ -4190,7 +4190,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《运输机场专业工程建设质量和安全生产监督检查实施细则》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220805_214873.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911084584.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年07月29日",
@@ -4202,7 +4202,7 @@ var data = [
   },
   {
     "title": "正常类飞机审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220805_214874.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911084585.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年07月28日",
@@ -4214,7 +4214,7 @@ var data = [
   },
   {
     "title": "关于印发《航空货站收货工作规范》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202207/t20220728_214768.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911083597.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年07月15日",
@@ -4226,7 +4226,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《非经营性通用航空备案管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202207/t20220719_214644.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911082570.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年07月13日",
@@ -4238,7 +4238,7 @@ var data = [
   },
   {
     "title": "2021年中国民航驾驶员发展年度报告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221101.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911786.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年07月05日",
@@ -4250,7 +4250,7 @@ var data = [
   },
   {
     "title": "机组资源管理（CRM）训练指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220803_214841.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911084489.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年06月29日",
@@ -4262,7 +4262,7 @@ var data = [
   },
   {
     "title": "机组成员职业作风养成规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220803_214840.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911084488.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年06月28日",
@@ -4274,7 +4274,7 @@ var data = [
   },
   {
     "title": "运输机场机坪运行管理规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202207/t20220704_213952.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911055691.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年06月15日",
@@ -4286,7 +4286,7 @@ var data = [
   },
   {
     "title": "运输机场残损航空器搬移管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202206/t20220621_213787.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911053867.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年06月10日",
@@ -4298,7 +4298,7 @@ var data = [
   },
   {
     "title": "维修单位培训大纲的制定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202206/t20220622_213794.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911053895.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年06月07日",
@@ -4310,7 +4310,7 @@ var data = [
   },
   {
     "title": "维修单位的质量安全管理体系",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202206/t20220622_213793.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911053894.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年06月07日",
@@ -4322,7 +4322,7 @@ var data = [
   },
   {
     "title": "运输类飞机持续结构完整性大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202207/t20220708_214043.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911076803.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年06月06日",
@@ -4334,7 +4334,7 @@ var data = [
   },
   {
     "title": "民用航空器事件调查员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220817_214978.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911085550.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年06月02日",
@@ -4346,7 +4346,7 @@ var data = [
   },
   {
     "title": "民用航空器事件调查员培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202208/t20220817_214979.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911085551.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年06月01日",
@@ -4358,7 +4358,7 @@ var data = [
   },
   {
     "title": "航空器机型维修培训和签署规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202206/t20220616_213695.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911052935.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年05月31日",
@@ -4370,7 +4370,7 @@ var data = [
   },
   {
     "title": "航空器维修人员执照申请指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202206/t20220616_213696.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911052936.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年05月26日",
@@ -4382,7 +4382,7 @@ var data = [
   },
   {
     "title": "维修培训机构申请指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202206/t20220616_213694.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911052934.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年05月25日",
@@ -4394,7 +4394,7 @@ var data = [
   },
   {
     "title": "航空器维修人员执照培训实施规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202206/t20220616_213693.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911052933.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年05月25日",
@@ -4406,7 +4406,7 @@ var data = [
   },
   {
     "title": "机型、发动机型号维修培训实施规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202206/t20220616_213692.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911052932.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年05月25日",
@@ -4418,7 +4418,7 @@ var data = [
   },
   {
     "title": "运输机场外来物防范管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202205/t20220523_213369.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911049963.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年05月16日",
@@ -4430,7 +4430,7 @@ var data = [
   },
   {
     "title": "民用航空油料供应企业适航批准书合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202207/t20220708_214044.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911076804.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年05月12日",
@@ -4442,7 +4442,7 @@ var data = [
   },
   {
     "title": "运输机场飞行区场地管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202205/t20220520_213353.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911049926.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年05月11日",
@@ -4454,7 +4454,7 @@ var data = [
   },
   {
     "title": "运输机场鸟击航空器防范危险鸟种目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202205/t20220523_213368.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911049962.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年04月28日",
@@ -4466,7 +4466,7 @@ var data = [
   },
   {
     "title": "关于印发《CCAR-129部运行规范》标准格式第二次修订的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202310/t20231013_221702.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911917553.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年04月21日",
@@ -4478,7 +4478,7 @@ var data = [
   },
   {
     "title": "《运输机场使用手册》编制与审查规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202204/t20220424_212975.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911025965.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年04月20日",
@@ -4490,7 +4490,7 @@ var data = [
   },
   {
     "title": "中国民用航空机场监察员业务培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202212/t20221207_216593.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911141345.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年04月12日",
@@ -4502,7 +4502,7 @@ var data = [
   },
   {
     "title": "民用微轻小型无人驾驶航空器系统运行识别概念（暂行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202203/t20220311_212290.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911019295.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年03月11日",
@@ -4514,7 +4514,7 @@ var data = [
   },
   {
     "title": "民航安全培训机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202204/t20220422_212953.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911025901.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年03月08日",
@@ -4526,7 +4526,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《通用航空经营许可与运行许可联合审定工作程序》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202203/t20220316_212390.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911020256.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年03月08日",
@@ -4538,7 +4538,7 @@ var data = [
   },
   {
     "title": "航空器代管人和私用大型航空器运营人国际运行指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221096.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911109.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年03月01日",
@@ -4550,7 +4550,7 @@ var data = [
   },
   {
     "title": "2021年通用和小型运输运行概况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221095.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911108.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年03月01日",
@@ -4562,7 +4562,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器分布式操作试运行等级管理规程（暂行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221107.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911792.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年02月13日",
@@ -4574,7 +4574,7 @@ var data = [
   },
   {
     "title": "民用机场航空观景设施规划建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202202/t20220225_212006.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911017100.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年02月07日",
@@ -4586,7 +4586,7 @@ var data = [
   },
   {
     "title": "基于无人机的民用航空飞行校验专用地空数据链系统通用技术应用指导意见(试行)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/t20220126_211288.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_910989481.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年01月25日",
@@ -4598,7 +4598,7 @@ var data = [
   },
   {
     "title": "关于印发《运输机场地面车辆和人员跑道侵入防范管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202202/t20220210_211693.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_910993351.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年01月17日",
@@ -4610,7 +4610,7 @@ var data = [
   },
   {
     "title": "民用航空气象计量器具检定与校准管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8023.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337090.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年01月14日",
@@ -4622,7 +4622,7 @@ var data = [
   },
   {
     "title": "关于印发《运输机场鸟击及动物侵入防范管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/t20220127_211342.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_910990312.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年01月13日",
@@ -4634,7 +4634,7 @@ var data = [
   },
   {
     "title": "事件信息填报和处理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/t20220126_211319.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_910990226.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年01月11日",
@@ -4646,7 +4646,7 @@ var data = [
   },
   {
     "title": "国际货运航权配置规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/t20220105_210757.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_910964401.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2022年01月04日",
@@ -4658,7 +4658,7 @@ var data = [
   },
   {
     "title": "民航运行单位值班领导持证上岗管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/t20220105_210765.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_910964430.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年12月27日",
@@ -4669,7 +4669,7 @@ var data = [
   },
   {
     "title": "中国民用航空局关于印发民用机场收费行为规则的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202204/t20220418_212839.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911024884.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年12月24日",
@@ -4680,7 +4680,7 @@ var data = [
   },
   {
     "title": "实施循证训练（EBT）培训授权单位资质管理办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221080.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911072.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年12月20日",
@@ -4692,7 +4692,7 @@ var data = [
   },
   {
     "title": "关于印发《机场新技术推广应用管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211228_210655.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910963438.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年12月20日",
@@ -4704,7 +4704,7 @@ var data = [
   },
   {
     "title": "民用航空气象地面观测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211231_210719.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910964279.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年12月15日",
@@ -4716,7 +4716,7 @@ var data = [
   },
   {
     "title": "民用航空安全培训与考核规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211229_210668.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910963472.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年12月14日",
@@ -4728,7 +4728,7 @@ var data = [
   },
   {
     "title": "民用无人机操控员执照考试管理服务提供方制度实施办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221113.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911819.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年12月13日",
@@ -4740,7 +4740,7 @@ var data = [
   },
   {
     "title": "空中游览和体验飞行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211208_210459.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910961520.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2021年12月08日",
@@ -4752,7 +4752,7 @@ var data = [
   },
   {
     "title": "关于支持航空公司灵活调整国内航班运力安排的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202201/t20220113_210969.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_910966356.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年12月06日",
@@ -4763,7 +4763,7 @@ var data = [
   },
   {
     "title": "民用航空仪表航路图及区域图编绘规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202111/t20211130_210338.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910960496.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年11月26日",
@@ -4775,7 +4775,7 @@ var data = [
   },
   {
     "title": "民航安全管理体系（SMS）审核员培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211207_210415.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910961392.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2021年11月19日",
@@ -4787,7 +4787,7 @@ var data = [
   },
   {
     "title": "航空承运人湿跑道和污染跑道运行管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202111/t20211126_210319.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910960435.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年11月17日",
@@ -4799,7 +4799,7 @@ var data = [
   },
   {
     "title": "管制单位通报跑道表面状况相关工作要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202110/t20211028_209806.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910309804.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年10月26日",
@@ -4811,7 +4811,7 @@ var data = [
   },
   {
     "title": "航空器运行目视和仪表飞行程序设计规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202110/t20211022_209719.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910308877.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年10月13日",
@@ -4823,7 +4823,7 @@ var data = [
   },
   {
     "title": "雪情通告编发规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202110/t20211028_209805.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910309803.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年10月12日",
@@ -4835,7 +4835,7 @@ var data = [
   },
   {
     "title": "外航事件信息报告程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202110/t20211018_209644.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910308004.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年10月11日",
@@ -4847,7 +4847,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视设备飞行校验组织与实施工作细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202110/t20211008_209535.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910307013.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年09月30日",
@@ -4859,7 +4859,7 @@ var data = [
   },
   {
     "title": "民用航空飞行签派检查委任代表管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202109/t20210928_209441.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910306079.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年09月18日",
@@ -4871,7 +4871,7 @@ var data = [
   },
   {
     "title": "关于印发运输机场跑道表面状况评估和通报规则的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202109/t20210910_209159.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910303235.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年09月03日",
@@ -4895,7 +4895,7 @@ var data = [
   },
   {
     "title": "通用航空飞行组织与实施安全指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221094.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911107.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年08月25日",
@@ -4907,7 +4907,7 @@ var data = [
   },
   {
     "title": "中国民航国内航线航班评审规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210827_209018.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910302149.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年08月25日",
@@ -4919,7 +4919,7 @@ var data = [
   },
   {
     "title": "关于印发《民用航空安全信息保护管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202109/t20210903_209116.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910303108.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年08月23日",
@@ -4931,7 +4931,7 @@ var data = [
   },
   {
     "title": "民航安全从业人员工作作风长效机制建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210818_208906.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910280974.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年07月29日",
@@ -4943,7 +4943,7 @@ var data = [
   },
   {
     "title": "关于印发公共航空运输旅客服务投诉管理办法的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210827_209042.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910302236.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年08月13日",
@@ -4955,7 +4955,7 @@ var data = [
   },
   {
     "title": "关于印发公共航空运输旅客服务举报管理办法的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210827_209040.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910302234.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年08月13日",
@@ -4967,7 +4967,7 @@ var data = [
   },
   {
     "title": "关于印发公共航空运输旅客服务质量管理体系建设指南的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210827_209037.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910302210.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年08月13日",
@@ -4979,7 +4979,7 @@ var data = [
   },
   {
     "title": "民用航空低空飞行服务专业人员基础培训机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210813_208860.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910280193.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年08月13日",
@@ -4991,7 +4991,7 @@ var data = [
   },
   {
     "title": "民用航空低空飞行服务专业人员基础培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210813_208859.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910280171.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年08月13日",
@@ -5003,7 +5003,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《民用航空器征候等级划分办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202109/t20210903_209115.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910303107.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年08月04日",
@@ -5015,7 +5015,7 @@ var data = [
   },
   {
     "title": "关于印发公共航空运输旅客服务信息备案管理办法的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210827_209038.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910302211.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年07月30日",
@@ -5027,7 +5027,7 @@ var data = [
   },
   {
     "title": "CCAR-65部飞行签派员训练机构合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202108/t20210802_208688.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910278341.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年07月27日",
@@ -5039,7 +5039,7 @@ var data = [
   },
   {
     "title": "民用航空器事件调查安全建议管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211206_210404.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910961360.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年07月26日",
@@ -5051,7 +5051,7 @@ var data = [
   },
   {
     "title": "民航局运输飞机引进管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202107/t20210726_208600.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910278085.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年07月13日",
@@ -5061,7 +5061,7 @@ var data = [
   },
   {
     "title": "运输机场运行安全保障能力综合评估管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202107/t20210713_208411.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910276195.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年07月12日",
@@ -5073,7 +5073,7 @@ var data = [
   },
   {
     "title": "运输机场总体规划审查办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202107/t20210712_208378.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910275427.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年07月05日",
@@ -5085,7 +5085,7 @@ var data = [
   },
   {
     "title": "民航维修行业失信行为管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202106/t20210624_208130.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910273373.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年06月17日",
@@ -5097,7 +5097,7 @@ var data = [
   },
   {
     "title": "民用机场飞行程序设计人员培训管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202106/t20210618_208000.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910272319.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年06月09日",
@@ -5109,7 +5109,7 @@ var data = [
   },
   {
     "title": "民航局关于印发通用航空企业诚信经营评价管理暂行办法的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202106/t20210611_207931.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910251271.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年06月01日",
@@ -5121,7 +5121,7 @@ var data = [
   },
   {
     "title": "运输机场飞机性能分析预先研究/方案研究报告（模板）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202106/t20210618_207999.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910251465.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年05月25日",
@@ -5144,7 +5144,7 @@ var data = [
   },
   {
     "title": "私用驾驶员执照实践考试汉语语言能力评估工作手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202105/t20210518_207629.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910248365.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年05月08日",
@@ -5156,7 +5156,7 @@ var data = [
   },
   {
     "title": "实施中国民航飞行人员语言能力测试培训运营人资质管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202105/t20210518_207628.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910248364.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年05月08日",
@@ -5168,7 +5168,7 @@ var data = [
   },
   {
     "title": "通用航空空管运行规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202103/t20210329_206952.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910221543.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年03月24日",
@@ -5180,7 +5180,7 @@ var data = [
   },
   {
     "title": "通用机场空管运行管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202103/t20210329_206951.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910221542.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年03月24日",
@@ -5192,7 +5192,7 @@ var data = [
   },
   {
     "title": "民用运输机场仪表飞行程序验证实施办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202103/t20210317_206836.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910220524.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年03月03日",
@@ -5204,7 +5204,7 @@ var data = [
   },
   {
     "title": "热气球运行指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221118.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911824.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年02月18日",
@@ -5216,7 +5216,7 @@ var data = [
   },
   {
     "title": "运输机场航空业务量预测编制指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202103/t20210311_206765.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910219655.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年02月18日",
@@ -5228,7 +5228,7 @@ var data = [
   },
   {
     "title": "运输机场专业工程施工单位安全管理人员管理办法(试行)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202102/t20210226_206602.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910218505.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年02月05日",
@@ -5240,7 +5240,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《民航行李公共信息平台认定与管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211215_210520.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910962379.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年01月27日",
@@ -5252,7 +5252,7 @@ var data = [
   },
   {
     "title": "民航统计数据质量责任管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202102/t20210207_206396.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910215905.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年01月27日",
@@ -5263,7 +5263,7 @@ var data = [
   },
   {
     "title": "运输机场净空区域内建设项目净空审核管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202101/t20210128_206211.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910214691.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年01月22日",
@@ -5275,7 +5275,7 @@ var data = [
   },
   {
     "title": "PLM建设工作组工作规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221114.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911820.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年01月12日",
@@ -5287,7 +5287,7 @@ var data = [
   },
   {
     "title": "运输机场专业工程总承包管理办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202101/t20210115_206069.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910212932.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年01月08日",
@@ -5299,7 +5299,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员执照理论考试大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202101/t20210113_206051.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910212893.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年01月04日",
@@ -5311,7 +5311,7 @@ var data = [
   },
   {
     "title": "RNP 2运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201211_205540.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910187875.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年12月02日",
@@ -5323,7 +5323,7 @@ var data = [
   },
   {
     "title": "运输机场场址审查办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201218_205678.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910188937.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年11月27日",
@@ -5335,7 +5335,7 @@ var data = [
   },
   {
     "title": "民航档案工作规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201216_205603.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910188715.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年11月27日",
@@ -5347,7 +5347,7 @@ var data = [
   },
   {
     "title": "运输机场专业工程参建单位施工安全自查指南（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201209_205524.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910187817.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年11月27日",
@@ -5359,7 +5359,7 @@ var data = [
   },
   {
     "title": "民航行政机关航空安全举报信息管理办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202109/t20210909_209157.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910303233.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年11月26日",
@@ -5371,7 +5371,7 @@ var data = [
   },
   {
     "title": "航空器投入运行和年度适航状态检查",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201221_205684.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910188964.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年11月25日",
@@ -5383,7 +5383,7 @@ var data = [
   },
   {
     "title": "低空飞行服务体系飞行动态数据传输规范（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202011/t20201120_205314.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910185864.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年11月19日",
@@ -5395,7 +5395,7 @@ var data = [
   },
   {
     "title": "事件样例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201201_205432.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910186885.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2020年11月11日",
@@ -5407,7 +5407,7 @@ var data = [
   },
   {
     "title": "民航局政务服务“好差评”管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202011/t20201111_205179.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910184133.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年11月05日",
@@ -5419,7 +5419,7 @@ var data = [
   },
   {
     "title": "通用航空包机飞行管理暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202011/t20201110_205175.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910184129.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年11月03日",
@@ -5431,7 +5431,7 @@ var data = [
   },
   {
     "title": "关于发布《已获批准的民用航空化学产品清单》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/ZFGW/202011/t20201103_205093.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/zfgw/art/2020/art_910183228.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年10月26日",
@@ -5443,7 +5443,7 @@ var data = [
   },
   {
     "title": "卫星导航地基增强系统开放与运行管理实施细则（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202112/t20211208_210452.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910961513.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年10月19日",
@@ -5455,7 +5455,7 @@ var data = [
   },
   {
     "title": "人文机场建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202011/t20201103_205121.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910183970.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年10月14日",
@@ -5466,7 +5466,7 @@ var data = [
   },
   {
     "title": "四型机场建设导则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202011/t20201103_205118.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910183946.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年10月13日",
@@ -5477,7 +5477,7 @@ var data = [
   },
   {
     "title": "用于扩展包线训练的飞行模拟机的鉴定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202010/t20201014_204778.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910160107.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年10月09日",
@@ -5489,7 +5489,7 @@ var data = [
   },
   {
     "title": "民航局认可的航材分销商评估",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202009/t20200928_204659.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910159085.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年09月16日",
@@ -5501,7 +5501,7 @@ var data = [
   },
   {
     "title": "民用机场飞行区工程施工智能监控技术指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202009/t20200917_204558.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910158123.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年09月08日",
@@ -5513,7 +5513,7 @@ var data = [
   },
   {
     "title": "运输机场总体规划综合交通规划编制指",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201218_205677.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910188936.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年09月04日",
@@ -5525,7 +5525,7 @@ var data = [
   },
   {
     "title": "运输机场总体规划仿真研究编制指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201218_205676.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910188935.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年09月04日",
@@ -5537,7 +5537,7 @@ var data = [
   },
   {
     "title": "运输机场总体规划环境影响篇章编制指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202012/t20201218_205675.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910188934.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年08月28日",
@@ -5549,7 +5549,7 @@ var data = [
   },
   {
     "title": "运输机场外来物损伤航空器事件确认和报告规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202009/t20200902_204323.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910156103.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年08月26日",
@@ -5561,7 +5561,7 @@ var data = [
   },
   {
     "title": "通用航空短途运输管理暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202009/t20200911_204474.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910157220.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年08月18日",
@@ -5573,7 +5573,7 @@ var data = [
   },
   {
     "title": "民航专业工程建设项目评标专家和专家库管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202008/t20200827_204260.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910155263.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年08月07日",
@@ -5585,7 +5585,7 @@ var data = [
   },
   {
     "title": "航空器适航与维修相关的信息报告和调查",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202009/t20200918_204565.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910158151.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年08月06日",
@@ -5597,7 +5597,7 @@ var data = [
   },
   {
     "title": "民用航空安全保卫事件信息管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202010/t20201028_204968.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910161998.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年10月28日",
@@ -5609,7 +5609,7 @@ var data = [
   },
   {
     "title": "技术标准规定项目批准书合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202008/t20200803_203919.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910132053.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年07月16日",
@@ -5621,7 +5621,7 @@ var data = [
   },
   {
     "title": "零部件制造人批准书合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202008/t20200803_203918.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910132052.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年07月16日",
@@ -5633,7 +5633,7 @@ var data = [
   },
   {
     "title": "无损检测工作管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200703_203409.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910127217.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年06月27日",
@@ -5645,7 +5645,7 @@ var data = [
   },
   {
     "title": "民航维修工作作风管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200703_203406.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910127214.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年06月24日",
@@ -5657,7 +5657,7 @@ var data = [
   },
   {
     "title": "航空维修技术英语等级测试指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202006/t20200623_203243.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910125413.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年06月15日",
@@ -5669,7 +5669,7 @@ var data = [
   },
   {
     "title": "航空器机型维修培训和签署规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202006/t20200623_203242.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910125412.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年06月15日",
@@ -5681,7 +5681,7 @@ var data = [
   },
   {
     "title": "航空器维修基础知识和实作培训规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202006/t20200623_203241.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910125411.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年06月15日",
@@ -5693,7 +5693,7 @@ var data = [
   },
   {
     "title": "航空器维修人员执照申请指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202006/t20200623_203240.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910125410.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年06月15日",
@@ -5705,7 +5705,7 @@ var data = [
   },
   {
     "title": "客舱乘务员的资格和训练",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202006/t20200608_202987.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910102477.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年06月03日",
@@ -5717,7 +5717,7 @@ var data = [
   },
   {
     "title": "《运输机场使用手册》编制规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202006/t20200610_203044.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910123492.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2020年05月27日",
@@ -5729,7 +5729,7 @@ var data = [
   },
   {
     "title": "航空器运行目视和仪表飞行程序设计规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202006/t20200611_203047.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910123495.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年05月19日",
@@ -5741,7 +5741,7 @@ var data = [
   },
   {
     "title": "航空器评审项目组和专业委员会",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200515_202610.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910099370.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年04月27日",
@@ -5765,7 +5765,7 @@ var data = [
   },
   {
     "title": "向无证维修单位送修或者使用其维修件的特殊批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200703_203407.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910127215.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年04月22日",
@@ -5777,7 +5777,7 @@ var data = [
   },
   {
     "title": "公共运输航空运营人维修系统的设置",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200526_202785.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910100553.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年04月22日",
@@ -5789,7 +5789,7 @@ var data = [
   },
   {
     "title": "关于发布信息通告《国外无人驾驶航空器系统管理政策法规》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202004/t20200421_202165.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910094725.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -5801,7 +5801,7 @@ var data = [
   },
   {
     "title": "关于进一步优化货运航线航班管理政策的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200509_202440.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910097541.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年04月17日",
@@ -5813,7 +5813,7 @@ var data = [
   },
   {
     "title": "关于修订印发《航班备降工作规则》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202004/t20200422_202180.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910094782.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -5825,7 +5825,7 @@ var data = [
   },
   {
     "title": "境内外特殊机场名单",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202004/t20200428_202306.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910096462.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年04月11日",
@@ -5837,7 +5837,7 @@ var data = [
   },
   {
     "title": "航空承运人特殊机场的分类标准及运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202004/t20200428_202307.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910096463.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年04月07日",
@@ -5849,7 +5849,7 @@ var data = [
   },
   {
     "title": "关于印发《民航专业工程安全生产费用管理办法（试行）》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202004/t20200401_201844.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910071598.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -5861,7 +5861,7 @@ var data = [
   },
   {
     "title": "飞行模拟训练设备质量管理系统",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202010/t20201014_204777.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910160106.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2020年02月25日",
@@ -5873,7 +5873,7 @@ var data = [
   },
   {
     "title": "合格的航材",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202003/t20200324_201695.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910069832.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2020年02月25日",
@@ -5885,7 +5885,7 @@ var data = [
   },
   {
     "title": "民航局认可的航材分销商评估",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202003/t20200324_201696.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910069833.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2020年02月20日",
@@ -5897,7 +5897,7 @@ var data = [
   },
   {
     "title": "民航局关于印发《Ｂ类通用机场备案办法（试行）》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202101/t20210125_206165.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910213889.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2019年12月31日",
@@ -5909,7 +5909,7 @@ var data = [
   },
   {
     "title": "民航行业法定自查容错规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201912/t20191230_200087.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_910034246.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2023年07月06日",
@@ -5921,7 +5921,7 @@ var data = [
   },
   {
     "title": "民航专业工程危险性较大的工程安全管理规定（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202001/t20200106_200168.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910035146.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -5933,7 +5933,7 @@ var data = [
   },
   {
     "title": "航空器推迟维修项目的管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201912/t20191219_199896.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889992621.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年12月02日",
@@ -5945,7 +5945,7 @@ var data = [
   },
   {
     "title": "生产批准和监督程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201912/t20191217_199863.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889992525.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月13日",
@@ -5957,7 +5957,7 @@ var data = [
   },
   {
     "title": "民用机场助航灯光监控系统技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202403/t20240322_223299.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911972616.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年11月22日",
@@ -5981,7 +5981,7 @@ var data = [
   },
   {
     "title": "民航专业工程质量和施工安全投诉举报处理办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201912/t20191210_199741.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889991500.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -5993,7 +5993,7 @@ var data = [
   },
   {
     "title": "民用机场障碍物图-A型（运行限制）编绘规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201912/t20191230_200089.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_910034248.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6005,7 +6005,7 @@ var data = [
   },
   {
     "title": "民用机场精密进近地形图编绘规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201912/t20191230_200088.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_910034247.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6017,7 +6017,7 @@ var data = [
   },
   {
     "title": "轻小型民用无人机飞行动态数据管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201911/t20191120_199530.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889989546.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6029,7 +6029,7 @@ var data = [
   },
   {
     "title": "民航专业工程施工安全事故报告和调查办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201911/t20191118_199500.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889989453.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6041,7 +6041,7 @@ var data = [
   },
   {
     "title": "轻小型航空器生产许可及适航批准审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201911/t20191129_199647.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889990545.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -6053,7 +6053,7 @@ var data = [
   },
   {
     "title": "航空器重量与平衡控制规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201911/t20191104_199320.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889987593.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年10月22日",
@@ -6065,7 +6065,7 @@ var data = [
   },
   {
     "title": "航空承运人不可预期燃油政策优化与实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191030_199236.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889986669.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年10月22日",
@@ -6077,7 +6077,7 @@ var data = [
   },
   {
     "title": "关于机场有偿转让经营权收费有关问题的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202204/t20220418_212838.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911024883.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年10月16日",
@@ -6088,7 +6088,7 @@ var data = [
   },
   {
     "title": "民用航空情报数据质量报告（2018）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201911/t20191112_199422.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889988556.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6100,7 +6100,7 @@ var data = [
   },
   {
     "title": "民用航空人员体检医师管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221119.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911825.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年10月08日",
@@ -6112,7 +6112,7 @@ var data = [
   },
   {
     "title": "运输机场机坪运行管理规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191030_199238.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889986671.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年07月04日",
@@ -6124,7 +6124,7 @@ var data = [
   },
   {
     "title": "民航专业工程劳动防护用品管理规范（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191028_199125.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889985676.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6136,7 +6136,7 @@ var data = [
   },
   {
     "title": "飞机飞行模拟机鉴定性能标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191010_198923.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889963571.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年09月04日",
@@ -6148,7 +6148,7 @@ var data = [
   },
   {
     "title": "飞机飞行训练器鉴定性能标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191010_198922.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889963570.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年09月04日",
@@ -6160,7 +6160,7 @@ var data = [
   },
   {
     "title": "直升机飞行模拟机鉴定性能标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191010_198921.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889963569.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年09月04日",
@@ -6172,7 +6172,7 @@ var data = [
   },
   {
     "title": "直升机飞行训练器鉴定性能标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191010_198920.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889963568.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年09月04日",
@@ -6184,7 +6184,7 @@ var data = [
   },
   {
     "title": "飞行模拟训练设备鉴定管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191010_198919.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889963546.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年09月04日",
@@ -6196,7 +6196,7 @@ var data = [
   },
   {
     "title": "航空器航线维修",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201912/t20191219_199895.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889992620.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年08月27日",
@@ -6208,7 +6208,7 @@ var data = [
   },
   {
     "title": "运输航空副驾驶预备课程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201909/t20190906_198556.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889959823.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年08月27日",
@@ -6220,7 +6220,7 @@ var data = [
   },
   {
     "title": "关于进一步落实在一定期限内适当限制特定严重失信人乘坐民用航空器相关要求的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201908/t20190823_198251.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889956935.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6232,7 +6232,7 @@ var data = [
   },
   {
     "title": "运输机场仪表着陆系统（ILS）低能见度运行管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191030_199237.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889986670.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年08月12日",
@@ -6244,7 +6244,7 @@ var data = [
   },
   {
     "title": "空中交通管制员体检鉴定医学标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191029_199158.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889985772.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2019年08月12日",
@@ -6256,7 +6256,7 @@ var data = [
   },
   {
     "title": "民用运输机场应急救护工作规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201908/t20190816_198186.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889956072.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年08月12日",
@@ -6268,7 +6268,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员岗位培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201911/t20191105_199336.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889987630.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2025年11月05日",
@@ -6280,7 +6280,7 @@ var data = [
   },
   {
     "title": "航空器地面服务设备质量一致性复审实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201909/t20190906_198557.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889959824.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年08月02日",
@@ -6292,7 +6292,7 @@ var data = [
   },
   {
     "title": "关于修改轻型运动类航空器定义和发布轻型运动直升机技术标准的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/ZFGW/202005/t20200511_202462.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/zfgw/art/2020/art_910097605.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6303,7 +6303,7 @@ var data = [
   },
   {
     "title": "运动驾驶员执照有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191028_199124.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889985675.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2019年07月12日",
@@ -6315,7 +6315,7 @@ var data = [
   },
   {
     "title": "运输机场安全管理体系（SMS）建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201910/t20191010_198918.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889963545.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6326,7 +6326,7 @@ var data = [
   },
   {
     "title": "多地点维修单位和异地维修",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201907/t20190719_197698.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889931119.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年07月05日",
@@ -6338,7 +6338,7 @@ var data = [
   },
   {
     "title": "民航应急预案管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201907/t20190710_197503.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889929874.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6350,7 +6350,7 @@ var data = [
   },
   {
     "title": "初级飞机实施商用驾驶员执照和仪表等级训练适用性评估办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201906/t20190619_196868.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889903157.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年05月25日",
@@ -6362,7 +6362,7 @@ var data = [
   },
   {
     "title": "缩减时间的转机型课程和混合机队飞行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190530_196484.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889899371.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年05月25日",
@@ -6374,7 +6374,7 @@ var data = [
   },
   {
     "title": "发布 | 国际航权监测管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/ZCFB/201910/t20191008_198899.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/zcfb/art/2019/art_889962833.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年12月15日",
@@ -6385,7 +6385,7 @@ var data = [
   },
   {
     "title": "国际航权监测管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190516_196215.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889897233.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6397,7 +6397,7 @@ var data = [
   },
   {
     "title": "航空承运人运行监控实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190515_196206.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889897203.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年05月11日",
@@ -6409,7 +6409,7 @@ var data = [
   },
   {
     "title": "通用航空飞行人员执照和训练的管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201906/t20190603_196523.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889900145.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年05月06日",
@@ -6421,7 +6421,7 @@ var data = [
   },
   {
     "title": "民用航空器飞行机械员执照颁发管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221079.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911050.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年05月05日",
@@ -6433,7 +6433,7 @@ var data = [
   },
   {
     "title": "民用航空器驾驶员实践考试专家组管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221093.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911106.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年04月30日",
@@ -6445,7 +6445,7 @@ var data = [
   },
   {
     "title": "无管制机场飞行运行规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190530_196486.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889899373.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2025年04月07日",
@@ -6457,7 +6457,7 @@ var data = [
   },
   {
     "title": "延程运行和极地运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190505_195975.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889874355.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年04月28日",
@@ -6469,7 +6469,7 @@ var data = [
   },
   {
     "title": "航空器拆解",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201907/t20190701_197272.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889927207.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年04月22日",
@@ -6481,7 +6481,7 @@ var data = [
   },
   {
     "title": "中国民用航空规章第 121 部运行规范内容",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201904/t20190426_195891.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889873452.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年04月18日",
@@ -6493,7 +6493,7 @@ var data = [
   },
   {
     "title": "民用航空安全管理规定实施说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190530_196488.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889899375.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2019年04月17日",
@@ -6517,7 +6517,7 @@ var data = [
   },
   {
     "title": "关于印发《民用航空24位地址编码管理 办法（暂行）》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200526_202784.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910100552.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6528,7 +6528,7 @@ var data = [
   },
   {
     "title": "运输机场安全管理专家及专家库管理办法（ 试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190513_196151.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889896392.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6540,7 +6540,7 @@ var data = [
   },
   {
     "title": "机组成员疲劳监控软件开发指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221104.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911789.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年03月25日",
@@ -6552,7 +6552,7 @@ var data = [
   },
   {
     "title": "航空器修复费用及相关经济损失核定细则（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201907/t20190710_197505.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889929876.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年03月22日",
@@ -6564,7 +6564,7 @@ var data = [
   },
   {
     "title": "运输机场航班保障专用设备操作人员配置指南（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190505_195988.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889874389.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6576,7 +6576,7 @@ var data = [
   },
   {
     "title": "民航安全隐患排查治理长效机制建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190530_196487.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889899374.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年07月06日",
@@ -6588,7 +6588,7 @@ var data = [
   },
   {
     "title": "特定类无人机试运行管理规程（暂行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201902/t20190201_194511.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889840530.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6600,7 +6600,7 @@ var data = [
   },
   {
     "title": "客舱乘务员的资格和训练",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201901/t20190128_194388.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889838832.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2019年01月25日",
@@ -6624,7 +6624,7 @@ var data = [
   },
   {
     "title": "民用航空气象预报规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201902/t20190218_194729.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889842491.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6636,7 +6636,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员岗位培训机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201903/t20190327_195395.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889868651.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年01月22日",
@@ -6648,7 +6648,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视台（站）设置选址技术审查办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201903/t20190327_195394.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889868650.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6660,7 +6660,7 @@ var data = [
   },
   {
     "title": "航空卫生监察员从事体检鉴定工作管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230830_221183.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911912036.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2019年01月14日",
@@ -6672,7 +6672,7 @@ var data = [
   },
   {
     "title": "航空承运人使用地空数据通信系统的标准与指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202107/t20210709_208370.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910275419.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年12月28日",
@@ -6684,7 +6684,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第12期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190523_196306.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889898164.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6696,7 +6696,7 @@ var data = [
   },
   {
     "title": "民用航空监视技术应用政策",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201812/t20181214_193499.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889810034.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6708,7 +6708,7 @@ var data = [
   },
   {
     "title": "适航审定人员考试点要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201901/t20190108_193955.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889814711.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6720,7 +6720,7 @@ var data = [
   },
   {
     "title": "民用航空飞行活动二氧化碳排放监测、报告和核查管理暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200509_202449.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910097550.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6731,7 +6731,7 @@ var data = [
   },
   {
     "title": "F类飞机在现有4E运输机场运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200722_203717.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910130129.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年11月13日",
@@ -6743,7 +6743,7 @@ var data = [
   },
   {
     "title": "机组标准操作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201904/t20190417_195705.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889872216.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年11月12日",
@@ -6755,7 +6755,7 @@ var data = [
   },
   {
     "title": "民用航空人员体检合格证申请、审核和颁发程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201901/t20190109_193980.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889814799.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年11月08日",
@@ -6767,7 +6767,7 @@ var data = [
   },
   {
     "title": "中国民航国内航线航班评审规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201912/t20191218_199885.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889992589.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2025年03月28日",
@@ -6779,7 +6779,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第11期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190523_196305.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889898163.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6791,7 +6791,7 @@ var data = [
   },
   {
     "title": "运输类飞机复杂状态预防和改出训练指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181127_193187.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889807118.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年10月12日",
@@ -6803,7 +6803,7 @@ var data = [
   },
   {
     "title": "危险品货物航空运输存储管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201810/t20181024_192283.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889778284.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年10月08日",
@@ -6815,7 +6815,7 @@ var data = [
   },
   {
     "title": "大型机场运行协调机制（运管委）建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190523_196304.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889898162.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6827,7 +6827,7 @@ var data = [
   },
   {
     "title": "民用航空产品设计制造单位安全管理体系建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201901/t20190130_194461.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889839724.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6839,7 +6839,7 @@ var data = [
   },
   {
     "title": "民用无人机驾驶员管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181127_193181.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889807112.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年08月31日",
@@ -6851,7 +6851,7 @@ var data = [
   },
   {
     "title": "美国航空产品认可有关特别关注项、规章重大差异和进一步建立技术信心的领域",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180828_191442.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889750290.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6863,7 +6863,7 @@ var data = [
   },
   {
     "title": "飞行机组成员机上休息设施",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201809/t20180926_191865.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889754199.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年08月24日",
@@ -6875,7 +6875,7 @@ var data = [
   },
   {
     "title": "电子飞行包（EFB）运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180820_191329.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889749274.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年08月13日",
@@ -6887,7 +6887,7 @@ var data = [
   },
   {
     "title": "适航委任代表管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180831_191472.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889750383.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6899,7 +6899,7 @@ var data = [
   },
   {
     "title": "适航委任单位代表管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180831_191471.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889750382.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6911,7 +6911,7 @@ var data = [
   },
   {
     "title": "与我国建立双边适航关系的国家及有关文件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180815_191216.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889748279.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -6923,7 +6923,7 @@ var data = [
   },
   {
     "title": "飞机地面电源机组检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180814_191177.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889747505.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6935,7 +6935,7 @@ var data = [
   },
   {
     "title": "飞机地面静变电源检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180814_191176.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889747504.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6947,7 +6947,7 @@ var data = [
   },
   {
     "title": "飞机地面空调机组检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180814_191175.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889747503.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6959,7 +6959,7 @@ var data = [
   },
   {
     "title": "飞机充氧设备检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180814_191174.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889747502.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6971,7 +6971,7 @@ var data = [
   },
   {
     "title": "机场特种车辆底盘检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180814_191173.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889747501.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -6983,7 +6983,7 @@ var data = [
   },
   {
     "title": "中国民用航空规章第135部运行规范内容",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180814_191172.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889747500.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年08月06日",
@@ -6995,7 +6995,7 @@ var data = [
   },
   {
     "title": "适航审定培训管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181106_192681.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889782126.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -7007,7 +7007,7 @@ var data = [
   },
   {
     "title": "民航专业工程建设项目招标后评价工作规则（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201909/t20190917_198692.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889960904.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7019,7 +7019,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第10期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190523_196303.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889898161.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7031,7 +7031,7 @@ var data = [
   },
   {
     "title": "实施要求授权的所需导航性能（RNP AR）飞行程序的适航和运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201807/t20180727_190025.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889716596.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年07月13日",
@@ -7043,7 +7043,7 @@ var data = [
   },
   {
     "title": "民用航空广播式自动相关监视（ADS-B OUT）地面站飞行校验技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201807/t20180717_189398.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889064297.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7055,7 +7055,7 @@ var data = [
   },
   {
     "title": "航空器主最低设备清单的制定和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200515_202615.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910099375.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年07月11日",
@@ -7067,7 +7067,7 @@ var data = [
   },
   {
     "title": "已获批准的民用航空产品和零部件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180809_190292.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889718732.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -7079,7 +7079,7 @@ var data = [
   },
   {
     "title": "关于飞行人员执照有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220902_215211.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911108421.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年06月26日",
@@ -7091,7 +7091,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第9期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190523_196302.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889898160.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7103,7 +7103,7 @@ var data = [
   },
   {
     "title": "型别教员等级",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202111/t20211125_210295.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910959718.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年05月18日",
@@ -7115,7 +7115,7 @@ var data = [
   },
   {
     "title": "颁发专用条件和批准豁免的程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201805/t20180514_187945.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889010323.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -7127,7 +7127,7 @@ var data = [
   },
   {
     "title": "飞行运行作风",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201808/t20180803_190196.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889717775.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年05月07日",
@@ -7139,7 +7139,7 @@ var data = [
   },
   {
     "title": "大型飞机公共航空运输承运人延长驾驶员飞行年限管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201805/t20180518_188059.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889031500.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年05月07日",
@@ -7151,7 +7151,7 @@ var data = [
   },
   {
     "title": "进入副驾驶训练人员的资格要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44325.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072077.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年05月07日",
@@ -7163,7 +7163,7 @@ var data = [
   },
   {
     "title": "航线运输驾驶员执照课程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181127_193182.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889807113.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年04月13日",
@@ -7175,7 +7175,7 @@ var data = [
   },
   {
     "title": "美国障碍物标记和障碍灯咨询通告的分析借鉴",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201804/t20180402_56174.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1487053412.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7187,7 +7187,7 @@ var data = [
   },
   {
     "title": "直升机医疗救援服务",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221076.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911047.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年03月27日",
@@ -7199,7 +7199,7 @@ var data = [
   },
   {
     "title": "航空器计划维修要求的编制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200513_202554.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910098537.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月26日",
@@ -7211,7 +7211,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第8期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190523_196301.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889898159.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7223,7 +7223,7 @@ var data = [
   },
   {
     "title": "通用航空管理“ 意见箱”的答复（第８期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201804/t20180402_56173.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1487053411.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7235,7 +7235,7 @@ var data = [
   },
   {
     "title": "机型飞行训练培训需求分析规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200515_202612.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910099372.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年03月21日",
@@ -7247,7 +7247,7 @@ var data = [
   },
   {
     "title": "驾驶员机型资格计划编写指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200515_202611.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910099371.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年03月21日",
@@ -7259,7 +7259,7 @@ var data = [
   },
   {
     "title": "驾驶员机型资格规范评审及评审结论的应用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200515_202608.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910099347.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月21日",
@@ -7271,7 +7271,7 @@ var data = [
   },
   {
     "title": "航空器的运行文件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200513_202546.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910098508.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月21日",
@@ -7283,7 +7283,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器经营性飞行活动管理办法（暂行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201804/t20180409_56265.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1487054343.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月21日",
@@ -7295,7 +7295,7 @@ var data = [
   },
   {
     "title": "我国通用航空产业发展情况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201804/t20180402_56172.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1487053410.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7307,7 +7307,7 @@ var data = [
   },
   {
     "title": "Operational Conformity Evaluation for Imported Aircraft",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200515_202613.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910099373.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月14日",
@@ -7319,7 +7319,7 @@ var data = [
   },
   {
     "title": "维修人员机型资格规范评审及评审结论的应用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200515_202609.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910099348.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月14日",
@@ -7331,7 +7331,7 @@ var data = [
   },
   {
     "title": "进口航空器的运行符合性评审",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200513_202545.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910098507.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月14日",
@@ -7343,7 +7343,7 @@ var data = [
   },
   {
     "title": "航空器的持续适航文件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200513_202544.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910098506.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月14日",
@@ -7355,7 +7355,7 @@ var data = [
   },
   {
     "title": "国产航空器的运行符合性评审",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200513_202543.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910098505.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年03月14日",
@@ -7367,7 +7367,7 @@ var data = [
   },
   {
     "title": "民用航空自动气象观测系统技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201803/t20180313_55745.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1487029295.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7379,7 +7379,7 @@ var data = [
   },
   {
     "title": "使用数据链通信系统的运行批准程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201802/t20180227_52611.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486938864.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年02月24日",
@@ -7391,7 +7391,7 @@ var data = [
   },
   {
     "title": "空中游览",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201806/t20180628_189013.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889061161.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2018年02月07日",
@@ -7403,7 +7403,7 @@ var data = [
   },
   {
     "title": "低空联网无人机安全飞行测试报告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181127_193186.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889807117.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年02月06日",
@@ -7415,7 +7415,7 @@ var data = [
   },
   {
     "title": "小型航空器实施非传统仪表飞行的运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181127_193185.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889807116.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年02月06日",
@@ -7427,7 +7427,7 @@ var data = [
   },
   {
     "title": "绿色机场规划导则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180129_48872.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486196198.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7439,7 +7439,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第7期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190523_196300.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889898158.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7451,7 +7451,7 @@ var data = [
   },
   {
     "title": "通用航空管理“意见箱”的答复（第7期)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201802/t20180208_49297.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486220290.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7463,7 +7463,7 @@ var data = [
   },
   {
     "title": "小型航空器实施135运行的简化程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48806.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195985.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年01月25日",
@@ -7475,7 +7475,7 @@ var data = [
   },
   {
     "title": "机上便携式电子设备（PED）使用评估指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180116_48667.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486194250.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年01月15日",
@@ -7487,7 +7487,7 @@ var data = [
   },
   {
     "title": "适航审定行政许可工作标准化检查程序（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180130_48949.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486197073.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -7499,7 +7499,7 @@ var data = [
   },
   {
     "title": "中国民用航空情报管理（AIM）实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180115_48657.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486194219.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7511,7 +7511,7 @@ var data = [
   },
   {
     "title": "航空承运人地空数据通信系统的标准与指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180119_48723.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195083.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月10日",
@@ -7523,7 +7523,7 @@ var data = [
   },
   {
     "title": "缩小垂直间隔（RVSM）空域的运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180119_48722.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195082.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年01月10日",
@@ -7535,7 +7535,7 @@ var data = [
   },
   {
     "title": "民航专业工程建设项目招标投标管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180108_48410.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486192166.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月08日",
@@ -7547,7 +7547,7 @@ var data = [
   },
   {
     "title": "外国运营人主运行基地检查单和工作指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201906/t20190611_196689.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889901298.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年01月04日",
@@ -7559,7 +7559,7 @@ var data = [
   },
   {
     "title": "航空运营人满足燃油箱可燃性降低（FTFR）要求的指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48794.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195301.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月04日",
@@ -7571,7 +7571,7 @@ var data = [
   },
   {
     "title": "航空运营人将燃油箱系统持续适航要求纳入维修方案的指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48793.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195300.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月04日",
@@ -7583,7 +7583,7 @@ var data = [
   },
   {
     "title": "航空运营人将电气线路互联系统持续适航要求纳入维修方案的指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48792.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195299.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月04日",
@@ -7595,7 +7595,7 @@ var data = [
   },
   {
     "title": "修理和改装的损伤容限检查要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48791.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195298.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月04日",
@@ -7607,7 +7607,7 @@ var data = [
   },
   {
     "title": "机身增压边界的修理损伤容限评估要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48790.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195297.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月04日",
@@ -7619,7 +7619,7 @@ var data = [
   },
   {
     "title": "飞机检查和记录审查",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48789.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195275.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月04日",
@@ -7631,7 +7631,7 @@ var data = [
   },
   {
     "title": "航空器结构持续完整性大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48788.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195274.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2018年01月04日",
@@ -7643,7 +7643,7 @@ var data = [
   },
   {
     "title": "飞机维修记录和档案",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180125_48787.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195273.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年01月04日",
@@ -7655,7 +7655,7 @@ var data = [
   },
   {
     "title": "民用机场飞行程序初步／正式设计报告（模板）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180105_48379.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486191400.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年01月02日",
@@ -7667,7 +7667,7 @@ var data = [
   },
   {
     "title": "民用机场飞行程序方案研究报告（模板）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180105_48378.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486191399.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年01月02日",
@@ -7679,7 +7679,7 @@ var data = [
   },
   {
     "title": "民用机场飞行程序预先研究报告（模板）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180105_48377.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486191398.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2018年01月02日",
@@ -7691,7 +7691,7 @@ var data = [
   },
   {
     "title": "发布的适航规章及规范性文件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180130_48950.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486197095.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -7703,7 +7703,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视台（站）设置选址技术审查办法（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201712/t20171222_48150.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486189407.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -7715,7 +7715,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第6期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180111_48499.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486192423.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7727,7 +7727,7 @@ var data = [
   },
   {
     "title": "《航班正常管理规定》备案事项实施办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201712/t20171213_48023.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486188356.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年08月31日",
@@ -7739,7 +7739,7 @@ var data = [
   },
   {
     "title": "危险品航空运输批准和豁免管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180118_48712.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195051.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年12月08日",
@@ -7751,7 +7751,7 @@ var data = [
   },
   {
     "title": "事件样例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201802/t20180202_49056.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486218243.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2017年12月06日",
@@ -7763,7 +7763,7 @@ var data = [
   },
   {
     "title": "民航专业工程施工图设计审查及备案管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201712/t20171227_48209.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486190222.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年10月07日",
@@ -7775,7 +7775,7 @@ var data = [
   },
   {
     "title": "维修单位异地维修",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201712/t20171219_48113.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486189286.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年12月05日",
@@ -7787,7 +7787,7 @@ var data = [
   },
   {
     "title": "航空器航线维修",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201712/t20171219_48112.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486189285.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年12月05日",
@@ -7799,7 +7799,7 @@ var data = [
   },
   {
     "title": "锂电池机上应急处置指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201712/t20171229_48244.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486190341.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年12月01日",
@@ -7811,7 +7811,7 @@ var data = [
   },
   {
     "title": "民用机场航站楼绿色性能调研测试报告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201711/t20171106_47447.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486162475.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7823,7 +7823,7 @@ var data = [
   },
   {
     "title": "民用航空器权利登记改为政府提供的公共服务事项后管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201710/t20171020_47238.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486160523.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7835,7 +7835,7 @@ var data = [
   },
   {
     "title": "飞行人员语言等级测试考试点要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220902_215210.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911108420.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年10月17日",
@@ -7847,7 +7847,7 @@ var data = [
   },
   {
     "title": "民用运输机场安全保卫设施管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201712/t20171229_48245.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486190342.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7859,7 +7859,7 @@ var data = [
   },
   {
     "title": "关于《航班正常管理规定》实施过程中有关问题的解释（一）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201710/t20171030_47379.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486161609.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7871,7 +7871,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第5期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201710/t20171016_47187.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486159716.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -7883,7 +7883,7 @@ var data = [
   },
   {
     "title": "民用航空器驾驶员执照理论考试点要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220902_215213.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911108423.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年09月12日",
@@ -7895,7 +7895,7 @@ var data = [
   },
   {
     "title": "航空器驾驶员执照理论考试",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202209/t20220902_215212.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2022/art_911108422.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年09月11日",
@@ -7907,7 +7907,7 @@ var data = [
   },
   {
     "title": "民用航空器维修人员执照申请指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201709/t20170912_46675.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486134697.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年09月11日",
@@ -7919,7 +7919,7 @@ var data = [
   },
   {
     "title": "可靠性方案",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201711/t20171107_47471.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486162562.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年08月31日",
@@ -7931,7 +7931,7 @@ var data = [
   },
   {
     "title": "航空器保留故障和保留工作项目",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201711/t20171107_47470.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486162561.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年08月31日",
@@ -7942,7 +7942,7 @@ var data = [
   },
   {
     "title": "民用航空器维修方案",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201711/t20171107_47469.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486162539.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年08月31日",
@@ -7953,7 +7953,7 @@ var data = [
   },
   {
     "title": "关于部分直升机特殊训练和经历要求的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181126_193179.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889807089.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年08月07日",
@@ -7965,7 +7965,7 @@ var data = [
   },
   {
     "title": "航空承运人飞行签派员资格检查指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201708/t20170821_46310.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486131623.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年07月31日",
@@ -7977,7 +7977,7 @@ var data = [
   },
   {
     "title": "驾驶员学校质量管理体系和安全管理体系指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201709/t20170918_46805.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486136402.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年07月19日",
@@ -7989,7 +7989,7 @@ var data = [
   },
   {
     "title": "飞行程序设计人员培训管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201707/t20170731_45637.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486104784.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2017年07月18日",
@@ -8001,7 +8001,7 @@ var data = [
   },
   {
     "title": "飞行程序设计人员和单位管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201707/t20170731_45636.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486104783.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年07月18日",
@@ -8013,7 +8013,7 @@ var data = [
   },
   {
     "title": "关于外航定期航班有关违法问题的处理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201707/t20170725_45539.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486103825.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8025,7 +8025,7 @@ var data = [
   },
   {
     "title": "已获批准的民用航空产品和零部件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201707/t20170705_45178.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486100104.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -8037,7 +8037,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第4期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201707/t20170713_45294.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486101123.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8049,7 +8049,7 @@ var data = [
   },
   {
     "title": "规范性文件解释和偏离的管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170630_45027.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486098987.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8061,7 +8061,7 @@ var data = [
   },
   {
     "title": "通用航空市场监管手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170614_44752.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486076011.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年08月02日",
@@ -8073,7 +8073,7 @@ var data = [
   },
   {
     "title": "美国水上飞机运营经验与案例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170614_44751.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486076010.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8085,7 +8085,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器实名制登记管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170517_44059.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486069291.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8097,7 +8097,7 @@ var data = [
   },
   {
     "title": "水上飞机训练与运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44440.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073095.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年05月12日",
@@ -8109,7 +8109,7 @@ var data = [
   },
   {
     "title": "民航空管安全管理体系（SMS）审核管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170510_44025.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486069194.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8121,7 +8121,7 @@ var data = [
   },
   {
     "title": "机场时刻容量评估技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170510_44023.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486069192.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8133,7 +8133,7 @@ var data = [
   },
   {
     "title": "使用平视显示器（HUD）运行的评估与批准程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170607_44545.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486074061.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年05月03日",
@@ -8145,7 +8145,7 @@ var data = [
   },
   {
     "title": "生产批准和监督标准化检查程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180124_48750.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195173.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -8157,7 +8157,7 @@ var data = [
   },
   {
     "title": "国外典型空中交通事件信息通告（2013－2014）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170512_44030.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486069220.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8169,7 +8169,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第3期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170518_44094.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486069410.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8181,7 +8181,7 @@ var data = [
   },
   {
     "title": "关于运动、基础和仪表飞行教员以及航空知识教学人员有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44342.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072136.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年04月12日",
@@ -8193,7 +8193,7 @@ var data = [
   },
   {
     "title": "CCAR-141部驾驶员学校合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44441.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073096.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2017年04月10日",
@@ -8205,7 +8205,7 @@ var data = [
   },
   {
     "title": "高性能多发飞机训练要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44327.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072079.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年04月10日",
@@ -8217,7 +8217,7 @@ var data = [
   },
   {
     "title": "复合材料结构制造质量体系要求指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201801/t20180124_48751.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486195174.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8229,7 +8229,7 @@ var data = [
   },
   {
     "title": "民用航空器机型、部件修理项目培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201704/t20170414_43655.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486045262.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年03月15日",
@@ -8241,7 +8241,7 @@ var data = [
   },
   {
     "title": "民用直升机场助航灯具技术要求和检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201703/t20170316_43154.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486040456.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8253,7 +8253,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第2期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201703/t20170310_43069.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486039531.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8265,7 +8265,7 @@ var data = [
   },
   {
     "title": "使用HUD实施特殊批准II类运行的仪表着陆系统性能评估指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201703/t20170320_43198.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486040584.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8277,7 +8277,7 @@ var data = [
   },
   {
     "title": "电子签名、电子记录存档系统和电子手册系统的接受与使用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201703/t20170317_43180.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486040545.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2017年02月14日",
@@ -8289,7 +8289,7 @@ var data = [
   },
   {
     "title": "民用机场绿色施工指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201702/t20170214_42504.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486014354.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8301,7 +8301,7 @@ var data = [
   },
   {
     "title": "民航管制员疲劳管理参考学习资料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201701/t20170122_41885.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1485987695.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8313,7 +8313,7 @@ var data = [
   },
   {
     "title": "水上机场技术要求（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201703/t20170317_43173.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486040517.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8325,7 +8325,7 @@ var data = [
   },
   {
     "title": "通用航空在美国应急救援体系中的应用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201702/t20170217_42568.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486014544.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8337,7 +8337,7 @@ var data = [
   },
   {
     "title": "关于通用航空管理“意见箱”的答复（第1期）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201701/t20170113_41729.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1485986552.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8349,7 +8349,7 @@ var data = [
   },
   {
     "title": "民用航空飞行检查委任代表管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44442.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073097.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年12月27日",
@@ -8361,7 +8361,7 @@ var data = [
   },
   {
     "title": "民用航空卫星导航地基增强系统（I类精密进近）测试要求（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201612/t20161216_41160.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485980901.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8373,7 +8373,7 @@ var data = [
   },
   {
     "title": "《CCAR-129部运行规范》标准格式",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201612/t20161228_41450.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485983753.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2016年10月25日",
@@ -8385,7 +8385,7 @@ var data = [
   },
   {
     "title": "航空器制造厂家飞行人员管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202005/t20200515_202614.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910099374.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年10月24日",
@@ -8397,7 +8397,7 @@ var data = [
   },
   {
     "title": "航空承运人飞行签派员资质管理标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201610/t20161024_40325.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485952913.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年10月10日",
@@ -8409,7 +8409,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器系统空中交通管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201610/t20161008_40016.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485950000.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2021年07月15日",
@@ -8421,7 +8421,7 @@ var data = [
   },
   {
     "title": "外国公共航空运输承运人运行评估管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201610/t20161014_40142.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485951050.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2016年09月18日",
@@ -8433,7 +8433,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视设备台（站）址管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160907_39642.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300453.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2016年09月05日",
@@ -8445,7 +8445,7 @@ var data = [
   },
   {
     "title": "热气球运行指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160830_39571.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299584.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年08月24日",
@@ -8457,7 +8457,7 @@ var data = [
   },
   {
     "title": "航空承运人航空器追踪监控实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160906_39640.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300451.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年08月22日",
@@ -8469,7 +8469,7 @@ var data = [
   },
   {
     "title": "空中游览",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160830_39570.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299583.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年08月17日",
@@ -8481,7 +8481,7 @@ var data = [
   },
   {
     "title": "民用航空安全检查设备使用许可事项服务指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160815_39443.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485298532.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年12月31日",
@@ -8493,7 +8493,7 @@ var data = [
   },
   {
     "title": "民航空勤人员和空中交通管制员药品、毒品检测处理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39588.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299622.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年08月01日",
@@ -8505,7 +8505,7 @@ var data = [
   },
   {
     "title": "危险品航空运输事件判定和报告管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190523_196298.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889897484.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年07月25日",
@@ -8517,7 +8517,7 @@ var data = [
   },
   {
     "title": "中国民航危险品监察员培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160812_39430.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485298498.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8529,7 +8529,7 @@ var data = [
   },
   {
     "title": "公共航空运输经营人危险品航空运输许可管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160812_39420.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485298467.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年07月25日",
@@ -8541,7 +8541,7 @@ var data = [
   },
   {
     "title": "地面服务代理人危险品航空运输备案管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160812_39419.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485298445.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2024年08月09日",
@@ -8553,7 +8553,7 @@ var data = [
   },
   {
     "title": "危险品航空运输培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160812_39418.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485298444.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年07月25日",
@@ -8565,7 +8565,7 @@ var data = [
   },
   {
     "title": "货物航空运输条件鉴定机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160812_39416.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485298442.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2024年08月09日",
@@ -8577,7 +8577,7 @@ var data = [
   },
   {
     "title": "危险品航空运输数据报送管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201605/t20160505_37071.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485235197.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2025年03月14日",
@@ -8589,7 +8589,7 @@ var data = [
   },
   {
     "title": "危险品航空运输安全管理体系建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201607/t20160719_38990.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485273698.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8601,7 +8601,7 @@ var data = [
   },
   {
     "title": "民用无人机驾驶员管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170527_44315.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072046.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年07月11日",
@@ -8613,7 +8613,7 @@ var data = [
   },
   {
     "title": "机场道面外来物探测设备",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201607/t20160705_38810.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485272489.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2024年06月21日",
@@ -8625,7 +8625,7 @@ var data = [
   },
   {
     "title": "关于委任尹海英等医师为民用航空人员体检医师的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39623.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300392.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年06月30日",
@@ -8637,7 +8637,7 @@ var data = [
   },
   {
     "title": "航空通信程序指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44439.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073073.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年06月12日",
@@ -8649,7 +8649,7 @@ var data = [
   },
   {
     "title": "民用航空器维修人员维修经历记录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201606/t20160624_38683.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485270787.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年06月07日",
@@ -8661,7 +8661,7 @@ var data = [
   },
   {
     "title": "民用航空器维修人员执照申请指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201606/t20160624_38682.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485270786.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年06月07日",
@@ -8673,7 +8673,7 @@ var data = [
   },
   {
     "title": "民用航空陆基导航设备飞行校验规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201606/t20160602_37722.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485241770.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8685,7 +8685,7 @@ var data = [
   },
   {
     "title": "航线运输驾驶员执照课程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44433.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073067.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年05月27日",
@@ -8697,7 +8697,7 @@ var data = [
   },
   {
     "title": "关于下发2016年度飞行检查委任代表名单的通知(第二批)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39622.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300391.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年05月27日",
@@ -8709,7 +8709,7 @@ var data = [
   },
   {
     "title": "航空安全员执勤记录仪使用及管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201606/t20160620_38585.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485269828.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8721,7 +8721,7 @@ var data = [
   },
   {
     "title": "已获批准的民用航空产品和零部件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201606/t20160603_37873.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485242887.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -8733,7 +8733,7 @@ var data = [
   },
   {
     "title": "业务连续性管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201605/t20160511_37256.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485237062.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8745,7 +8745,7 @@ var data = [
   },
   {
     "title": "民用航空静止气象卫星资料接收处理系统技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201604/t20160419_30343.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485029452.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8757,7 +8757,7 @@ var data = [
   },
   {
     "title": "空管单位安全绩效管理应用指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201604/t20160418_30339.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485029427.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8768,7 +8768,7 @@ var data = [
   },
   {
     "title": "旅客登机梯检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201604/t20160425_30398.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485029612.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8780,7 +8780,7 @@ var data = [
   },
   {
     "title": "飞机清水车检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201604/t20160425_30397.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485029611.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8792,7 +8792,7 @@ var data = [
   },
   {
     "title": "飞机地面气源机组检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201604/t20160425_30396.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485029610.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8804,7 +8804,7 @@ var data = [
   },
   {
     "title": "民航空中交通管理监察员业务培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201604/t20160408_30287.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485028619.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8816,7 +8816,7 @@ var data = [
   },
   {
     "title": "事件样例",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8145.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338115.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -8828,7 +8828,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视运行保障与维护维修规程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201604/t20160408_30270.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485028581.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8840,7 +8840,7 @@ var data = [
   },
   {
     "title": "合格的航材",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201605/t20160526_37594.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485240067.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年03月31日",
@@ -8852,7 +8852,7 @@ var data = [
   },
   {
     "title": "质量管理系统",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201605/t20160526_37593.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485240066.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年03月31日",
@@ -8864,7 +8864,7 @@ var data = [
   },
   {
     "title": "维修系统培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201605/t20160526_37590.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485240063.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年03月31日",
@@ -8875,7 +8875,7 @@ var data = [
   },
   {
     "title": "飞行人员和空中交通管制员体检鉴定档案管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39624.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300393.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年03月23日",
@@ -8887,7 +8887,7 @@ var data = [
   },
   {
     "title": "国际民航组织缔约国航空器驾驶员执照转换或认可说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44332.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072105.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年03月10日",
@@ -8899,7 +8899,7 @@ var data = [
   },
   {
     "title": "关于下发2016年度飞行检查委任代表名单的通知(第一批)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39621.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300390.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2016年03月04日",
@@ -8911,7 +8911,7 @@ var data = [
   },
   {
     "title": "2015年通用和小型运输运营概况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221110.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911816.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年03月03日",
@@ -8923,7 +8923,7 @@ var data = [
   },
   {
     "title": "国外典型空中交通事件信息通告(2009-2013)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201602/t20160224_28534.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1484346151.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8935,7 +8935,7 @@ var data = [
   },
   {
     "title": "大型飞机公共航空运输承运人停机坪检查单和工作指南（运行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201603/t20160304_29368.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1484374117.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年01月11日",
@@ -8947,7 +8947,7 @@ var data = [
   },
   {
     "title": "客舱乘务员、乘务长、客舱乘务教员、客舱乘务检查员资格管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201602/t20160226_29227.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1484373031.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2016年01月11日",
@@ -8959,7 +8959,7 @@ var data = [
   },
   {
     "title": "已发布的航空器评审（AEG）报告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221117.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911823.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2016年01月05日",
@@ -8971,7 +8971,7 @@ var data = [
   },
   {
     "title": "轻型运动航空器生产批准及适航审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201607/t20160701_38742.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485271623.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -8983,7 +8983,7 @@ var data = [
   },
   {
     "title": "民用航空导航技术应用政策",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201601/t20160113_26520.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1484286534.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -8995,7 +8995,7 @@ var data = [
   },
   {
     "title": "复杂状态预防和改出训练",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44438.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073072.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年12月29日",
@@ -9007,7 +9007,7 @@ var data = [
   },
   {
     "title": "轻小无人机运行规定（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201601/t20160113_26519.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1484286512.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年12月29日",
@@ -9019,7 +9019,7 @@ var data = [
   },
   {
     "title": "民航空管通信导航监视设施设备供配电配置指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201601/t20160113_26518.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1484286511.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9031,7 +9031,7 @@ var data = [
   },
   {
     "title": "卫星着陆系统（GLS）运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201512/t20151218_26283.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_1484283840.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年12月14日",
@@ -9043,7 +9043,7 @@ var data = [
   },
   {
     "title": "外航停机坪检查单和工作指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201512/t20151218_26282.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_1484283839.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年12月07日",
@@ -9055,7 +9055,7 @@ var data = [
   },
   {
     "title": "民用运输机场航班信息显示系统检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201606/t20160614_38353.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485267811.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9066,7 +9066,7 @@ var data = [
   },
   {
     "title": "民用航空器驾驶员执照档案管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39619.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300367.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年12月02日",
@@ -9078,7 +9078,7 @@ var data = [
   },
   {
     "title": "运输航空副驾驶预备课程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39575.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299588.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2015年11月27日",
@@ -9090,7 +9090,7 @@ var data = [
   },
   {
     "title": "关于下发2015年度飞行检查委任代表名单的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39618.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300366.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年11月26日",
@@ -9102,7 +9102,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视专家和专家库管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201512/t20151203_15601.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_1483334122.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9114,7 +9114,7 @@ var data = [
   },
   {
     "title": "民用运输机场航班保障专用设备配置指南（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201606/t20160601_37714.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485241741.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9126,7 +9126,7 @@ var data = [
   },
   {
     "title": "飞行经历记录本标准格式及填写要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44418.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073010.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年11月02日",
@@ -9138,7 +9138,7 @@ var data = [
   },
   {
     "title": "高原机场运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201601/t20160113_26521.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1484286535.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年11月02日",
@@ -9150,7 +9150,7 @@ var data = [
   },
   {
     "title": "驾驶员实践考试标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44338.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072111.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年10月22日",
@@ -9162,7 +9162,7 @@ var data = [
   },
   {
     "title": "使用英语通信的有关要求以及对CCAR-121.479条的偏离限制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44322.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072074.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年10月22日",
@@ -9174,7 +9174,7 @@ var data = [
   },
   {
     "title": "通用航空包机飞行（短途运输）经营管理暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201905/t20190521_196270.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889897414.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年08月02日",
@@ -9186,7 +9186,7 @@ var data = [
   },
   {
     "title": "航空承运人运行控制风险管控系统实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151104_10908.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_1483188057.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年09月28日",
@@ -9198,7 +9198,7 @@ var data = [
   },
   {
     "title": "飞行模拟设备增强飞行视景系统(EFVS)的鉴定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39596.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299651.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年09月14日",
@@ -9210,7 +9210,7 @@ var data = [
   },
   {
     "title": "飞行模拟设备平视显示器(HUD)的鉴定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39595.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299650.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年09月14日",
@@ -9222,7 +9222,7 @@ var data = [
   },
   {
     "title": "用于RNP AR训练的飞行模拟设备鉴定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39594.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299649.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年09月14日",
@@ -9234,7 +9234,7 @@ var data = [
   },
   {
     "title": "民用航空器驾驶员执照颁发管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39585.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299619.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年09月11日",
@@ -9246,7 +9246,7 @@ var data = [
   },
   {
     "title": "关于下发2015年度飞行检查委任代表名单的通知(第三批)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160902_39633.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300423.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年08月31日",
@@ -9258,7 +9258,7 @@ var data = [
   },
   {
     "title": "中国民航试飞员和试飞工程师的职责、程序和培训要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8381.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340157.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -9270,7 +9270,7 @@ var data = [
   },
   {
     "title": "机场旅客摆渡车检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8380.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340156.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9282,7 +9282,7 @@ var data = [
   },
   {
     "title": "行动不便旅客登机车检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8379.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340134.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9294,7 +9294,7 @@ var data = [
   },
   {
     "title": "民用航空气象人员培训机构符合性审核暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8365.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340099.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9306,7 +9306,7 @@ var data = [
   },
   {
     "title": "民用航空气象信息系统设备保障人员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8364.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340098.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9318,7 +9318,7 @@ var data = [
   },
   {
     "title": "民用航空气象雷达设备保障人员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8363.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340097.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9330,7 +9330,7 @@ var data = [
   },
   {
     "title": "民用航空自动气象观测设备保障人员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8362.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340096.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9342,7 +9342,7 @@ var data = [
   },
   {
     "title": "民用航空气象预报人员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8361.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340095.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9354,7 +9354,7 @@ var data = [
   },
   {
     "title": "民用航空气象观测人员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8360.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340094.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9366,7 +9366,7 @@ var data = [
   },
   {
     "title": "关于委任陈红艳等医师为民用航空人员单科体检医师的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39615.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300363.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年07月30日",
@@ -9378,7 +9378,7 @@ var data = [
   },
   {
     "title": "通用航空飞行人员执照和训练的管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44337.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072110.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年07月13日",
@@ -9390,7 +9390,7 @@ var data = [
   },
   {
     "title": "航空器驾驶员指南-尾流和平行跑道运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44437.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073071.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年07月06日",
@@ -9402,7 +9402,7 @@ var data = [
   },
   {
     "title": "中国民航航空电信网技术应用政策",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8329.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339979.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9414,7 +9414,7 @@ var data = [
   },
   {
     "title": "民用航空航务监察员手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8350.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340063.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年07月01日",
@@ -9426,7 +9426,7 @@ var data = [
   },
   {
     "title": "飞行品质监控（FOQA）实施与管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8327.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339977.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2015年06月30日",
@@ -9437,7 +9437,7 @@ var data = [
   },
   {
     "title": "民用航空器驾驶员执照理论和语言等级考试专家组管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39613.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300361.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年06月08日",
@@ -9449,7 +9449,7 @@ var data = [
   },
   {
     "title": "顺序闪光灯和跑道入口识别灯检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8341.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340033.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9461,7 +9461,7 @@ var data = [
   },
   {
     "title": "顺序闪光灯和跑道入口识别灯技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8340.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340032.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9473,7 +9473,7 @@ var data = [
   },
   {
     "title": "机场和直升机场灯标检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8339.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340010.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9485,7 +9485,7 @@ var data = [
   },
   {
     "title": "机场和直升机场灯标技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8338.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340009.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9497,7 +9497,7 @@ var data = [
   },
   {
     "title": "中国民航危险品监察员培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8328.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339978.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -9509,7 +9509,7 @@ var data = [
   },
   {
     "title": "飞行程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44436.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073070.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年06月03日",
@@ -9521,7 +9521,7 @@ var data = [
   },
   {
     "title": "关于下发2015年度飞行检查委任代表名单的通知(第二批)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39612.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300360.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年05月25日",
@@ -9545,7 +9545,7 @@ var data = [
   },
   {
     "title": "仪表着陆系统飞行校验调试技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8323.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339973.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9557,7 +9557,7 @@ var data = [
   },
   {
     "title": "仪表着陆系统安装调试及验收技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8322.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339972.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9569,7 +9569,7 @@ var data = [
   },
   {
     "title": "生产批准书持有人联合检查工作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202004/t20200417_202090.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910093852.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9581,7 +9581,7 @@ var data = [
   },
   {
     "title": "风向标检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8337.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340008.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9593,7 +9593,7 @@ var data = [
   },
   {
     "title": "风向标技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8336.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340007.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9605,7 +9605,7 @@ var data = [
   },
   {
     "title": "精密进近航道指示器检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8331.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340002.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9617,7 +9617,7 @@ var data = [
   },
   {
     "title": "精密进近航道指示器技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8330.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340001.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9629,7 +9629,7 @@ var data = [
   },
   {
     "title": "直升机防撞线机载设备信息",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44446.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073101.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年05月15日",
@@ -9641,7 +9641,7 @@ var data = [
   },
   {
     "title": "运动驾驶员执照有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44432.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073066.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2015年05月05日",
@@ -9653,7 +9653,7 @@ var data = [
   },
   {
     "title": "已获批准的民用航空产品和零部件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8359.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340072.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -9665,7 +9665,7 @@ var data = [
   },
   {
     "title": "具有国家航空器驾驶员经历人员申请民用航空人员体检合格证的规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39610.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300358.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年04月28日",
@@ -9677,7 +9677,7 @@ var data = [
   },
   {
     "title": "CCAR91部合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44443.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073098.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年04月27日",
@@ -9689,7 +9689,7 @@ var data = [
   },
   {
     "title": "民用机场ＬＥＤ助航灯具检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8335.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340006.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9701,7 +9701,7 @@ var data = [
   },
   {
     "title": "民用机场ＬＥＤ助航灯具通用技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8334.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340005.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9713,7 +9713,7 @@ var data = [
   },
   {
     "title": "跑道和滑行道助航灯具检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8333.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340004.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9725,7 +9725,7 @@ var data = [
   },
   {
     "title": "跑道和滑行道助航灯具技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8332.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340003.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9737,7 +9737,7 @@ var data = [
   },
   {
     "title": "外国公共航空运输承运人运行评估管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8321.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339971.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年04月22日",
@@ -9749,7 +9749,7 @@ var data = [
   },
   {
     "title": "飞行考试员工作手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44339.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072112.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年04月20日",
@@ -9761,7 +9761,7 @@ var data = [
   },
   {
     "title": "民用机场专用设备检验机构认定办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8319.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339948.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2024年11月04日",
@@ -9773,7 +9773,7 @@ var data = [
   },
   {
     "title": "民用航空无线电管理检查员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8318.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339947.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9785,7 +9785,7 @@ var data = [
   },
   {
     "title": "2014年通用和小型运输运行概况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221109.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911794.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年03月03日",
@@ -9797,7 +9797,7 @@ var data = [
   },
   {
     "title": "关于下发2015年度飞行检查委任代表名单的通知(第一批)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39607.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300334.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年02月28日",
@@ -9809,7 +9809,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8305.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339913.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9821,7 +9821,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员岗位培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8304.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339912.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -9833,7 +9833,7 @@ var data = [
   },
   {
     "title": "民用航空气象人员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8300.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339908.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9845,7 +9845,7 @@ var data = [
   },
   {
     "title": "自制航空器特许飞行证和限制类特殊适航证颁发和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201605/t20160517_37418.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485238862.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -9857,7 +9857,7 @@ var data = [
   },
   {
     "title": "套材组装轻型运动航空器特许飞行证和限用类特殊适航证颁发和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201605/t20160517_37417.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485238861.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -9869,7 +9869,7 @@ var data = [
   },
   {
     "title": "轻型运动航空器适航管理政策指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8302.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339910.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9881,7 +9881,7 @@ var data = [
   },
   {
     "title": "轻型运动航空器型号设计批准审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8301.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339909.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9893,7 +9893,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员岗位培训机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8299.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339235.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2015年02月02日",
@@ -9905,7 +9905,7 @@ var data = [
   },
   {
     "title": "飞行表演",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201706/t20170601_44434.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486073068.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年01月27日",
@@ -9917,7 +9917,7 @@ var data = [
   },
   {
     "title": "关于启用新版《中国民用航空规章第141部训练规范标准格式》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44329.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072081.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年01月27日",
@@ -9929,7 +9929,7 @@ var data = [
   },
   {
     "title": "中国民航航空系统组块升级(ASBU)发展与实施策略",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8298.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339234.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9941,7 +9941,7 @@ var data = [
   },
   {
     "title": "关于使用第三方机构对客舱训练设备和设施进行评估的指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8324.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339974.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2015年01月09日",
@@ -9953,7 +9953,7 @@ var data = [
   },
   {
     "title": "国外民航飞行冲突不安全事件信息通告（2008-2011）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8296.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339232.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -9965,7 +9965,7 @@ var data = [
   },
   {
     "title": "航空器机载设备等效符合性方法指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201802/t20180202_49040.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_1486218206.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2015年01月08日",
@@ -9977,7 +9977,7 @@ var data = [
   },
   {
     "title": "飞行标准监察员培训信息管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202404/t20240422_223936.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2024/art_911979154.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2015年01月01日",
@@ -9989,7 +9989,7 @@ var data = [
   },
   {
     "title": "发布的适航规章及规范性文件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8372.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340127.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -10001,7 +10001,7 @@ var data = [
   },
   {
     "title": "已发布的航空器评审（AEG）报告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8317.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339946.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年12月29日",
@@ -10013,7 +10013,7 @@ var data = [
   },
   {
     "title": "基于培训需求分析的机型飞行训练规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8316.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339945.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年12月29日",
@@ -10025,7 +10025,7 @@ var data = [
   },
   {
     "title": "航空器制造厂家运行支持体系建设规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8315.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339944.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年12月29日",
@@ -10037,7 +10037,7 @@ var data = [
   },
   {
     "title": "航空器制造厂家建议的维修人员执照机型签署及培训规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8314.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339943.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年12月29日",
@@ -10049,7 +10049,7 @@ var data = [
   },
   {
     "title": "驾驶员资格计划编制指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8313.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339942.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年12月29日",
@@ -10061,7 +10061,7 @@ var data = [
   },
   {
     "title": "航空器的运行文件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8312.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339941.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年12月29日",
@@ -10073,7 +10073,7 @@ var data = [
   },
   {
     "title": "航空器的持续适航文件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8311.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339940.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年12月29日",
@@ -10085,7 +10085,7 @@ var data = [
   },
   {
     "title": "国产航空器的运行评审",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8310.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339939.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年12月29日",
@@ -10097,7 +10097,7 @@ var data = [
   },
   {
     "title": "飞机起飞一发失效应急程序和一发失效复飞应急程序制作规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8297.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339233.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年12月16日",
@@ -10109,7 +10109,7 @@ var data = [
   },
   {
     "title": "关于下发2014年度飞行检查委任代表名单的通知(第五批)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39604.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300331.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年12月01日",
@@ -10121,7 +10121,7 @@ var data = [
   },
   {
     "title": "关于下发2014年度飞行检查委任代表名单的通知(第四批)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39603.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300330.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年11月27日",
@@ -10133,7 +10133,7 @@ var data = [
   },
   {
     "title": "国外跑道安全事件信息通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8292.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339228.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10145,7 +10145,7 @@ var data = [
   },
   {
     "title": "对代码共享的外国航空运营人安全审计指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8293.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339229.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年11月20日",
@@ -10157,7 +10157,7 @@ var data = [
   },
   {
     "title": "适航审定人员培训管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8351.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340064.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -10169,7 +10169,7 @@ var data = [
   },
   {
     "title": "民用航空ADS-B 数据处理中心系统运行最低功能与性能要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8295.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339231.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10181,7 +10181,7 @@ var data = [
   },
   {
     "title": "民用航空ADS-B 数据处理中心系统配置要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8294.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339230.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10193,7 +10193,7 @@ var data = [
   },
   {
     "title": "民用航空器适航检查委任单位代表和适航委任代表管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8355.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340068.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -10205,7 +10205,7 @@ var data = [
   },
   {
     "title": "关于民用航空产品和零部件翻译版适航性文件的管理要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8291.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339227.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10217,7 +10217,7 @@ var data = [
   },
   {
     "title": "民用航空产品和零部件获得外国设计批准接受或认可的指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8290.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339226.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2021年11月25日",
@@ -10229,7 +10229,7 @@ var data = [
   },
   {
     "title": "航空器驾驶员指南-地面运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181127_193184.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889807115.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年10月11日",
@@ -10241,7 +10241,7 @@ var data = [
   },
   {
     "title": "直升机安全运行指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201811/t20181127_193183.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2018/art_889807114.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年10月09日",
@@ -10253,7 +10253,7 @@ var data = [
   },
   {
     "title": "民用航空情报员执照理论考试大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8285.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339200.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10265,7 +10265,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制员执照理论考试大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8284.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339199.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10277,7 +10277,7 @@ var data = [
   },
   {
     "title": "关于加强航空器空中等待程序应用的通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8287.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339202.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10289,7 +10289,7 @@ var data = [
   },
   {
     "title": "低成本航站楼建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8289.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339204.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10301,7 +10301,7 @@ var data = [
   },
   {
     "title": "民用航空气象检查员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8016.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337062.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10313,7 +10313,7 @@ var data = [
   },
   {
     "title": "型别教员等级",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44335.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072108.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年09月15日",
@@ -10325,7 +10325,7 @@ var data = [
   },
   {
     "title": "易折易碎杆塔通用技术要求及检测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8286.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339201.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10337,7 +10337,7 @@ var data = [
   },
   {
     "title": "民用航空自动气象观测设备试验验证评估办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8282.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339197.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10349,7 +10349,7 @@ var data = [
   },
   {
     "title": "民用航空飞行检查委任代表管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39592.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299647.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年09月03日",
@@ -10361,7 +10361,7 @@ var data = [
   },
   {
     "title": "航空器型别等级和训练要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44340.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072134.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年09月02日",
@@ -10373,7 +10373,7 @@ var data = [
   },
   {
     "title": "民航空管安全信息报送规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8281.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339196.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10385,7 +10385,7 @@ var data = [
   },
   {
     "title": "民用航空汽油合格审定及证后监管程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8288.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339203.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -10397,7 +10397,7 @@ var data = [
   },
   {
     "title": "对具有国家航空器驾驶员经历的人员办理民用航空器驾驶员执照有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44333.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072106.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年08月15日",
@@ -10409,7 +10409,7 @@ var data = [
   },
   {
     "title": "关于飞行人员执照有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44334.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072107.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年08月13日",
@@ -10421,7 +10421,7 @@ var data = [
   },
   {
     "title": "地面结冰条件下的运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8346.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340038.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年08月12日",
@@ -10433,7 +10433,7 @@ var data = [
   },
   {
     "title": "航空承运人飞行签派员人力资源评估指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8280.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339195.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年08月06日",
@@ -10445,7 +10445,7 @@ var data = [
   },
   {
     "title": "民航应急管理监察员业务培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8278.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339172.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10457,7 +10457,7 @@ var data = [
   },
   {
     "title": "外国民用航空器维修人员执照的临时批准和短期认可指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8309.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339917.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年06月30日",
@@ -10469,7 +10469,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视设备飞行校验组织与实施工作细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8277.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339171.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年10月08日",
@@ -10481,7 +10481,7 @@ var data = [
   },
   {
     "title": "与香港民航处、澳门民航局关于航空器维修培训机构批准的相互认可",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8308.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339916.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年05月06日",
@@ -10493,7 +10493,7 @@ var data = [
   },
   {
     "title": "支线运输机场空管综合保障能力调研评估指导意见",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201901/t20190109_193982.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889814801.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10505,7 +10505,7 @@ var data = [
   },
   {
     "title": "航空器投入运行的申请和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39600.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300327.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年04月28日",
@@ -10517,7 +10517,7 @@ var data = [
   },
   {
     "title": "民用航空情报员执照技能考核管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8274.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339168.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10529,7 +10529,7 @@ var data = [
   },
   {
     "title": "航空运营人导航数据库管理规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8279.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339173.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年03月28日",
@@ -10541,7 +10541,7 @@ var data = [
   },
   {
     "title": "2013年商业类通用和小型运输运行概况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221108.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911793.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年03月06日",
@@ -10553,7 +10553,7 @@ var data = [
   },
   {
     "title": "航空器驾驶员指南-雷暴、晴空颠簸和低空风切变",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8271.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339165.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年03月04日",
@@ -10565,7 +10565,7 @@ var data = [
   },
   {
     "title": "已获批准的民用航空产品和零部件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8269.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339142.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -10577,7 +10577,7 @@ var data = [
   },
   {
     "title": "公共航空运输经营人危险品航空运输许可管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8268.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339141.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -10589,7 +10589,7 @@ var data = [
   },
   {
     "title": "塔台管制室位置和高度技术论证办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8270.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339164.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10601,7 +10601,7 @@ var data = [
   },
   {
     "title": "货物航空运输条件鉴定机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8267.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339140.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -10613,7 +10613,7 @@ var data = [
   },
   {
     "title": "关于明确轻型运动航空器型号设计批准适用程序的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8266.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339139.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -10625,7 +10625,7 @@ var data = [
   },
   {
     "title": "危险品航空运输培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8260.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339133.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -10637,7 +10637,7 @@ var data = [
   },
   {
     "title": "航空产品设计更改审定基础的确定方法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8264.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339137.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10649,7 +10649,7 @@ var data = [
   },
   {
     "title": "轻型运动航空器型号设计批准审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8263.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339136.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -10661,7 +10661,7 @@ var data = [
   },
   {
     "title": "航空产品设计更改审定基础的确定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8262.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339135.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10673,7 +10673,7 @@ var data = [
   },
   {
     "title": "航空器型号合格审定试飞安全计划",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8261.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339134.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -10685,7 +10685,7 @@ var data = [
   },
   {
     "title": "地面服务代理人危险品航空运输备案管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8259.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339111.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -10697,7 +10697,7 @@ var data = [
   },
   {
     "title": "运输飞行员注册、记录和运行管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44326.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072078.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2014年01月20日",
@@ -10709,7 +10709,7 @@ var data = [
   },
   {
     "title": "维修单位异地维修",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8307.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339915.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2014年01月17日",
@@ -10721,7 +10721,7 @@ var data = [
   },
   {
     "title": "航空器内、外部标记和标牌",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8374.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340129.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10733,7 +10733,7 @@ var data = [
   },
   {
     "title": "适航审定工作表格使用要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8257.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339109.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -10745,7 +10745,7 @@ var data = [
   },
   {
     "title": "民用航空通信监视设备开放与运行管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8256.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339108.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2024年12月06日",
@@ -10757,7 +10757,7 @@ var data = [
   },
   {
     "title": "民航专业工程及货物招标投标评标专家和专家库管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8225.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339014.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年11月25日",
@@ -10769,7 +10769,7 @@ var data = [
   },
   {
     "title": "民用无人驾驶航空器系统驾驶员管理暂行规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8242.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339073.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年11月18日",
@@ -10781,7 +10781,7 @@ var data = [
   },
   {
     "title": "航空器驾驶员、飞行教员和地面教员执照理论考试",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8239.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339049.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年11月18日",
@@ -10793,7 +10793,7 @@ var data = [
   },
   {
     "title": "印发《通用航空飞行任务审批与管理规定》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8223.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339012.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10804,7 +10804,7 @@ var data = [
   },
   {
     "title": "航空公司基于计算机的记录系统的申请和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8249.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339080.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年10月25日",
@@ -10816,7 +10816,7 @@ var data = [
   },
   {
     "title": "民航规章立法技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8224.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339013.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10827,7 +10827,7 @@ var data = [
   },
   {
     "title": "驾驶员和飞行教员实践考试标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8240.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339071.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年10月23日",
@@ -10839,7 +10839,7 @@ var data = [
   },
   {
     "title": "特技飞行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8248.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339079.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年10月12日",
@@ -10851,7 +10851,7 @@ var data = [
   },
   {
     "title": "民用航空器维修培训机构认可指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8342.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340034.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年10月10日",
@@ -10863,7 +10863,7 @@ var data = [
   },
   {
     "title": "关于部分直升机特殊训练和经历要求的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8229.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339018.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年10月10日",
@@ -10875,7 +10875,7 @@ var data = [
   },
   {
     "title": "高原机场供氧系统建设和使用医学规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221105.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911790.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年09月22日",
@@ -10887,7 +10887,7 @@ var data = [
   },
   {
     "title": "型号合格证持有人持续适航体系的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8377.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340132.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10899,7 +10899,7 @@ var data = [
   },
   {
     "title": "飞行签派员执照理论考试命题管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8222.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339011.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年09月03日",
@@ -10911,7 +10911,7 @@ var data = [
   },
   {
     "title": "程序管制模拟机需求技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8221.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339010.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10923,7 +10923,7 @@ var data = [
   },
   {
     "title": "机场管制模拟机需求技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8220.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339009.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10935,7 +10935,7 @@ var data = [
   },
   {
     "title": "关于航空器型号认可中文标记标牌的审查要求（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8265.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339138.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10947,7 +10947,7 @@ var data = [
   },
   {
     "title": "航空器驾驶员低温冰雪运行指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8247.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339078.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年08月15日",
@@ -10959,7 +10959,7 @@ var data = [
   },
   {
     "title": "运输航空公司外送学生飞行训练的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8255.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339107.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年08月13日",
@@ -10971,7 +10971,7 @@ var data = [
   },
   {
     "title": "民航建设工程行业验收暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8219.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338987.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10983,7 +10983,7 @@ var data = [
   },
   {
     "title": "民用机场风温廓线雷达系统技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8215.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338983.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -10995,7 +10995,7 @@ var data = [
   },
   {
     "title": "民用航空人员体检鉴定机构管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8306.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339914.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年07月31日",
@@ -11007,7 +11007,7 @@ var data = [
   },
   {
     "title": "民用航空人员体检医师管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7923.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315948.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年07月31日",
@@ -11019,7 +11019,7 @@ var data = [
   },
   {
     "title": "通用航空器适航检查单（直升机）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8376.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340131.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11031,7 +11031,7 @@ var data = [
   },
   {
     "title": "民用运输机场场址审查暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8216.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338984.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年10月07日",
@@ -11043,7 +11043,7 @@ var data = [
   },
   {
     "title": "民航局应急管理专家组成员聘用与管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8214.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338982.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11055,7 +11055,7 @@ var data = [
   },
   {
     "title": "通用航空机场空管运行保障管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8212.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338980.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11067,7 +11067,7 @@ var data = [
   },
   {
     "title": "民用运输机场总体规划审查暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8218.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338986.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年10月07日",
@@ -11079,7 +11079,7 @@ var data = [
   },
   {
     "title": "飞行表演",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8246.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339077.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年06月24日",
@@ -11091,7 +11091,7 @@ var data = [
   },
   {
     "title": "民航建设工程初步设计审查暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8217.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338985.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11103,7 +11103,7 @@ var data = [
   },
   {
     "title": "航空无线电导航设备测试要求第三部分：测距仪",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8211.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338979.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11115,7 +11115,7 @@ var data = [
   },
   {
     "title": "航空无线电导航设备测试要求第二部分：多普勒甚高频全向信标",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8210.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338978.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11127,7 +11127,7 @@ var data = [
   },
   {
     "title": "航空无线电导航设备测试要求第一部分：仪表着陆系统",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8209.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338956.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11139,7 +11139,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制模拟机评估管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8207.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338954.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11151,7 +11151,7 @@ var data = [
   },
   {
     "title": "雷达（监视）管制模拟机需求技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8206.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338953.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11163,7 +11163,7 @@ var data = [
   },
   {
     "title": "关于ARJ21-700飞机型号合格审定与AEG协调工作的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8371.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340126.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -11175,7 +11175,7 @@ var data = [
   },
   {
     "title": "民用机场与地面航空无线电台（站）电磁环境测试规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8205.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338952.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11187,7 +11187,7 @@ var data = [
   },
   {
     "title": "中国民用航空飞行标准监察员培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221112.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911818.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年04月17日",
@@ -11199,7 +11199,7 @@ var data = [
   },
   {
     "title": "1090MHz 扩展电文广播式自动相关监视地面站(接收)设置场地指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8204.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338951.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11211,7 +11211,7 @@ var data = [
   },
   {
     "title": "1090MHz 扩展电文广播式自动相关监视地面站(接收)配置指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8203.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338950.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11223,7 +11223,7 @@ var data = [
   },
   {
     "title": "生产批准持有人供应商管理指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8373.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340128.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11235,7 +11235,7 @@ var data = [
   },
   {
     "title": "特殊机动飞行训练",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8241.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339072.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年04月07日",
@@ -11247,7 +11247,7 @@ var data = [
   },
   {
     "title": "已获批准的民用航空产品和零部件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8202.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338949.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -11259,7 +11259,7 @@ var data = [
   },
   {
     "title": "连续下降最后进近（CDFA）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8201.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338948.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2013年03月19日",
@@ -11270,7 +11270,7 @@ var data = [
   },
   {
     "title": "II/III 类仪表着陆系统场地设置与保护指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8200.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338947.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11281,7 +11281,7 @@ var data = [
   },
   {
     "title": "民航空管防止跑道侵入指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8198.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338273.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11293,7 +11293,7 @@ var data = [
   },
   {
     "title": "民用航空通信导航监视设备台（站）址管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8197.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338272.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -11305,7 +11305,7 @@ var data = [
   },
   {
     "title": "关于加强公务航空管理和保障工作的若干意见",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8208.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338955.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11317,7 +11317,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员岗位培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8194.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338269.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11329,7 +11329,7 @@ var data = [
   },
   {
     "title": "关于印发《航空公司运行控制卫星通信应用政策》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/ZFGW/201511/t20151102_8195.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/zfgw/art/2015/art_879338270.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2013年01月16日",
@@ -11341,7 +11341,7 @@ var data = [
   },
   {
     "title": "CAAC Airworthiness Training Catalogue",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8303.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339911.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -11353,7 +11353,7 @@ var data = [
   },
   {
     "title": "外国航空运输企业在中国境内指定的销售代理直接进入和使用外国计算机订座系统许可管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8193.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338268.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11365,7 +11365,7 @@ var data = [
   },
   {
     "title": "延程运行和极地运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8192.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338267.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2012年12月28日",
@@ -11377,7 +11377,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制自动化系统测试要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8185.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338239.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11389,7 +11389,7 @@ var data = [
   },
   {
     "title": "1090MHz 扩展电文广播式自动相关监视地面站（接收）设备测试要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8184.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338238.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11401,7 +11401,7 @@ var data = [
   },
   {
     "title": "航空器运营人全天候运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8245.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339076.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年12月03日",
@@ -11413,7 +11413,7 @@ var data = [
   },
   {
     "title": "民用机场气象观测资料处理系统技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8181.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338235.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11425,7 +11425,7 @@ var data = [
   },
   {
     "title": "民用航空自动气象观测系统技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8180.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338234.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -11437,7 +11437,7 @@ var data = [
   },
   {
     "title": "民用航空气象信息系统技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8179.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338212.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11449,7 +11449,7 @@ var data = [
   },
   {
     "title": "颁发专用条件和批准豁免的程序（英文版）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8199.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338274.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -11461,7 +11461,7 @@ var data = [
   },
   {
     "title": "颁发专用条件和批准豁免的程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8183.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338237.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -11473,7 +11473,7 @@ var data = [
   },
   {
     "title": "已获批准的民用航空产品和零部件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8182.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338236.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -11485,7 +11485,7 @@ var data = [
   },
   {
     "title": "“新建、改建、扩建空管运行设施设备情况”安全评估指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8178.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338211.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11497,7 +11497,7 @@ var data = [
   },
   {
     "title": "航空器及其零部件设计批准工作标准化程序（英文版）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8196.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338271.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -11509,7 +11509,7 @@ var data = [
   },
   {
     "title": "航空器及其零部件设计批准工作标准化程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8177.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338210.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -11521,7 +11521,7 @@ var data = [
   },
   {
     "title": "民用机场多普勒天气雷达系统技术规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8176.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338209.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11533,7 +11533,7 @@ var data = [
   },
   {
     "title": "民用航空气象观测技术政策",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8175.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338208.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11545,7 +11545,7 @@ var data = [
   },
   {
     "title": "通用航空飞行服务站系统建设和管理指导意见（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201607/t20160719_39010.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485294592.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11557,7 +11557,7 @@ var data = [
   },
   {
     "title": "民用航空飞行动态固定格式电报管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8174.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338207.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11569,7 +11569,7 @@ var data = [
   },
   {
     "title": "中国民用机场试飞管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8320.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339970.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年09月05日",
@@ -11581,7 +11581,7 @@ var data = [
   },
   {
     "title": "关于对AP-21-AA-2011-03R4的7.18.4(4)条补充说明的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202102/t20210224_206572.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2021/art_910217761.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2012年09月03日",
@@ -11593,7 +11593,7 @@ var data = [
   },
   {
     "title": "关于对AP-21-AA-2011-03R4的7.18.4（4）条补充说明的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8370.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340125.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11605,7 +11605,7 @@ var data = [
   },
   {
     "title": "增强飞行视景系统适航与运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8173.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338206.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2012年08月08日",
@@ -11617,7 +11617,7 @@ var data = [
   },
   {
     "title": "多人制机组驾驶员执照训练和管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8172.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338205.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2012年07月13日",
@@ -11629,7 +11629,7 @@ var data = [
   },
   {
     "title": "维修单位培训大纲编写指南（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8349.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340041.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年07月12日",
@@ -11641,7 +11641,7 @@ var data = [
   },
   {
     "title": "空勤人员和空中交通管制员体检鉴定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8189.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338243.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2012年07月02日",
@@ -11653,7 +11653,7 @@ var data = [
   },
   {
     "title": "关于发布咨询通告《运输类飞机持续适航和安全改进及点火源防护符合性指南》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8170.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338203.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11665,7 +11665,7 @@ var data = [
   },
   {
     "title": "运输类飞机持续适航和安全改进及点火源防护符合性指南（英文版）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8258.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339110.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11677,7 +11677,7 @@ var data = [
   },
   {
     "title": "雷达管制基础模拟机培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8276.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339170.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11689,7 +11689,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制和情报基础专业培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8275.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339169.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11701,7 +11701,7 @@ var data = [
   },
   {
     "title": "雷达管制基础模拟机培训机构管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8213.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338981.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11713,7 +11713,7 @@ var data = [
   },
   {
     "title": "供A380飞机使用的现有民用机场采用的技术标准及运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8171.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338204.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年06月25日",
@@ -11725,7 +11725,7 @@ var data = [
   },
   {
     "title": "关于飞行人员执照有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8236.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339046.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年06月13日",
@@ -11737,7 +11737,7 @@ var data = [
   },
   {
     "title": "国际民航组织缔约国航空器驾驶员执照转换说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8235.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339045.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年06月12日",
@@ -11749,7 +11749,7 @@ var data = [
   },
   {
     "title": "飞行经历记录本标准格式及填写要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8238.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339048.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年05月09日",
@@ -11761,7 +11761,7 @@ var data = [
   },
   {
     "title": "驾驶员学校辅助基地的设立和管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8254.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339106.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2012年04月26日",
@@ -11773,7 +11773,7 @@ var data = [
   },
   {
     "title": "航空工程师、试飞员和项目支援专业人员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8167.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338179.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -11785,7 +11785,7 @@ var data = [
   },
   {
     "title": "中国民航试飞员和试飞工程师的职责、程序和培训要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8166.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338178.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -11797,7 +11797,7 @@ var data = [
   },
   {
     "title": "飞机型号合格审定试飞安全计划",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8165.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338177.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -11809,7 +11809,7 @@ var data = [
   },
   {
     "title": "接受国外符合性资料的政策指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8164.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338176.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11821,7 +11821,7 @@ var data = [
   },
   {
     "title": "民用航空机场气象台建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8168.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338180.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11833,7 +11833,7 @@ var data = [
   },
   {
     "title": "民用航空气象地面观测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8169.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338181.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11845,7 +11845,7 @@ var data = [
   },
   {
     "title": "飞行品质监控（FOQA）实施与管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8163.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338175.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年02月15日",
@@ -11856,7 +11856,7 @@ var data = [
   },
   {
     "title": "关于ICAO英语语言能力等级测试有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8237.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339047.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2012年02月09日",
@@ -11868,7 +11868,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员执照理论考试大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8154.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338145.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2012年02月07日",
@@ -11880,7 +11880,7 @@ var data = [
   },
   {
     "title": "搜寻援救民用航空器工作手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8120.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338048.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月16日",
@@ -11892,7 +11892,7 @@ var data = [
   },
   {
     "title": "关于明确ARJ21-700飞机型号检查报告有关要求的意见",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8369.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340103.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -11904,7 +11904,7 @@ var data = [
   },
   {
     "title": "关于启用新版《中国民用航空规章第141部训练规范标准格式》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8251.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339103.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年01月17日",
@@ -11916,7 +11916,7 @@ var data = [
   },
   {
     "title": "进入副驾驶训练人员的资格要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8162.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338174.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年01月16日",
@@ -11928,7 +11928,7 @@ var data = [
   },
   {
     "title": "基于计算机的飞行训练记录系统的申请和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8253.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339105.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2012年01月05日",
@@ -11940,7 +11940,7 @@ var data = [
   },
   {
     "title": "关于编写《中国民用航空行业标准管理办法》的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8356.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340069.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -11952,7 +11952,7 @@ var data = [
   },
   {
     "title": "航空器型别等级和训练要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8227.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339016.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年12月31日",
@@ -11964,7 +11964,7 @@ var data = [
   },
   {
     "title": "签派资源管理训练大纲的制定与实施",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8115.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338022.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2011年12月31日",
@@ -11976,7 +11976,7 @@ var data = [
   },
   {
     "title": "航空承运人飞行签派员资质管理标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8114.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338021.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年12月31日",
@@ -11988,7 +11988,7 @@ var data = [
   },
   {
     "title": "民用航空器使用困难报告和调查",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8358.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340071.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年12月19日",
@@ -11999,7 +11999,7 @@ var data = [
   },
   {
     "title": "民用机场电磁环境保护区域划定规范与保护要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8113.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338020.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12011,7 +12011,7 @@ var data = [
   },
   {
     "title": "机组资源管理训练",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8161.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338173.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年11月30日",
@@ -12023,7 +12023,7 @@ var data = [
   },
   {
     "title": "关于下发《广播式自动相关监视（ADS-B）管制运行规程》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8121.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338049.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12035,7 +12035,7 @@ var data = [
   },
   {
     "title": "维修工时管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8344.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340036.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2011年11月07日",
@@ -12047,7 +12047,7 @@ var data = [
   },
   {
     "title": "合格的航材",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8357.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340070.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年10月28日",
@@ -12059,7 +12059,7 @@ var data = [
   },
   {
     "title": "航空事故调查员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8153.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338144.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年10月28日",
@@ -12071,7 +12071,7 @@ var data = [
   },
   {
     "title": "民用航空器事故和事故征候调查程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8152.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338143.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年08月16日",
@@ -12083,7 +12083,7 @@ var data = [
   },
   {
     "title": "防止机场地面车辆和人员跑道侵入管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200722_203715.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910130127.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年08月30日",
@@ -12095,7 +12095,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通通信导航监视设备使用许可工作管理细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8051.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337181.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12107,7 +12107,7 @@ var data = [
   },
   {
     "title": "民用机场拦鸟网应用指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200722_203716.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910130128.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2011年08月19日",
@@ -12119,7 +12119,7 @@ var data = [
   },
   {
     "title": "机场外来物管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201605/t20160513_37334.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485237959.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年03月13日",
@@ -12131,7 +12131,7 @@ var data = [
   },
   {
     "title": "关于C919型飞机型号合格审定参考FAA咨询通告请示的批复",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8368.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340102.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12143,7 +12143,7 @@ var data = [
   },
   {
     "title": "变更管制方式安全评估指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8050.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337180.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12155,7 +12155,7 @@ var data = [
   },
   {
     "title": "国外/地区维修单位申请指南（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8347.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340039.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年07月12日",
@@ -12166,7 +12166,7 @@ var data = [
   },
   {
     "title": "航空器鸟击残留物收集、保存和提交办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200722_203714.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910130126.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年06月23日",
@@ -12178,7 +12178,7 @@ var data = [
   },
   {
     "title": "关于对技术标准化和规定项目管理的补充要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8367.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340101.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12190,7 +12190,7 @@ var data = [
   },
   {
     "title": "依据《不可撤销的注销登记和出口请求许可书》的民用航空器国籍注销登记管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8354.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340067.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12202,7 +12202,7 @@ var data = [
   },
   {
     "title": "民航空管行政检查工作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8046.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337155.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12214,7 +12214,7 @@ var data = [
   },
   {
     "title": "民航空管行政检查大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8045.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337154.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12226,7 +12226,7 @@ var data = [
   },
   {
     "title": "民用航空无线电管理检查手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8049.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337158.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12238,7 +12238,7 @@ var data = [
   },
   {
     "title": "运输航空承运人和飞行训练中心飞行教员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8044.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337153.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年05月16日",
@@ -12250,7 +12250,7 @@ var data = [
   },
   {
     "title": "民航空中交通管理安全管理体系（SMS）建设指导手册（第三版）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8042.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337151.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12262,7 +12262,7 @@ var data = [
   },
   {
     "title": "民航空管安全管理体系（SMS）审核管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8041.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337150.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -12274,7 +12274,7 @@ var data = [
   },
   {
     "title": "民航空中交通管理安全评估管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8039.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337127.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年05月04日",
@@ -12286,7 +12286,7 @@ var data = [
   },
   {
     "title": "航空承运人运行中心(AOC)政策与标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8043.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337152.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2011年05月03日",
@@ -12298,7 +12298,7 @@ var data = [
   },
   {
     "title": "民用航空机场运行最低标准制定与实施准则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8040.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337149.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2011年04月19日",
@@ -12310,7 +12310,7 @@ var data = [
   },
   {
     "title": "大型飞机公共航空运输机载应急医疗设备配备和训练",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8187.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338241.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2011年03月28日",
@@ -12322,7 +12322,7 @@ var data = [
   },
   {
     "title": "大型飞机公共航空运输航空卫生工作要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8186.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338240.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年03月25日",
@@ -12334,7 +12334,7 @@ var data = [
   },
   {
     "title": "关于飞行教员和地面教员有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8234.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339044.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年03月22日",
@@ -12346,7 +12346,7 @@ var data = [
   },
   {
     "title": "航空器型号合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8036.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337124.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -12358,7 +12358,7 @@ var data = [
   },
   {
     "title": "使用英语通信的有关要求以及对CCAR-121.479条的偏离限制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8160.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338172.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年02月23日",
@@ -12370,7 +12370,7 @@ var data = [
   },
   {
     "title": "民用机场使用许可空管事项申请与审批规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8027.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337094.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2022年09月06日",
@@ -12382,7 +12382,7 @@ var data = [
   },
   {
     "title": "关于对《关于加强ARJ21-700审查组试飞队伍的请示之二》的批复",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8366.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340100.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -12394,7 +12394,7 @@ var data = [
   },
   {
     "title": "《CAAC与EASA关于CTSO及ETSO项目工作安排》实施指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8030.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337118.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -12406,7 +12406,7 @@ var data = [
   },
   {
     "title": "已获批准的民用航空产品和零部件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8029.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337096.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12418,7 +12418,7 @@ var data = [
   },
   {
     "title": "关于公布民航局规章和规范性文件有关目录的决定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8026.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337093.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12430,7 +12430,7 @@ var data = [
   },
   {
     "title": "高性能多发飞机训练要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8250.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339102.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年01月26日",
@@ -12442,7 +12442,7 @@ var data = [
   },
   {
     "title": "飞行签派员训练机构合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8047.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337156.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2011年01月05日",
@@ -12454,7 +12454,7 @@ var data = [
   },
   {
     "title": "民用航空器机型、部件修理项目培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8343.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340035.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2011年01月01日",
@@ -12466,7 +12466,7 @@ var data = [
   },
   {
     "title": "民用机场隔离区内地面设备加油站建设与运行管理规定（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8054.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337184.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2010年12月28日",
@@ -12478,7 +12478,7 @@ var data = [
   },
   {
     "title": "航空器内、外部标记和标牌",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8066.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337217.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12490,7 +12490,7 @@ var data = [
   },
   {
     "title": "电子飞行包的运行批准管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8022.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337089.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2010年12月03日",
@@ -12502,7 +12502,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员岗位培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8021.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337088.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12514,7 +12514,7 @@ var data = [
   },
   {
     "title": "关于管制员英语无线电通信能力的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8020.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337087.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12526,7 +12526,7 @@ var data = [
   },
   {
     "title": "客舱乘务员服务机型数量评审指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8025.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337092.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2010年11月15日",
@@ -12538,7 +12538,7 @@ var data = [
   },
   {
     "title": "民用航空电信检查员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8012.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337058.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12550,7 +12550,7 @@ var data = [
   },
   {
     "title": "民用航空情报检查员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8018.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337064.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12562,7 +12562,7 @@ var data = [
   },
   {
     "title": "中国民航监视技术应用政策",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8010.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337056.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12574,7 +12574,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制检查员管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8014.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337060.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12586,7 +12586,7 @@ var data = [
   },
   {
     "title": "关于零部件制造人批准书（PMA）管理的补充要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8038.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337126.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2010年10月29日",
@@ -12598,7 +12598,7 @@ var data = [
   },
   {
     "title": "关于明确ARJ21-700型飞机型号合格审定有关要求的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8037.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337125.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -12610,7 +12610,7 @@ var data = [
   },
   {
     "title": "民用航空情报员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8019.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337065.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12622,7 +12622,7 @@ var data = [
   },
   {
     "title": "民用航空器监造工作要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8375.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340130.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12634,7 +12634,7 @@ var data = [
   },
   {
     "title": "使用平视显示器实施Ⅱ类或低于标准Ⅰ类运行的评估和批准程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8011.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337057.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2010年10月26日",
@@ -12646,7 +12646,7 @@ var data = [
   },
   {
     "title": "航空承运人增强型气象情报系统运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8009.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337034.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2010年10月26日",
@@ -12658,7 +12658,7 @@ var data = [
   },
   {
     "title": "民用航空气象人员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8017.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337063.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12670,7 +12670,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管制员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8015.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337061.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12682,7 +12682,7 @@ var data = [
   },
   {
     "title": "规范性文件制定和修改程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8102.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337988.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年01月27日",
@@ -12694,7 +12694,7 @@ var data = [
   },
   {
     "title": "民用航空电信人员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8013.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337059.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12706,7 +12706,7 @@ var data = [
   },
   {
     "title": "航空器航线维修（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8348.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340040.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2010年10月15日",
@@ -12718,7 +12718,7 @@ var data = [
   },
   {
     "title": "民航空管系统档案著录规则及数据库结构规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8072.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337244.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12730,7 +12730,7 @@ var data = [
   },
   {
     "title": "民用机场飞行区场地维护技术指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8059.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337189.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2010年08月24日",
@@ -12742,7 +12742,7 @@ var data = [
   },
   {
     "title": "民用航空机载应急示位发射机管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8008.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337033.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12754,7 +12754,7 @@ var data = [
   },
   {
     "title": "民用航空机载无线电监测工作规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8007.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337032.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12766,7 +12766,7 @@ var data = [
   },
   {
     "title": "生产批准和监督程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8352.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340065.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -12778,7 +12778,7 @@ var data = [
   },
   {
     "title": "生产许可审定与监督程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8103.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337989.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12790,7 +12790,7 @@ var data = [
   },
   {
     "title": "外航不安全事件信息报告程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8147.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338117.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年10月18日",
@@ -12802,7 +12802,7 @@ var data = [
   },
   {
     "title": "适航规章和环境保护要求制定和修改程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8101.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337987.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12814,7 +12814,7 @@ var data = [
   },
   {
     "title": "在无雷达区使用1090兆赫扩展电文广播式自动相关监视的适航和运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8004.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337029.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2010年05月10日",
@@ -12825,7 +12825,7 @@ var data = [
   },
   {
     "title": "直升机飞行机械员执照训练和考试要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8243.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339074.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2010年05月06日",
@@ -12837,7 +12837,7 @@ var data = [
   },
   {
     "title": "民用航空导航台建设指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8024.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337091.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12849,7 +12849,7 @@ var data = [
   },
   {
     "title": "通用航空飞行人员执照和训练的管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8233.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339043.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2010年04月13日",
@@ -12861,7 +12861,7 @@ var data = [
   },
   {
     "title": "民用航空无线电频率申请表格",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8002.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337027.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12873,7 +12873,7 @@ var data = [
   },
   {
     "title": "民航气象运行信息通报暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8076.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337248.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12885,7 +12885,7 @@ var data = [
   },
   {
     "title": "民航气象天气会商与协调暂行办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8075.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337247.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12897,7 +12897,7 @@ var data = [
   },
   {
     "title": "民用机场鸟害防范工作评估手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8053.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337183.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2010年03月19日",
@@ -12909,7 +12909,7 @@ var data = [
   },
   {
     "title": "民用机场飞行区运行情况报告的规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8052.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337182.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2021年08月24日",
@@ -12921,7 +12921,7 @@ var data = [
   },
   {
     "title": "在终端区和进近中实施RNP的运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8001.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337026.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2010年03月01日",
@@ -12933,7 +12933,7 @@ var data = [
   },
   {
     "title": "民用机场常见鸟类防范指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8060.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337211.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -12945,7 +12945,7 @@ var data = [
   },
   {
     "title": "中国民用航空规章第121部/第135部运行规范标准格式",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8000.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337025.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2010年01月28日",
@@ -12956,7 +12956,7 @@ var data = [
   },
   {
     "title": "MSG-3应用指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39626.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300395.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2010年01月04日",
@@ -12968,7 +12968,7 @@ var data = [
   },
   {
     "title": "适航审定人员培训管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8100.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337986.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12980,7 +12980,7 @@ var data = [
   },
   {
     "title": "发布的适航规章及规范性文件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8061.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337212.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -12992,7 +12992,7 @@ var data = [
   },
   {
     "title": "客舱训练设备和设施标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8006.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337031.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2009年12月28日",
@@ -13004,7 +13004,7 @@ var data = [
   },
   {
     "title": "关于制定空中颠簸管理程序防止人员伤害的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8005.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337030.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2009年12月28日",
@@ -13016,7 +13016,7 @@ var data = [
   },
   {
     "title": "香港、澳门服务提供者在内地设立独资、合资或合作航空运输销售代理企业有关经济担保的规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8079.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337251.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13028,7 +13028,7 @@ var data = [
   },
   {
     "title": "航空承运人湿跑道和污染跑道运行管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7999.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316171.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年12月14日",
@@ -13040,7 +13040,7 @@ var data = [
   },
   {
     "title": "民航空管系统工程建设项目招投标管理办法(试行)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8073.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337245.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13052,7 +13052,7 @@ var data = [
   },
   {
     "title": "飞行签派员执照理论考试点管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7998.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316170.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年11月02日",
@@ -13064,7 +13064,7 @@ var data = [
   },
   {
     "title": "签派资源管理训练",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7997.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316169.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2009年10月10日",
@@ -13076,7 +13076,7 @@ var data = [
   },
   {
     "title": "电子飞行包（EFB）的适航和运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7996.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316168.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年10月10日",
@@ -13088,7 +13088,7 @@ var data = [
   },
   {
     "title": "依据《不可撤销的注销登记和出口请求许可书》的民用航空器国籍注销登记管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8106.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337992.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -13100,7 +13100,7 @@ var data = [
   },
   {
     "title": "民用机场原始资料提供及上报规程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8028.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337095.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月12日",
@@ -13112,7 +13112,7 @@ var data = [
   },
   {
     "title": "民用机场鸟情生态环境调研指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8055.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337185.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13124,7 +13124,7 @@ var data = [
   },
   {
     "title": "民用机场助航灯光系统运行维护规程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8058.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337188.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2025年03月10日",
@@ -13136,7 +13136,7 @@ var data = [
   },
   {
     "title": "民航空管安全管理体系建设指导手册（第二版）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7979.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316109.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13148,7 +13148,7 @@ var data = [
   },
   {
     "title": "民航空中交通管理安全管理体系（SMS）建设要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7978.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316108.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13160,7 +13160,7 @@ var data = [
   },
   {
     "title": "民航不安全事件信息填报规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8148.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338118.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年07月25日",
@@ -13172,7 +13172,7 @@ var data = [
   },
   {
     "title": "民用航空器电台管理表格及填写指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7958.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316046.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13184,7 +13184,7 @@ var data = [
   },
   {
     "title": "美国民用航空产品和TSO件认可审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8035.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337123.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -13196,7 +13196,7 @@ var data = [
   },
   {
     "title": "Validation Procedures for the U.S. Civil Aviation Products and TSO Articles",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8034.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337122.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -13208,7 +13208,7 @@ var data = [
   },
   {
     "title": "认可审查资料归档管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8033.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337121.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -13220,7 +13220,7 @@ var data = [
   },
   {
     "title": "MANAGEMENT PROCEDURES FOR DATA OF VALIDATION",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8032.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337120.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -13232,7 +13232,7 @@ var data = [
   },
   {
     "title": "运行符合性清单的编制及应用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39627.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300396.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年07月15日",
@@ -13244,7 +13244,7 @@ var data = [
   },
   {
     "title": "维修单位的安全管理体系",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8345.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340037.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年07月10日",
@@ -13256,7 +13256,7 @@ var data = [
   },
   {
     "title": "新型或衍生型航空器飞行模拟训练设备的鉴定与使用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8155.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338146.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2009年07月06日",
@@ -13268,7 +13268,7 @@ var data = [
   },
   {
     "title": "民用航空飞行气象情报发布与交换办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8082.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337275.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13280,7 +13280,7 @@ var data = [
   },
   {
     "title": "民用航空气象数据库系统业务运行管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8081.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337274.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13292,7 +13292,7 @@ var data = [
   },
   {
     "title": "进口航空器的运行评审要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39597.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299652.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年06月26日",
@@ -13304,7 +13304,7 @@ var data = [
   },
   {
     "title": "适航培训课程目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8062.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337213.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -13316,7 +13316,7 @@ var data = [
   },
   {
     "title": "在海洋和偏远地区空域实施RNP4的运行指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7963.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316072.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年05月20日",
@@ -13328,7 +13328,7 @@ var data = [
   },
   {
     "title": "中华人民共和国民用航空器国际登记处利益登记授权代码申办管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8078.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337250.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13340,7 +13340,7 @@ var data = [
   },
   {
     "title": "飞行签派员执勤时间指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8048.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337157.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2009年05月15日",
@@ -13352,7 +13352,7 @@ var data = [
   },
   {
     "title": "初级类航空器",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8070.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337242.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13364,7 +13364,7 @@ var data = [
   },
   {
     "title": "轻型运动航空器适航管理政策指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8069.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337220.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13376,7 +13376,7 @@ var data = [
   },
   {
     "title": "飞艇的型号合格审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8065.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337216.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年05月05日",
@@ -13388,7 +13388,7 @@ var data = [
   },
   {
     "title": "固定翼滑翔机与动力滑翔机的型号合格审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8064.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337215.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13400,7 +13400,7 @@ var data = [
   },
   {
     "title": "甚轻型飞机的型号合格审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8063.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337214.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13412,7 +13412,7 @@ var data = [
   },
   {
     "title": "民用航空器国籍登记管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8105.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337991.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -13424,7 +13424,7 @@ var data = [
   },
   {
     "title": "MMEL建议项目政策指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201609/t20160901_39625.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485300394.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年04月17日",
@@ -13436,7 +13436,7 @@ var data = [
   },
   {
     "title": "关于加强管制员防止跑道侵入工作的通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8083.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337276.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13448,7 +13448,7 @@ var data = [
   },
   {
     "title": "民航招收空勤人员艾滋病病毒抗体筛查管理规定（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8191.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338266.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2009年04月06日",
@@ -13460,7 +13460,7 @@ var data = [
   },
   {
     "title": "民航招收空勤人员尿液毒品检测管理规定（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8190.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338265.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2009年04月06日",
@@ -13472,7 +13472,7 @@ var data = [
   },
   {
     "title": "特殊机场的分类标准及运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7962.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316071.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年04月02日",
@@ -13484,7 +13484,7 @@ var data = [
   },
   {
     "title": "ARJ21飞机预投产管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8031.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337119.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13496,7 +13496,7 @@ var data = [
   },
   {
     "title": "民航专业工程及货物招标投标管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8056.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337186.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2009年02月05日",
@@ -13508,7 +13508,7 @@ var data = [
   },
   {
     "title": "民用机场飞行程序设计报告编制要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8084.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337277.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13520,7 +13520,7 @@ var data = [
   },
   {
     "title": "民用机场航空燃油供应安全运行规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7980.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316131.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年12月30日",
@@ -13532,7 +13532,7 @@ var data = [
   },
   {
     "title": "关于加强管制员飞行冲突处置能力的通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8085.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337278.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13544,7 +13544,7 @@ var data = [
   },
   {
     "title": "国内新型航空器投入运行前的评审要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7971.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316101.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年11月10日",
@@ -13556,7 +13556,7 @@ var data = [
   },
   {
     "title": "航空器的持续适航文件要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7970.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316100.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年11月10日",
@@ -13568,7 +13568,7 @@ var data = [
   },
   {
     "title": "关于对CCAR-141部附件B第4（c）(ii)款和附件C第5（a）(1)和（b)(1)款豁免的条件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8252.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339104.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年11月03日",
@@ -13580,7 +13580,7 @@ var data = [
   },
   {
     "title": "飞行签派员执照管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8325.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339975.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年10月30日",
@@ -13592,7 +13592,7 @@ var data = [
   },
   {
     "title": "驾驶舱观察员座椅和相关设备",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8157.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338148.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2008年10月09日",
@@ -13603,7 +13603,7 @@ var data = [
   },
   {
     "title": "运营人航空器适航检查单",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8067.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337218.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13615,7 +13615,7 @@ var data = [
   },
   {
     "title": "广播式自动相关监视（ADS-B）在飞行运行中的应用",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7973.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316103.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2008年09月08日",
@@ -13627,7 +13627,7 @@ var data = [
   },
   {
     "title": "空中客车A380机型尾流类型及尾流间隔标准的规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8086.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337279.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13639,7 +13639,7 @@ var data = [
   },
   {
     "title": "飞行人员英语语言等级考试点要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201705/t20170531_44341.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2017/art_1486072135.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年07月30日",
@@ -13651,7 +13651,7 @@ var data = [
   },
   {
     "title": "飞行人员英语等级测试考试点要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8228.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339017.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年07月30日",
@@ -13663,7 +13663,7 @@ var data = [
   },
   {
     "title": "民用航空器驾驶员执照理论考试点要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8232.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339042.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年07月25日",
@@ -13675,7 +13675,7 @@ var data = [
   },
   {
     "title": "通用航空企业经营许可审批管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7953.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316041.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -13686,7 +13686,7 @@ var data = [
   },
   {
     "title": "在航路和终端区实施RNAV1和RNAV2的运行指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8407.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340876.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年06月26日",
@@ -13698,7 +13698,7 @@ var data = [
   },
   {
     "title": "供A380使用的现有民用机场采用的技术标准及运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7981.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316132.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年03月13日",
@@ -13710,7 +13710,7 @@ var data = [
   },
   {
     "title": "机场安全管理体系建设指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8003.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337028.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年07月27日",
@@ -13721,7 +13721,7 @@ var data = [
   },
   {
     "title": "研发试飞和验证试飞特许飞行证颁发程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8068.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337219.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13733,7 +13733,7 @@ var data = [
   },
   {
     "title": "机场塔台管制单位加强飞行情报服务和交通活动观察的咨询通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201901/t20190104_193853.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889813748.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13745,7 +13745,7 @@ var data = [
   },
   {
     "title": "航空公司高频话音通信操作规程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7950.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316038.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2008年05月07日",
@@ -13757,7 +13757,7 @@ var data = [
   },
   {
     "title": "关于规范客舱乘务员、客舱乘务教员、客舱乘务检查员资格管理的咨询通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8159.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338150.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2008年05月05日",
@@ -13769,7 +13769,7 @@ var data = [
   },
   {
     "title": "关于航空运营人安全管理体系的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7972.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316102.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年04月29日",
@@ -13780,7 +13780,7 @@ var data = [
   },
   {
     "title": "民航建设工程概算编制办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7983.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316134.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2024年02月06日",
@@ -13792,7 +13792,7 @@ var data = [
   },
   {
     "title": "关于ICAO英语无线电通信等级有关问题的规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8408.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340877.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年04月03日",
@@ -13804,7 +13804,7 @@ var data = [
   },
   {
     "title": "航空器型号与适航合格审定噪声规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8094.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337308.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13816,7 +13816,7 @@ var data = [
   },
   {
     "title": "交叉机组资格和混合机队飞行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8158.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338149.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年03月10日",
@@ -13828,7 +13828,7 @@ var data = [
   },
   {
     "title": "中国民用航空国内航线经营许可管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7952.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316040.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13840,7 +13840,7 @@ var data = [
   },
   {
     "title": "RNAV5运行批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160830_39556.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299527.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年02月22日",
@@ -13852,7 +13852,7 @@ var data = [
   },
   {
     "title": "中国民用航空机场监察员业务培训管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7984.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316135.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2022年12月07日",
@@ -13864,7 +13864,7 @@ var data = [
   },
   {
     "title": "民用航空器改装设计委任单位代表的委任和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8108.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337994.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13876,7 +13876,7 @@ var data = [
   },
   {
     "title": "飞机型号合格审定试飞安全计划",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8112.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338019.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13888,7 +13888,7 @@ var data = [
   },
   {
     "title": "航空工程师、试飞员和项目支援专业人员国家培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8111.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338018.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13900,7 +13900,7 @@ var data = [
   },
   {
     "title": "中国民航试飞员和试飞工程师的职责、程序和培训要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8110.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338017.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13912,7 +13912,7 @@ var data = [
   },
   {
     "title": "ARJ21飞机合格审定指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8099.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337313.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13924,7 +13924,7 @@ var data = [
   },
   {
     "title": "ARJ21飞机合格审定计划政策指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8096.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337310.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13936,7 +13936,7 @@ var data = [
   },
   {
     "title": "运输类飞机炭刹车盘替换件合格审定符合性方法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8071.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337243.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -13948,7 +13948,7 @@ var data = [
   },
   {
     "title": "航空运营人使用地空数据通信系统的标准与指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8411.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340901.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年02月03日",
@@ -13960,7 +13960,7 @@ var data = [
   },
   {
     "title": "民用航空油料适航证后监管程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8107.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337993.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -13972,7 +13972,7 @@ var data = [
   },
   {
     "title": "民用航空器及其相关产品适航审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7951.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316039.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -13984,7 +13984,7 @@ var data = [
   },
   {
     "title": "接受国外符合性资料的政策指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8109.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337995.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -13996,7 +13996,7 @@ var data = [
   },
   {
     "title": "ARJ21飞机审定状态追踪和信息流转管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8098.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337312.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -14008,7 +14008,7 @@ var data = [
   },
   {
     "title": "ARJ21飞机符合性验证试验工程批准指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8097.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337311.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -14020,7 +14020,7 @@ var data = [
   },
   {
     "title": "ARJ21飞机可使用的指导性政策指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8095.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337309.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -14032,7 +14032,7 @@ var data = [
   },
   {
     "title": "关于启用多人制机组驾驶员执照特殊管理规定的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8413.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340903.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2008年01月04日",
@@ -14044,7 +14044,7 @@ var data = [
   },
   {
     "title": "发布的适航规章及规范性文件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8405.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340874.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14056,7 +14056,7 @@ var data = [
   },
   {
     "title": "航空器内、外部标记和标牌",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8391.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340188.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14068,7 +14068,7 @@ var data = [
   },
   {
     "title": "适航审定人员培训管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7948.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316015.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14080,7 +14080,7 @@ var data = [
   },
   {
     "title": "使用英语通信的有关要求以及对CCAR-121.479条的偏离限制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8412.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340902.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年12月11日",
@@ -14092,7 +14092,7 @@ var data = [
   },
   {
     "title": "中国民航飞行标准类监察员业务培训课堂教学大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202308/t20230822_221081.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2023/art_911911073.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2007年10月26日",
@@ -14104,7 +14104,7 @@ var data = [
   },
   {
     "title": "关于电子进程单应用的通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8087.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337280.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14116,7 +14116,7 @@ var data = [
   },
   {
     "title": "关于加强管制员防止“错、忘、漏”培训工作的通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8088.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337281.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月12日",
@@ -14128,7 +14128,7 @@ var data = [
   },
   {
     "title": "通用航空飞行人员执照和训练的管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8414.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340904.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年09月13日",
@@ -14140,7 +14140,7 @@ var data = [
   },
   {
     "title": "民航企事业单位主要负责人安全管理人员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8146.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338116.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年03月02日",
@@ -14152,7 +14152,7 @@ var data = [
   },
   {
     "title": "二○○七年繁忙机场空管保障容量评估情况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201901/t20190109_193983.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889814802.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14164,7 +14164,7 @@ var data = [
   },
   {
     "title": "高性能多发飞机训练要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8419.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340909.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年08月28日",
@@ -14176,7 +14176,7 @@ var data = [
   },
   {
     "title": "缩小垂直间隔空中交通管制规程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8089.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337282.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14188,7 +14188,7 @@ var data = [
   },
   {
     "title": "缩小垂直间隔（RVSM）空域的运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8421.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340932.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年08月06日",
@@ -14200,7 +14200,7 @@ var data = [
   },
   {
     "title": "在RVSM空域实施300米（1000英尺）垂直间隔标准运行的航空器适航批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8394.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340191.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14212,7 +14212,7 @@ var data = [
   },
   {
     "title": "民用机场选址报告编制内容及深度要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201601/t20160122_27769.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1484318380.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年10月07日",
@@ -14224,7 +14224,7 @@ var data = [
   },
   {
     "title": "民用航空器事故调查设备管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8151.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338142.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14236,7 +14236,7 @@ var data = [
   },
   {
     "title": "民航专业工程专家库管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7976.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316106.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14248,7 +14248,7 @@ var data = [
   },
   {
     "title": "民航专业工程及货物招标投标管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7956.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316044.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14260,7 +14260,7 @@ var data = [
   },
   {
     "title": "飞行模拟设备质量保证系统",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7969.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316078.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2007年05月14日",
@@ -14272,7 +14272,7 @@ var data = [
   },
   {
     "title": "民用航空气象服务管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201901/t20190104_193833.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2019/art_889813686.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月08日",
@@ -14284,7 +14284,7 @@ var data = [
   },
   {
     "title": "民用航空气象资料管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8090.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337304.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年04月08日",
@@ -14296,7 +14296,7 @@ var data = [
   },
   {
     "title": "关于临时修订《民用航空材料、零部件和机载设备的合格审定程序》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202004/t20200417_202091.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910093853.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2007年04月13日",
@@ -14307,7 +14307,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管理系统管理信息网运行管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8074.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337246.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14319,7 +14319,7 @@ var data = [
   },
   {
     "title": "关于规范航空承运人飞行前准备的咨询通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8415.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340905.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2007年04月05日",
@@ -14331,7 +14331,7 @@ var data = [
   },
   {
     "title": "关于外籍飞行员执照转换过程有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7916.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315920.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年03月29日",
@@ -14343,7 +14343,7 @@ var data = [
   },
   {
     "title": "航空器型别等级和训练要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7910.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315914.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年03月28日",
@@ -14355,7 +14355,7 @@ var data = [
   },
   {
     "title": "民用航空气象人员培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8091.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337305.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14367,7 +14367,7 @@ var data = [
   },
   {
     "title": "机组标准操作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7908.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315891.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年03月16日",
@@ -14379,7 +14379,7 @@ var data = [
   },
   {
     "title": "民用航空发动机失效、故障和缺陷信息处理程序（暂行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7931.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315977.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月13日",
@@ -14391,7 +14391,7 @@ var data = [
   },
   {
     "title": "空域管理和飞行程序设计岗位培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8092.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337306.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14403,7 +14403,7 @@ var data = [
   },
   {
     "title": "航空承运人高原机场运行管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7909.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315892.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年03月02日",
@@ -14415,7 +14415,7 @@ var data = [
   },
   {
     "title": "国内运输航空公司选送飞行学生到境外驾驶员学校进行飞行执照训练的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7917.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315921.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年02月25日",
@@ -14427,7 +14427,7 @@ var data = [
   },
   {
     "title": "民用航空器及航空发动机型号书写指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8396.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340193.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14439,7 +14439,7 @@ var data = [
   },
   {
     "title": "民用航空油料检测单位适航审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7930.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315976.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -14451,7 +14451,7 @@ var data = [
   },
   {
     "title": "民用航空燃料供应企业适航审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7927.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315952.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -14463,7 +14463,7 @@ var data = [
   },
   {
     "title": "飞行考试员工作手册",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7911.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315915.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年02月13日",
@@ -14475,7 +14475,7 @@ var data = [
   },
   {
     "title": "关于飞行人员执照有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7914.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315918.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2007年01月12日",
@@ -14487,7 +14487,7 @@ var data = [
   },
   {
     "title": "要求授权的RNP仪表进程设计准则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8093.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337307.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14499,7 +14499,7 @@ var data = [
   },
   {
     "title": "ARJ21飞机国外供应商管理政策指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7989.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316140.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -14511,7 +14511,7 @@ var data = [
   },
   {
     "title": "FAA技术支持办公室-CAAC交流程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7955.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316043.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -14523,7 +14523,7 @@ var data = [
   },
   {
     "title": "民用航空企业机场联合重组改制管理规定实施细则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8080.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337273.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年12月08日",
@@ -14535,7 +14535,7 @@ var data = [
   },
   {
     "title": "使用数据链通信系统的运行批准程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160830_39560.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299552.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年12月30日",
@@ -14547,7 +14547,7 @@ var data = [
   },
   {
     "title": "发布的适航规章及规范性文件目录",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7987.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316138.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14559,7 +14559,7 @@ var data = [
   },
   {
     "title": "要求授权的特殊航空器和机组（SAAAR)实施公共所需导航性能（RNP)程序的适航和运行批准准则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8434.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340966.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年12月27日",
@@ -14571,7 +14571,7 @@ var data = [
   },
   {
     "title": "关于在飞机上禁用“如烟”雾化电子烟的咨询通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8417.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340907.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2006年12月20日",
@@ -14583,7 +14583,7 @@ var data = [
   },
   {
     "title": "关于旅客手提行李程序的咨询通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8416.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340906.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2006年12月20日",
@@ -14595,7 +14595,7 @@ var data = [
   },
   {
     "title": "运输航空承运人和飞行训练中心飞行教员执照管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7913.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315917.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年12月18日",
@@ -14607,7 +14607,7 @@ var data = [
   },
   {
     "title": "民用航空空中交通管理监察员培训管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8116.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338023.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14619,7 +14619,7 @@ var data = [
   },
   {
     "title": "空中交通管制岗位培训大纲——区域管制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8119.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338026.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14631,7 +14631,7 @@ var data = [
   },
   {
     "title": "空中交通管制岗位培训大纲——进近管制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8118.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338025.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14643,7 +14643,7 @@ var data = [
   },
   {
     "title": "空中交通管制岗位培训大纲——机场管制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8117.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338024.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14655,7 +14655,7 @@ var data = [
   },
   {
     "title": "关于至非计划备降机场备降的咨询通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8418.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340908.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2006年11月24日",
@@ -14667,7 +14667,7 @@ var data = [
   },
   {
     "title": "民用航空器部件修理人员执照考试大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7961.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316070.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年10月30日",
@@ -14679,7 +14679,7 @@ var data = [
   },
   {
     "title": "空域容量评估方法指导材料",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8122.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338050.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14691,7 +14691,7 @@ var data = [
   },
   {
     "title": "进口民用航空产品和零部件认可审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8273.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339167.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -14703,7 +14703,7 @@ var data = [
   },
   {
     "title": "进口航空产品及其零件的制造符合性检查",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7940.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316007.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -14715,7 +14715,7 @@ var data = [
   },
   {
     "title": "民用机场总体规划编制内容及深度要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8057.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337187.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年10月07日",
@@ -14727,7 +14727,7 @@ var data = [
   },
   {
     "title": "航空器高强辐射场（HIRF)保护要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8393.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340190.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -14739,7 +14739,7 @@ var data = [
   },
   {
     "title": "民用航空器维修人员执照、部件修理人员执照、维修管理人员资格证书申请指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7907.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315890.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年07月25日",
@@ -14751,7 +14751,7 @@ var data = [
   },
   {
     "title": "民用航空器维修人员执照基础部分考试大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7906.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315889.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年07月17日",
@@ -14763,7 +14763,7 @@ var data = [
   },
   {
     "title": "对具有军用航空器驾驶员经历的人员办理民用航空器驾驶员执照有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8226.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339015.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年06月21日",
@@ -14775,7 +14775,7 @@ var data = [
   },
   {
     "title": "维修审查委员会和维修审查委员会报告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7883.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315173.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年05月15日",
@@ -14786,7 +14786,7 @@ var data = [
   },
   {
     "title": "民用航空器维修培训机构培训设施设备要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7967.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316076.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年05月09日",
@@ -14798,7 +14798,7 @@ var data = [
   },
   {
     "title": "民用航空器维修基础培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7964.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316073.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年05月09日",
@@ -14810,7 +14810,7 @@ var data = [
   },
   {
     "title": "民用航空器维修管理人员资格证书培训及考试大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7905.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315888.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年05月09日",
@@ -14822,7 +14822,7 @@ var data = [
   },
   {
     "title": "外国航空承运人的飞机在中国境内的维修",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39579.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299592.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2006年05月07日",
@@ -14834,7 +14834,7 @@ var data = [
   },
   {
     "title": "适航指令的颁发和管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7934.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315980.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -14846,7 +14846,7 @@ var data = [
   },
   {
     "title": "民用航空气象地面观测规范",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8124.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338052.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14858,7 +14858,7 @@ var data = [
   },
   {
     "title": "民用航空器发动机型号书写指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7985.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316136.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -14870,7 +14870,7 @@ var data = [
   },
   {
     "title": "特殊航空器和机组（SAAAR)实施所需导航性能（RNP)程序的适航与运行批准准则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8420.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340931.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年03月23日",
@@ -14882,7 +14882,7 @@ var data = [
   },
   {
     "title": "民用航空器主最低设备清单、最低设备清单的制定和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8156.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338147.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2006年03月14日",
@@ -14893,7 +14893,7 @@ var data = [
   },
   {
     "title": "初教六型军转民用飞机适航检查程序（暂行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8395.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340192.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -14905,7 +14905,7 @@ var data = [
   },
   {
     "title": "特殊机场的分类标准及运行要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8409.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340878.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年12月12日",
@@ -14917,7 +14917,7 @@ var data = [
   },
   {
     "title": "民用航空器维修培训机构申请指南（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7968.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316077.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年11月02日",
@@ -14929,7 +14929,7 @@ var data = [
   },
   {
     "title": "民用航空器维修培训机构年度报告填写指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7966.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316075.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2005年11月02日",
@@ -14941,7 +14941,7 @@ var data = [
   },
   {
     "title": "民用航空器维修培训机构管理手册编写指南（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7965.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316074.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2005年11月02日",
@@ -14953,7 +14953,7 @@ var data = [
   },
   {
     "title": "大型飞机公共航空运输承运人机载应急医疗设备配备和训练",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8425.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340936.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年10月26日",
@@ -14965,7 +14965,7 @@ var data = [
   },
   {
     "title": "大型飞机公共航空运输承运人航空卫生保障工作",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8424.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340935.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年10月26日",
@@ -14977,7 +14977,7 @@ var data = [
   },
   {
     "title": "地面结冰条件下的运行",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7899.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315210.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年10月14日",
@@ -14989,7 +14989,7 @@ var data = [
   },
   {
     "title": "关于下发《关于明确雷达管制间隔和实施飞行流量管理有关规定的通知》（咨询通告）的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8127.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338055.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15001,7 +15001,7 @@ var data = [
   },
   {
     "title": "航空器的修理和改装",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7894.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315205.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2005年08月10日",
@@ -15013,7 +15013,7 @@ var data = [
   },
   {
     "title": "质量管理系统",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7886.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315176.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年08月10日",
@@ -15025,7 +15025,7 @@ var data = [
   },
   {
     "title": "航空器结构持续完整性大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7885.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315175.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年08月10日",
@@ -15037,7 +15037,7 @@ var data = [
   },
   {
     "title": "维修计划和控制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7884.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315174.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2005年08月10日",
@@ -15049,7 +15049,7 @@ var data = [
   },
   {
     "title": "航空器空重和重心控制",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7882.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315172.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2005年08月10日",
@@ -15061,7 +15061,7 @@ var data = [
   },
   {
     "title": "民用航空安全信息发布程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8149.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338119.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15073,7 +15073,7 @@ var data = [
   },
   {
     "title": "民用航空器使用困难报告和调查",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7889.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315179.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年07月26日",
@@ -15085,7 +15085,7 @@ var data = [
   },
   {
     "title": "最低雷达引导高度规程",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8128.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338056.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15097,7 +15097,7 @@ var data = [
   },
   {
     "title": "公共航空运输企业经营许可管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7954.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316042.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15109,7 +15109,7 @@ var data = [
   },
   {
     "title": "民用航空器维修单位批准清单",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8436.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340968.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2005年03月15日",
@@ -15121,7 +15121,7 @@ var data = [
   },
   {
     "title": "维修工程管理手册编写指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7898.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315209.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2005年03月15日",
@@ -15133,7 +15133,7 @@ var data = [
   },
   {
     "title": "航空器投入运行的申请和批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7897.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315208.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年03月15日",
@@ -15145,7 +15145,7 @@ var data = [
   },
   {
     "title": "民用航空器维修方案",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7896.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315207.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年03月15日",
@@ -15157,7 +15157,7 @@ var data = [
   },
   {
     "title": "可靠性方案",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7895.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315206.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年03月15日",
@@ -15169,7 +15169,7 @@ var data = [
   },
   {
     "title": "维修系统培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7893.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315204.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年03月15日",
@@ -15181,7 +15181,7 @@ var data = [
   },
   {
     "title": "飞机地面勤务",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7892.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315203.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2005年03月15日",
@@ -15193,7 +15193,7 @@ var data = [
   },
   {
     "title": "合格的航材",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7891.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315202.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年03月15日",
@@ -15205,7 +15205,7 @@ var data = [
   },
   {
     "title": "航空器维修记录和档案",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7890.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315201.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年03月15日",
@@ -15217,7 +15217,7 @@ var data = [
   },
   {
     "title": "航空器租赁",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7888.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315178.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年03月15日",
@@ -15229,7 +15229,7 @@ var data = [
   },
   {
     "title": "航空器保留故障和保留工作项目",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7887.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315177.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年03月15日",
@@ -15241,7 +15241,7 @@ var data = [
   },
   {
     "title": "关于启用驾驶员和飞行教员实践考试标准的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7912.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315916.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年01月14日",
@@ -15253,7 +15253,7 @@ var data = [
   },
   {
     "title": "关于规范航空器驾驶员、飞行教员和地面教员执照理论考试的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7922.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315947.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2005年01月04日",
@@ -15265,7 +15265,7 @@ var data = [
   },
   {
     "title": "部分机场和终端（进近）管制区容量评估情况",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8123.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338051.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15277,7 +15277,7 @@ var data = [
   },
   {
     "title": "航空安全自愿报告系统",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8150.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338141.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2024年12月17日",
@@ -15289,7 +15289,7 @@ var data = [
   },
   {
     "title": "《CCAR-129部运行规范》标准格式",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39576.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299589.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2004年11月20日",
@@ -15301,7 +15301,7 @@ var data = [
   },
   {
     "title": "关于印发《中国民用航空通信导航监视系统运行、维护规程》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8125.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338053.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -15313,7 +15313,7 @@ var data = [
   },
   {
     "title": "民用航空安全检查设备的使用许可程序规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7957.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316045.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15325,7 +15325,7 @@ var data = [
   },
   {
     "title": "使用飞机平视引导系统实施Ⅱ类或低于Ⅰ类运行的特殊批准程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7900.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315883.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2004年07月16日",
@@ -15337,7 +15337,7 @@ var data = [
   },
   {
     "title": "民用航空使用空域工作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8126.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338054.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15349,7 +15349,7 @@ var data = [
   },
   {
     "title": "与香港民航处、澳门民航局的联合认可",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8272.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339166.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2004年05月17日",
@@ -15361,7 +15361,7 @@ var data = [
   },
   {
     "title": "民用航空器维修人员技能培训大纲（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7904.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315887.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2004年03月11日",
@@ -15373,7 +15373,7 @@ var data = [
   },
   {
     "title": "在终端区实施区域导航的适航和运行标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7959.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316047.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2004年01月05日",
@@ -15385,7 +15385,7 @@ var data = [
   },
   {
     "title": "关于合格证持有人使用非所属训练机构进行客舱乘务员训练问题的咨询通告",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8423.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340934.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2003年12月31日",
@@ -15397,7 +15397,7 @@ var data = [
   },
   {
     "title": "关于换发和颁发民用航空器驾驶员执照有关问题的补充通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8231.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339041.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2003年12月08日",
@@ -15409,7 +15409,7 @@ var data = [
   },
   {
     "title": "关于在中国注册的航空器上使用经FAA批准的PMA产品实施更换或改装的管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8404.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340873.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -15421,7 +15421,7 @@ var data = [
   },
   {
     "title": "国家标准和行业标准的采用（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8429.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340940.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2003年07月02日",
@@ -15433,7 +15433,7 @@ var data = [
   },
   {
     "title": "航空器机体项目维修类别限制（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8426.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340937.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2003年07月02日",
@@ -15445,7 +15445,7 @@ var data = [
   },
   {
     "title": "维修单位手册编写指南（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8433.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340965.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2003年05月22日",
@@ -15457,7 +15457,7 @@ var data = [
   },
   {
     "title": "关于换发民用航空器驾驶员执照等有关问题的说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8230.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879339040.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2003年04月10日",
@@ -15469,7 +15469,7 @@ var data = [
   },
   {
     "title": "国内维修单位申请指南(中英文)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8382.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340158.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2003年02月10日",
@@ -15481,7 +15481,7 @@ var data = [
   },
   {
     "title": "国外/地区维修单位申请指南（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7974.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316104.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2003年02月10日",
@@ -15492,7 +15492,7 @@ var data = [
   },
   {
     "title": "维修记录与报告表格填写指南（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8435.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340967.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2003年02月09日",
@@ -15504,7 +15504,7 @@ var data = [
   },
   {
     "title": "航空器航线维修（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8432.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340964.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2003年02月09日",
@@ -15516,7 +15516,7 @@ var data = [
   },
   {
     "title": "航空器部件维修（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8431.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340963.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2003年02月09日",
@@ -15528,7 +15528,7 @@ var data = [
   },
   {
     "title": "航空器及航空器部件维修技术文件（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8430.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340962.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2003年02月09日",
@@ -15540,7 +15540,7 @@ var data = [
   },
   {
     "title": "维修单位的自制工具设备（中英文）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8428.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340939.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2003年02月09日",
@@ -15552,7 +15552,7 @@ var data = [
   },
   {
     "title": "航空承运人合并运行过渡期任务清单",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7918.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315922.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2003年01月09日",
@@ -15564,7 +15564,7 @@ var data = [
   },
   {
     "title": "公共航空运输承运人合并、收购和破产运行规范过渡期条款",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7919.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315923.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2002年12月23日",
@@ -15576,7 +15576,7 @@ var data = [
   },
   {
     "title": "与香港民航处、澳门民航局的联合批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8427.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340938.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2002年10月09日",
@@ -15588,7 +15588,7 @@ var data = [
   },
   {
     "title": "民用航空产品和零部件适航证件的颁发和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7995.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316167.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -15600,7 +15600,7 @@ var data = [
   },
   {
     "title": "关于对《运输类飞机适航标准》中有关驾驶舱门的条款进行修正的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7994.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316166.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -15612,7 +15612,7 @@ var data = [
   },
   {
     "title": "民用航空材料、零部件和机载设备的合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8353.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340066.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2002年08月16日",
@@ -15624,7 +15624,7 @@ var data = [
   },
   {
     "title": "型号合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7945.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316012.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -15636,7 +15636,7 @@ var data = [
   },
   {
     "title": "进口民用航空器重要改装设计合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7933.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315979.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -15648,7 +15648,7 @@ var data = [
   },
   {
     "title": "关于极地航空运行的要求和补充运行合格审定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8422.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340933.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2002年08月06日",
@@ -15660,7 +15660,7 @@ var data = [
   },
   {
     "title": "关于印发《中国民用航空空中交通管理系统标准化管理办法》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8077.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337249.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15672,7 +15672,7 @@ var data = [
   },
   {
     "title": "中国民用航空技术标准规定汇总(草案)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8383.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340159.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -15684,7 +15684,7 @@ var data = [
   },
   {
     "title": "关于飞机上飞行机组睡眠区的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7920.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315945.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2002年06月18日",
@@ -15696,7 +15696,7 @@ var data = [
   },
   {
     "title": "航空人员的维修差错管理",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7960.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316069.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2002年05月01日",
@@ -15708,7 +15708,7 @@ var data = [
   },
   {
     "title": "飞机航线运营应进行的飞机性能分析",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39599.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299654.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2001年12月24日",
@@ -15720,7 +15720,7 @@ var data = [
   },
   {
     "title": "关于客舱乘务员值勤期、飞行时间和休息时间问题的意见",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7921.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315946.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2001年12月24日",
@@ -15732,7 +15732,7 @@ var data = [
   },
   {
     "title": "民航空中交通管理系统不安全事件报告制度",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8130.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338079.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -15744,7 +15744,7 @@ var data = [
   },
   {
     "title": "关于下发《中国民航空管自动化处理系统低高度告警及冲突告警功能使用管理规定（暂行）》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8131.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338080.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15756,7 +15756,7 @@ var data = [
   },
   {
     "title": "关于下发《民航航行情报工作定期汇报制度》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8132.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338081.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15768,7 +15768,7 @@ var data = [
   },
   {
     "title": "中国民用航空规章第25部修订说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8389.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340165.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -15780,7 +15780,7 @@ var data = [
   },
   {
     "title": "关于下发《民航空中交通管理系统运行监察工作暂行规定》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8133.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338082.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15792,7 +15792,7 @@ var data = [
   },
   {
     "title": "AR93001R2编制说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7990.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316162.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -15804,7 +15804,7 @@ var data = [
   },
   {
     "title": "关于下发《航行情报人员技术档案管理暂行规定》",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8129.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338057.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15816,7 +15816,7 @@ var data = [
   },
   {
     "title": "民用航空飞行签派检查委任代表管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201608/t20160831_39593.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2016/art_1485299648.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2001年03月01日",
@@ -15828,7 +15828,7 @@ var data = [
   },
   {
     "title": "关于下发《重要天气预告图评估办法（试行）》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8134.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338083.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15840,7 +15840,7 @@ var data = [
   },
   {
     "title": "关于下发《民航航行情报处理系统管理规定》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8135.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338084.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15852,7 +15852,7 @@ var data = [
   },
   {
     "title": "航空公司运行中心（AOC）的政策与标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7901.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315884.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2000年10月30日",
@@ -15864,7 +15864,7 @@ var data = [
   },
   {
     "title": "CCAR-121FS修订后有关运行管理办公室设置和驾驶员熟练检查要求的实施办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7902.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315885.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2000年10月20日",
@@ -15876,7 +15876,7 @@ var data = [
   },
   {
     "title": "民用机场使用手册机场资料编制要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200722_203713.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910130125.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2000年04月04日",
@@ -15888,7 +15888,7 @@ var data = [
   },
   {
     "title": "民用机场使用手册附图绘制基本要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/202007/t20200721_203686.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2020/art_910129384.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2000年03月29日",
@@ -15900,7 +15900,7 @@ var data = [
   },
   {
     "title": "运输类飞机持续结构完整性大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8392.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340189.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -15912,7 +15912,7 @@ var data = [
   },
   {
     "title": "跑道视程使用规则(试行)",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8136.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338085.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15924,7 +15924,7 @@ var data = [
   },
   {
     "title": "补充型号合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7935.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315981.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月13日",
@@ -15936,7 +15936,7 @@ var data = [
   },
   {
     "title": "机载系统和设备合格审定中的软件审查方法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8402.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340871.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15948,7 +15948,7 @@ var data = [
   },
   {
     "title": "民用航空器缩小垂直间隔标准运行适航合格审定程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7992.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316164.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -15960,7 +15960,7 @@ var data = [
   },
   {
     "title": "关于运行合格审定中一些具体问题的处理意见",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7903.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315886.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "1999年11月29日",
@@ -15972,7 +15972,7 @@ var data = [
   },
   {
     "title": "管制员雷达模拟机岗位培训大纲",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8137.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338086.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -15984,7 +15984,7 @@ var data = [
   },
   {
     "title": "民用航空器国籍登记程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7932.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315978.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -15996,7 +15996,7 @@ var data = [
   },
   {
     "title": "代表外国适航当局进行生产监督的工作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7936.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315982.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -16008,7 +16008,7 @@ var data = [
   },
   {
     "title": "国产轮胎在进口运输类飞机上装机批准技术要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7991.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316163.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16020,7 +16020,7 @@ var data = [
   },
   {
     "title": "生产制造主管检查员工作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7937.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315983.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16032,7 +16032,7 @@ var data = [
   },
   {
     "title": "关于下发《民用航空器适航管理规定》的通知",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7993.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316165.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16044,7 +16044,7 @@ var data = [
   },
   {
     "title": "民用航空计量检定员证件颁发工作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8144.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338114.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16056,7 +16056,7 @@ var data = [
   },
   {
     "title": "民用航空计量检定规程会议审定工作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8143.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338113.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16068,7 +16068,7 @@ var data = [
   },
   {
     "title": "民用航空计量检定规程立项及报批工作程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8142.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338112.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16080,7 +16080,7 @@ var data = [
   },
   {
     "title": "初级类航空器适航标准—甚轻型飞机",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8400.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340869.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -16092,7 +16092,7 @@ var data = [
   },
   {
     "title": "初级类航空器适航标准—超轻型飞机",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8399.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340196.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16104,7 +16104,7 @@ var data = [
   },
   {
     "title": "初级类航空器适航标准—滑翔机与动力滑翔机",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8398.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340195.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -16116,7 +16116,7 @@ var data = [
   },
   {
     "title": "飞艇适航标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8397.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340194.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -16128,7 +16128,7 @@ var data = [
   },
   {
     "title": "载人自由气球适航标准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7986.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316137.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16140,7 +16140,7 @@ var data = [
   },
   {
     "title": "中国MD-90项目航空器合格审定系统评审大纲（试行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7938.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315984.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16152,7 +16152,7 @@ var data = [
   },
   {
     "title": "民航总局通用航空生产、活动情况报送管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7977.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316107.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -16163,7 +16163,7 @@ var data = [
   },
   {
     "title": "民用航空器专用计量器具管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8138.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338087.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16175,7 +16175,7 @@ var data = [
   },
   {
     "title": "生产检验委任代表工作程序手册编写指南",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8384.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340160.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -16187,7 +16187,7 @@ var data = [
   },
   {
     "title": "民用航空计量检定人员考核发证管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8141.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338111.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16199,7 +16199,7 @@ var data = [
   },
   {
     "title": "民用航空计量器具分类管理办法",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8140.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338110.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16211,7 +16211,7 @@ var data = [
   },
   {
     "title": "民用航空企业计量工作导则（暂行）",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8139.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879338088.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -16223,7 +16223,7 @@ var data = [
   },
   {
     "title": "批准放行证书/适航批准标签的使用程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7939.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315985.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -16234,7 +16234,7 @@ var data = [
   },
   {
     "title": "审定维修要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8386.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340162.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "2024年01月12日",
@@ -16246,7 +16246,7 @@ var data = [
   },
   {
     "title": "“1301”固定式灭火瓶的批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8378.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340133.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16258,7 +16258,7 @@ var data = [
   },
   {
     "title": "发现和报告未经批准的航空零件",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8403.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340872.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16270,7 +16270,7 @@ var data = [
   },
   {
     "title": "适航规章及法规性文件的制定和修订程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7947.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316014.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -16282,7 +16282,7 @@ var data = [
   },
   {
     "title": "刹车磨损限制要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8388.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340164.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16294,7 +16294,7 @@ var data = [
   },
   {
     "title": "供应商的监督",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8401.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340870.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -16306,7 +16306,7 @@ var data = [
   },
   {
     "title": "仅依据型号合格证生产的审定和监督程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7941.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316008.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "2023年07月26日",
@@ -16318,7 +16318,7 @@ var data = [
   },
   {
     "title": "民用航空测试设备委任单位代表的委任和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7928.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315953.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16330,7 +16330,7 @@ var data = [
   },
   {
     "title": "双边适航协议及民用航空适航技术合作谅解备忘录的制定程序和协议汇编",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8406.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340875.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16342,7 +16342,7 @@ var data = [
   },
   {
     "title": "工程委任代表委任和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7929.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315954.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16354,7 +16354,7 @@ var data = [
   },
   {
     "title": "生产检验委任代表委任和管理程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7926.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879315951.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16366,7 +16366,7 @@ var data = [
   },
   {
     "title": "获得CTSOA的航空集装单元在运输类飞机上的安装批准",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8387.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340163.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16378,7 +16378,7 @@ var data = [
   },
   {
     "title": "航空器适航部门代号和适航检察员代号及印章与名片的要求",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7949.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316016.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "",
@@ -16390,7 +16390,7 @@ var data = [
   },
   {
     "title": "适航系统人员培训和适航检查员资格认可程序",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7988.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316139.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -16402,7 +16402,7 @@ var data = [
   },
   {
     "title": "中国民用航空规章第23部修订的编制说明",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8390.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879340187.html",
     "doc_type": "规范性文件",
     "validity": "失效",
     "sign_date": "",
@@ -16414,7 +16414,7 @@ var data = [
   },
   {
     "title": "民用航空产品和零件适航证件的编号规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_8104.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879337990.html",
     "doc_type": "规范性文件",
     "validity": "废止",
     "sign_date": "2023年12月25日",
@@ -16426,7 +16426,7 @@ var data = [
   },
   {
     "title": "民用航空产品和零部件适航证件的编号规则",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7942.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316009.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
@@ -16438,7 +16438,7 @@ var data = [
   },
   {
     "title": "关于国产民用航空产品服务通告管理规定",
-    "url": "http://www.caac.gov.cn/XXGK/XXGK/GFXWJ/201511/t20151102_7946.html",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2015/art_879316013.html",
     "doc_type": "规范性文件",
     "validity": "有效",
     "sign_date": "",
