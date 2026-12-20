@@ -1,3 +1,4 @@
+import hashlib
 import json
 import tempfile
 import unittest
@@ -676,6 +677,12 @@ class UrlMigrationIntegrationTests(unittest.TestCase):
             self.assertEqual([self.NEW_URL], [row["url"] for row in js_rows])
             self.assertEqual(self.PDF_URL, js_rows[0]["pdf_url"])
 
+            manifest_path = js_dir / "manifest.json"
+            self.assertTrue(manifest_path.is_file())
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            expected_sha = hashlib.sha256((js_dir / "regulation.json").read_bytes()).hexdigest()
+            self.assertEqual(expected_sha, manifest["files"]["regulation"]["sha256"])
+
             dl = Storage(str(data_dir / "regulations.json")).load_download_index()
             self.assertEqual([self.NEW_URL], list(dl))
 
@@ -717,7 +724,13 @@ class UrlMigrationIntegrationTests(unittest.TestCase):
 
 
 class ManifestAndR2JsonUploadTests(unittest.TestCase):
-    def _run_with_r2(self, js_dir: Path, fail_keys: set[str] | None = None):
+    def _run_with_r2(
+        self,
+        js_dir: Path,
+        fail_keys: set[str] | None = None,
+        has_changes: bool = True,
+        extra_argv: list[str] | None = None,
+    ):
         from src.storage import _write_json_data
 
         fail_keys = fail_keys or set()
@@ -742,7 +755,12 @@ class ManifestAndR2JsonUploadTests(unittest.TestCase):
                 return f"https://files.test/{r2_key}"
 
         storage = _FakeStorage("data/regulations.json", stored_categories=("13",))
-        storage.new_documents = {"13": [make_doc("https://example.test/13/new", "13")]}
+        if has_changes:
+            storage.new_documents = {"13": [make_doc("https://example.test/13/new", "13")]}
+            crawled_docs = dict(storage.new_documents)
+        else:
+            storage.new_documents = {}
+            crawled_docs = {"13": [make_doc("https://example.test/13/known", "13")]}
 
         def _sync_js(documents, target_js_dir, r2_url_map=None):
             target = Path(target_js_dir)
@@ -753,25 +771,27 @@ class ManifestAndR2JsonUploadTests(unittest.TestCase):
 
         storage.sync_js_files = _sync_js
         crawler = _FakeCrawler(storage)
+        crawler.fetch_all_categories = lambda category_ids, perpage: crawled_docs
         notifier = _FakeNotifier()
         notifier.sent = None
+        argv = ["main", "--notify", "0", "--no-download", *(extra_argv or [])]
 
         with mock.patch.object(src_main, "JS_DIR", js_dir), \
              mock.patch.object(src_main, "Storage", return_value=storage), \
              mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
              mock.patch.object(src_main, "Notifier", lambda: notifier), \
              mock.patch.object(src_main, "R2Uploader", lambda: _RecordingR2()), \
-             mock.patch("sys.argv", ["main", "--notify", "0", "--no-download"]), \
+             mock.patch("sys.argv", argv), \
              mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
             exit_code = src_main.main()
 
         self.assertEqual(0, exit_code)
-        return upload_calls
+        return upload_calls, notifier.sent
 
     def test_step5_writes_manifest_and_step5b_uploads_manifest_last(self):
         with tempfile.TemporaryDirectory() as tmp:
             js_dir = Path(tmp) / "JS"
-            upload_calls = self._run_with_r2(js_dir)
+            upload_calls, _ = self._run_with_r2(js_dir)
 
             manifest_path = js_dir / "manifest.json"
             self.assertTrue(manifest_path.is_file())
@@ -791,7 +811,7 @@ class ManifestAndR2JsonUploadTests(unittest.TestCase):
     def test_step5b_skips_manifest_upload_when_any_data_json_fails(self):
         with tempfile.TemporaryDirectory() as tmp:
             js_dir = Path(tmp) / "JS"
-            upload_calls = self._run_with_r2(js_dir, fail_keys={"data/v1/normative.json"})
+            upload_calls, _ = self._run_with_r2(js_dir, fail_keys={"data/v1/normative.json"})
 
             self.assertTrue((js_dir / "manifest.json").is_file())
             self.assertEqual(
@@ -802,6 +822,34 @@ class ManifestAndR2JsonUploadTests(unittest.TestCase):
                 ],
                 [key for _, key in upload_calls],
             )
+
+    def test_no_changes_with_notify_zero_still_syncs_manifest_and_r2_json_quietly(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            js_dir = Path(tmp) / "JS"
+            upload_calls, sent = self._run_with_r2(js_dir, has_changes=False)
+
+            self.assertIsNone(sent)
+            self.assertTrue((js_dir / "manifest.json").is_file())
+            self.assertEqual(
+                [
+                    "data/v1/regulation.json",
+                    "data/v1/normative.json",
+                    "data/v1/specification.json",
+                    "data/v1/manifest.json",
+                ],
+                [key for _, key in upload_calls],
+            )
+
+    def test_dry_run_with_r2_enabled_skips_manifest_and_r2_json_upload(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            js_dir = Path(tmp) / "JS"
+            upload_calls, sent = self._run_with_r2(
+                js_dir, has_changes=False, extra_argv=["--dry-run"]
+            )
+
+            self.assertIsNone(sent)
+            self.assertFalse((js_dir / "manifest.json").exists())
+            self.assertEqual([], upload_calls)
 
 
 if __name__ == "__main__":

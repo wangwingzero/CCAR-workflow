@@ -760,10 +760,9 @@ def main() -> int:
                         target_documents = {}
                         download_documents = {}
                     else:
-                        logger.info("Run complete")
-                        if not args.dry_run:
-                            storage.update_state(all_documents)
-                        return 0
+                        logger.info("Continuing to sync manifest and R2 JSON exports with no new documents")
+                        target_documents = {}
+                        download_documents = {}
                 else:
                     # New documents are notification targets.
                     # No date filtering here — documents detected as new via URL
