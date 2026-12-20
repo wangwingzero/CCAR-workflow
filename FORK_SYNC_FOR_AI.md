@@ -312,9 +312,8 @@ gh workflow run check-updates.yml --repo sunwocd/CCAR-workflow -f days=1 -f noti
 
 ### 补充：静态发布与 R2 无需处理
 
-`Publish data JSON to static server` 步骤自带守卫：`STATIC_SSH_KEY / STATIC_SSH_HOST / STATIC_SSH_USER /
-STATIC_ROOT` 四个 secret 缺任一就打印 `ℹ️ Skipping static server upload (SSH secrets not fully configured)`
-并 `exit 0`。fork 近期日志也显示 `R2 upload disabled, missing env vars`。因此 fork 不会覆盖线上数据，不必改动。
+原 SSH 静态服务器推送步骤已退役，改为由静态服务器直接从 R2 拉取数据。fork 近期日志显示
+`R2 upload disabled, missing env vars`，因此 fork 不会覆盖线上数据，不必改动。
 
 ### 禁止项
 
