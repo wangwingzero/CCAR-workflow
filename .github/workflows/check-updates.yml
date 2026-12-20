@@ -208,178 +208,80 @@ jobs:
           echo "Running: ${CMD[*]}"
           "${CMD[@]}"
 
-      - name: Generate data manifest
+      - name: Verify data manifest
         run: |
           uv run python - <<'PY'
           import hashlib
           import json
-          from datetime import datetime, timezone
           from pathlib import Path
 
-          files = {
-              "regulation": {"label": "民航规章", "filename": "regulation.json"},
-              "normative": {"label": "规范性文件", "filename": "normative.json"},
-              "specification": {"label": "标准规范", "filename": "specification.json"},
-          }
           js_dir = Path("JS")
-          manifest = {
-              "version": 1,
-              "source": "CAAC",
-              "lastUpdated": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
-              "basePath": "data/v1",
-              "files": {},
-              "totalCount": 0,
-          }
+          expected = ("regulation", "normative", "specification")
+          manifest_path = js_dir / "manifest.json"
+          if not manifest_path.is_file() or manifest_path.stat().st_size == 0:
+              raise SystemExit("JS/manifest.json not found or empty")
 
-          for data_type, info in files.items():
-              local_path = js_dir / info["filename"]
-              records = []
-              sha256 = ""
-              if local_path.exists():
-                  raw = local_path.read_bytes()
-                  sha256 = hashlib.sha256(raw).hexdigest()
-                  parsed = json.loads(raw.decode("utf-8"))
-                  if isinstance(parsed, list):
-                      records = parsed
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          if not isinstance(manifest, dict):
+              raise SystemExit("JS/manifest.json must be a JSON object")
 
-              count = len(records)
-              manifest["files"][data_type] = {
-                  "label": info["label"],
-                  "filename": info["filename"],
-                  "path": f"data/v1/{info['filename']}",
-                  "count": count,
-                  "sha256": sha256,
-              }
-              manifest["totalCount"] += count
+          files = manifest.get("files")
+          if not isinstance(files, dict):
+              raise SystemExit("JS/manifest.json missing 'files' object")
 
-          js_dir.mkdir(parents=True, exist_ok=True)
-          (js_dir / "manifest.json").write_text(
-              json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
-              encoding="utf-8",
-              newline="\n",
+          total_count = 0
+          for data_type in expected:
+              entry = files.get(data_type)
+              if not isinstance(entry, dict):
+                  raise SystemExit(f"JS/manifest.json missing entry for '{data_type}'")
+              filename = f"{data_type}.json"
+              data_path = js_dir / filename
+              if not data_path.is_file() or data_path.stat().st_size == 0:
+                  raise SystemExit(f"JS/{filename} not found or empty")
+
+              raw = data_path.read_bytes()
+              actual_sha = hashlib.sha256(raw).hexdigest()
+              parsed = json.loads(raw.decode("utf-8"))
+              if not isinstance(parsed, list):
+                  raise SystemExit(f"JS/{filename} must be a JSON array")
+              actual_count = len(parsed)
+
+              if entry.get("filename") != filename:
+                  raise SystemExit(
+                      f"JS/manifest.json filename mismatch for '{data_type}': "
+                      f"expected {filename}, got {entry.get('filename')}"
+                  )
+              if entry.get("path") != f"data/v1/{filename}":
+                  raise SystemExit(
+                      f"JS/manifest.json path mismatch for '{data_type}': "
+                      f"expected data/v1/{filename}, got {entry.get('path')}"
+                  )
+              if entry.get("sha256") != actual_sha:
+                  raise SystemExit(
+                      f"JS/manifest.json sha256 mismatch for '{data_type}': "
+                      f"manifest={entry.get('sha256')} actual={actual_sha}"
+                  )
+              if entry.get("count") != actual_count:
+                  raise SystemExit(
+                      f"JS/manifest.json count mismatch for '{data_type}': "
+                      f"manifest={entry.get('count')} actual={actual_count}"
+                  )
+              total_count += actual_count
+
+          if manifest.get("totalCount") != total_count:
+              raise SystemExit(
+                  f"JS/manifest.json totalCount mismatch: "
+                  f"manifest={manifest.get('totalCount')} actual={total_count}"
+              )
+
+          print(
+              f"Verified JS/manifest.json totalCount={total_count} "
+              f"lastUpdated={manifest.get('lastUpdated', '')}"
           )
-          print(f"Generated JS/manifest.json totalCount={manifest['totalCount']}")
           PY
 
-      - name: Publish data JSON to static server
-        continue-on-error: true
-        env:
-          STATIC_SSH_HOST: ${{ secrets.STATIC_SSH_HOST }}
-          STATIC_SSH_PORT: ${{ secrets.STATIC_SSH_PORT }}
-          STATIC_SSH_USER: ${{ secrets.STATIC_SSH_USER }}
-          STATIC_SSH_KEY: ${{ secrets.STATIC_SSH_KEY }}
-          STATIC_ROOT: ${{ secrets.STATIC_ROOT }}
-        run: |
-          set -euo pipefail
-
-          # Retry helper: retry <max_attempts> <initial_delay_s> <cmd...>
-          # Uses exponential backoff (delay doubles each attempt).
-          retry() {
-            local max=$1 delay=$2
-            shift 2
-            local attempt=1
-            while true; do
-              if "$@"; then
-                return 0
-              fi
-              if (( attempt >= max )); then
-                echo "❌ Command failed after ${attempt} attempt(s): $*" >&2
-                return 1
-              fi
-              echo "⚠️  Attempt ${attempt}/${max} failed, retrying in ${delay}s: $*" >&2
-              sleep "$delay"
-              attempt=$(( attempt + 1 ))
-              delay=$(( delay * 2 ))
-            done
-          }
-
-          if [ -z "${STATIC_SSH_KEY:-}" ] || [ -z "${STATIC_SSH_HOST:-}" ] \
-             || [ -z "${STATIC_SSH_USER:-}" ] || [ -z "${STATIC_ROOT:-}" ]; then
-            echo "ℹ️ Skipping static server upload (SSH secrets not fully configured)"
-            exit 0
-          fi
-          STATIC_SSH_PORT="${STATIC_SSH_PORT:-22}"
-
-          for file in regulation.json normative.json specification.json manifest.json; do
-            if [ ! -s "JS/$file" ]; then
-              echo "❌ JS/$file not found or empty"
-              exit 1
-            fi
-          done
-
-          rm -rf static-data ccar-data-v1.tgz
-          mkdir -p static-data/data/v1
-          cp JS/regulation.json static-data/data/v1/regulation.json
-          cp JS/normative.json static-data/data/v1/normative.json
-          cp JS/specification.json static-data/data/v1/specification.json
-          cp JS/manifest.json static-data/data/v1/manifest.json
-          tar -czf ccar-data-v1.tgz -C static-data data
-
-          install -d -m 700 ~/.ssh
-          printf '%s\n' "$STATIC_SSH_KEY" > ~/.ssh/ccar_static_deploy
-          chmod 600 ~/.ssh/ccar_static_deploy
-
-          # ssh-keyscan can occasionally time out; retry up to 3 times.
-          retry 3 5 bash -c '
-            ssh-keyscan -T 20 -p "$1" -H "$2" >> ~/.ssh/known_hosts 2>/dev/null
-          ' _ "$STATIC_SSH_PORT" "$STATIC_SSH_HOST"
-
-          SSH_TARGET="$STATIC_SSH_USER@$STATIC_SSH_HOST"
-          REMOTE_ARCHIVE="/tmp/ccar-data-v1-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}.tgz"
-
-          # Common SSH/SCP options: short connect timeout + server keepalive so
-          # a stalled TCP session fails fast instead of hanging the whole step.
-          SSH_OPTS=(
-            -o ConnectTimeout=20
-            -o ServerAliveInterval=15
-            -o ServerAliveCountMax=3
-            -o BatchMode=yes
-          )
-
-          # Upload tarball — retry up to 4 times for transient network blips.
-          retry 4 10 scp \
-            -i ~/.ssh/ccar_static_deploy \
-            -P "$STATIC_SSH_PORT" \
-            "${SSH_OPTS[@]}" \
-            ccar-data-v1.tgz "$SSH_TARGET:$REMOTE_ARCHIVE"
-
-          # Buffer the remote script so retries can replay the same stdin.
-          # (A heredoc is read from stdin once; retrying ssh directly would
-          # send an empty script on the second attempt.)
-          REMOTE_SCRIPT=$(cat <<'SH'
-          set -euo pipefail
-
-          mkdir -p "$STATIC_ROOT/data/v1"
-          tar -xzf "$REMOTE_ARCHIVE" -C "$STATIC_ROOT"
-
-          if id www >/dev/null 2>&1; then
-            chown -R www:www "$STATIC_ROOT/data/v1"
-          fi
-          find "$STATIC_ROOT/data/v1" -type d -exec chmod 0755 {} \;
-          find "$STATIC_ROOT/data/v1" -type f -name '*.json' -exec chmod 0644 {} \;
-          rm -f "$REMOTE_ARCHIVE"
-
-          for file in regulation.json normative.json specification.json manifest.json; do
-            test -s "$STATIC_ROOT/data/v1/$file"
-          done
-          SH
-          )
-
-          run_remote() {
-            printf '%s\n' "$REMOTE_SCRIPT" | ssh \
-              -i ~/.ssh/ccar_static_deploy \
-              -p "$STATIC_SSH_PORT" \
-              "${SSH_OPTS[@]}" \
-              "$SSH_TARGET" \
-              "STATIC_ROOT='$STATIC_ROOT' REMOTE_ARCHIVE='$REMOTE_ARCHIVE' bash -s"
-          }
-
-          # Remote extract is idempotent (mkdir -p + tar -xzf overwrites), so
-          # safe to retry. Archive is only rm'd at the very end on success.
-          retry 4 10 run_remote
-
-          echo "✅ Published CCAR JSON to $STATIC_ROOT/data/v1"
-
+      # Static server now pulls data/v1/*.json directly from R2 (avoiding SSH
+      # exposure through HK2_LOCK), so the legacy SSH push step is retired.
       - name: Commit state update
         # Only the canonical repository may write state back. A fork that runs the same
         # scheduled job commits its own `data/*.json` + `JS/*` on top of the upstream

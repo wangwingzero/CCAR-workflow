@@ -18,8 +18,6 @@ Runs in dry-run mode by default. Pass ``--apply`` to update
 
 import argparse
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
-import hashlib
 import json
 from pathlib import Path
 import sys
@@ -30,6 +28,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from src.crawler import CATEGORIES  # noqa: E402
 from src.storage import (  # noqa: E402
+    DATA_MANIFEST_FILES,
     JS_EXPORT_CONFIG,
     Storage,
     _compact,
@@ -39,16 +38,11 @@ from src.storage import (  # noqa: E402
     _read_js_data,
     is_legacy_xxgk_url,
     is_new_xxgk_url,
+    write_data_manifest,
 )
 
 DEFAULT_STATE = PROJECT_ROOT / "data" / "regulations.json"
 DEFAULT_JS_DIR = PROJECT_ROOT / "JS"
-
-MANIFEST_FILES = {
-    "regulation": {"label": "民航规章", "filename": "regulation.json"},
-    "normative": {"label": "规范性文件", "filename": "normative.json"},
-    "specification": {"label": "标准规范", "filename": "specification.json"},
-}
 
 _BRACKET_TRANS = str.maketrans(
     {
@@ -279,47 +273,7 @@ def plan_url_migrations(
 
 def regenerate_manifest(js_dir: Path) -> dict:
     """Regenerate ``JS/manifest.json`` matching ``check-updates.yml`` schema."""
-    js_dir = Path(js_dir)
-    manifest = {
-        "version": 1,
-        "source": "CAAC",
-        "lastUpdated": datetime.now(timezone.utc)
-        .replace(microsecond=0)
-        .isoformat()
-        .replace("+00:00", "Z"),
-        "basePath": "data/v1",
-        "files": {},
-        "totalCount": 0,
-    }
-
-    for data_type, info in MANIFEST_FILES.items():
-        local_path = js_dir / info["filename"]
-        records = []
-        sha256 = ""
-        if local_path.exists():
-            raw = local_path.read_bytes()
-            sha256 = hashlib.sha256(raw).hexdigest()
-            parsed = json.loads(raw.decode("utf-8"))
-            if isinstance(parsed, list):
-                records = parsed
-
-        count = len(records)
-        manifest["files"][data_type] = {
-            "label": info["label"],
-            "filename": info["filename"],
-            "path": f"data/v1/{info['filename']}",
-            "count": count,
-            "sha256": sha256,
-        }
-        manifest["totalCount"] += count
-
-    js_dir.mkdir(parents=True, exist_ok=True)
-    (js_dir / "manifest.json").write_text(
-        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-        newline="\n",
-    )
-    return manifest
+    return write_data_manifest(js_dir)
 
 
 def _load_js_rows_for_categories(js_dir: Path, categories: list[str]) -> dict[str, list[dict]]:
@@ -348,7 +302,7 @@ def _load_js_rows_for_categories(js_dir: Path, categories: list[str]) -> dict[st
 def _snapshot_js_pdf_urls(js_dir: Path, url_map: dict[str, str]) -> dict[str, dict[str, set[str]]]:
     """Snapshot expected ``pdf_url`` values keyed by post-migration URL per JSON file."""
     snapshot: dict[str, dict[str, set[str]]] = {}
-    for info in MANIFEST_FILES.values():
+    for info in DATA_MANIFEST_FILES.values():
         filename = info["filename"]
         json_path = js_dir / filename
         if not json_path.exists():

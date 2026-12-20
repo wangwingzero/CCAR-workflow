@@ -33,7 +33,13 @@ from .crawler import (
 )
 from .notifier import Notifier
 from .r2_uploader import R2Uploader
-from .storage import Storage, atomic_write_json, filter_by_days, JS_EXPORT_CONFIG
+from .storage import (
+    Storage,
+    atomic_write_json,
+    filter_by_days,
+    write_data_manifest,
+    JS_EXPORT_CONFIG,
+)
 
 
 DOWNLOAD_RETRY_FILENAME = "download_retry.json"
@@ -991,10 +997,15 @@ def main() -> int:
                 if js_summary:
                     summary_text = ", ".join(f"{name}={count}" for name, count in js_summary.items())
                     logger.info(f"JS sync complete: {summary_text}")
+                manifest = write_data_manifest(JS_DIR)
+                logger.info(
+                    f"Manifest updated: JS/manifest.json (totalCount={manifest['totalCount']})"
+                )
 
             # 5b. Upload JSON data to R2 for mini program hot-update
             if r2.enabled and not args.dry_run:
                 logger.info("Step 5b: Uploading JSON data to R2...")
+                expected_data_files = len(JS_EXPORT_CONFIG)
                 json_uploaded = 0
                 for cat_id, config in JS_EXPORT_CONFIG.items():
                     json_filename = config["filename"].replace(".js", ".json")
@@ -1007,6 +1018,25 @@ def main() -> int:
                             logger.info(f"JSON uploaded to R2: {r2_key}")
                         else:
                             logger.warning(f"JSON upload failed: {r2_key}")
+                manifest_local = JS_DIR / "manifest.json"
+                if json_uploaded == expected_data_files:
+                    if manifest_local.exists():
+                        manifest_r2_key = "data/v1/manifest.json"
+                        manifest_url = r2.upload_file(str(manifest_local), manifest_r2_key)
+                        if manifest_url:
+                            json_uploaded += 1
+                            logger.info(f"JSON uploaded to R2: {manifest_r2_key}")
+                        else:
+                            logger.warning(f"JSON upload failed: {manifest_r2_key}")
+                    else:
+                        logger.warning(
+                            f"Skipping data/v1/manifest.json upload: {manifest_local} not found"
+                        )
+                else:
+                    logger.warning(
+                        "Skipping data/v1/manifest.json upload because only "
+                        f"{json_uploaded}/{expected_data_files} data JSON files uploaded"
+                    )
                 logger.info(f"JSON data upload complete: {json_uploaded} files")
 
             # 6. Send notification

@@ -8,7 +8,7 @@
 - 新文件通知（邮件 / PushPlus / Telegram，默认只推送 13/14/15 三个专业分类；0 条心跳邮件会附一行“其他分类新增 N 条”摘要）
 - PDF 附件下载与 `{文号}{标题}.pdf` 规范化命名
 - Cloudflare R2 托管 + 小程序端 `JS/*.js`、`JS/*.json` 数据导出
-- 静态服务器数据发布（`data/v1/regulation.json` 等）
+- 静态服务器直接从 Cloudflare R2 拉取 `data/v1/{regulation,normative,specification,manifest}.json`（替代原 CI SSH 推送）
 - 状态文件提交回仓库，作为下一次增量的基线
 
 数据检索走两条通道取并集：CAAC 站内搜索接口（so-gov，多关键词 + 时间窗）
@@ -75,7 +75,7 @@ uv run python -m src.main --list-categories
   `EMAIL_SMTP_PORT`、`PUSHPLUS_TOKEN`、`TELEGRAM_BOT_TOKEN`、`TELEGRAM_CHAT_ID`
 - R2：`R2_WORKER_URL`、`R2_WORKER_SECRET`、`R2_DOMAIN`（三者齐全才启用）
 - 运行：`DAYS`、`NOTIFY_CATEGORIES`、`SO_GOV_DAYS`、`WAS5_DAYS`、`WAS5_MAX_PAGES`、`PLAYWRIGHT_TIMEOUT`
-- CI 额外使用 `STATIC_SSH_*`、`STATIC_ROOT` 发布静态 JSON
+- CI 通过 R2 上传 `data/v1/{regulation,normative,specification,manifest}.json`，静态服务器直接从 R2 拉取（原 `STATIC_SSH_*`、`STATIC_ROOT` SSH 推送步骤已退役）
 
 本地不要把凭据写进仓库；CI 使用 GitHub Secrets。
 

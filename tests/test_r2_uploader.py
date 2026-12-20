@@ -21,6 +21,15 @@ class _OkClient:
         return _OkResponse()
 
 
+class _RecordingClient:
+    def __init__(self):
+        self.calls = []
+
+    def put(self, url, **kwargs):
+        self.calls.append((url, kwargs))
+        return _OkResponse()
+
+
 class UploadDownloadsTests(unittest.TestCase):
     def _uploader(self, client=None) -> R2Uploader:
         uploader = object.__new__(R2Uploader)
@@ -101,6 +110,36 @@ class UploadDownloadsTests(unittest.TestCase):
             stored["regulation/doc.pdf"]["r2_url"],
         )
         self.assertEqual(local_size, stored["regulation/doc.pdf"]["file_size"])
+
+    def test_get_content_type_returns_json_utf8(self):
+        uploader = self._uploader()
+        self.assertEqual(
+            "application/json; charset=utf-8",
+            uploader._get_content_type("manifest.json"),
+        )
+        self.assertEqual(
+            "application/json; charset=utf-8",
+            uploader._get_content_type("JS/REGULATION.JSON"),
+        )
+
+    def test_upload_file_sends_json_content_type_header(self):
+        client = _RecordingClient()
+        uploader = self._uploader(client)
+        with tempfile.TemporaryDirectory() as tmp:
+            manifest_path = Path(tmp) / "manifest.json"
+            manifest_path.write_text('{"version": 1}\n', encoding="utf-8", newline="\n")
+
+            public_url = uploader.upload_file(str(manifest_path), "data/v1/manifest.json")
+
+        self.assertEqual("https://files.test/data/v1/manifest.json", public_url)
+        self.assertEqual(1, len(client.calls))
+        url, kwargs = client.calls[0]
+        self.assertEqual("https://worker.test/data/v1/manifest.json", url)
+        self.assertEqual(
+            "application/json; charset=utf-8",
+            kwargs["headers"]["Content-Type"],
+        )
+        self.assertEqual("secret", kwargs["headers"]["X-Auth-Token"])
 
 
 if __name__ == "__main__":

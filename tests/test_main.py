@@ -326,7 +326,9 @@ class NotifyCategoryFlowTests(unittest.TestCase):
         notifier = _FakeNotifier()
         notifier.sent = None
 
-        with mock.patch.object(src_main, "Storage", return_value=storage), \
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(src_main, "JS_DIR", Path(tmp) / "JS"), \
+             mock.patch.object(src_main, "Storage", return_value=storage), \
              mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
              mock.patch.object(src_main, "Notifier", lambda: notifier), \
              mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
@@ -374,7 +376,9 @@ class NotifyCategoryFlowTests(unittest.TestCase):
         notifier = _FakeNotifier()
         notifier.sent = None
 
-        with mock.patch.object(src_main, "Storage", return_value=storage), \
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(src_main, "JS_DIR", Path(tmp) / "JS"), \
+             mock.patch.object(src_main, "Storage", return_value=storage), \
              mock.patch.object(src_main, "CaacCrawler", lambda: _FakeCrawler(storage)), \
              mock.patch.object(src_main, "Notifier", lambda: notifier), \
              mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
@@ -478,7 +482,9 @@ class BaselineCategoryFlowTests(unittest.TestCase):
         notifier = _FakeNotifier()
         notifier.sent = None
 
-        with mock.patch.object(src_main, "Storage", return_value=storage), \
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(src_main, "JS_DIR", Path(tmp) / "JS"), \
+             mock.patch.object(src_main, "Storage", return_value=storage), \
              mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
              mock.patch.object(src_main, "Notifier", lambda: notifier), \
              mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
@@ -534,7 +540,9 @@ class NotifyUpdatedFlowTests(unittest.TestCase):
         notifier = _FakeNotifier()
         notifier.sent = None
 
-        with mock.patch.object(src_main, "Storage", return_value=storage), \
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(src_main, "JS_DIR", Path(tmp) / "JS"), \
+             mock.patch.object(src_main, "Storage", return_value=storage), \
              mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
              mock.patch.object(src_main, "Notifier", lambda: notifier), \
              mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
@@ -705,6 +713,95 @@ class UrlMigrationIntegrationTests(unittest.TestCase):
             self.assertEqual([self.OLD_URL], [row["url"] for row in reloaded.documents["13"]])
             js_rows = json.loads((js_dir / "regulation.json").read_text(encoding="utf-8"))
             self.assertEqual([self.OLD_URL], [row["url"] for row in js_rows])
+            self.assertFalse((js_dir / "manifest.json").exists())
+
+
+class ManifestAndR2JsonUploadTests(unittest.TestCase):
+    def _run_with_r2(self, js_dir: Path, fail_keys: set[str] | None = None):
+        from src.storage import _write_json_data
+
+        fail_keys = fail_keys or set()
+        upload_calls: list[tuple[str, str]] = []
+
+        class _RecordingR2:
+            enabled = True
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+            def upload_downloads(self, download_index, download_dir, r2_index_path):
+                return {}
+
+            def upload_file(self, local_path: str, r2_key: str):
+                upload_calls.append((local_path, r2_key))
+                if r2_key in fail_keys:
+                    return None
+                return f"https://files.test/{r2_key}"
+
+        storage = _FakeStorage("data/regulations.json", stored_categories=("13",))
+        storage.new_documents = {"13": [make_doc("https://example.test/13/new", "13")]}
+
+        def _sync_js(documents, target_js_dir, r2_url_map=None):
+            target = Path(target_js_dir)
+            _write_json_data(target / "regulation.json", [{"title": "R1"}])
+            _write_json_data(target / "normative.json", [{"title": "N1"}])
+            _write_json_data(target / "specification.json", [{"title": "S1"}, {"title": "S2"}])
+            return {"regulation.js": 1, "normative.js": 1, "specification.js": 2}
+
+        storage.sync_js_files = _sync_js
+        crawler = _FakeCrawler(storage)
+        notifier = _FakeNotifier()
+        notifier.sent = None
+
+        with mock.patch.object(src_main, "JS_DIR", js_dir), \
+             mock.patch.object(src_main, "Storage", return_value=storage), \
+             mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+             mock.patch.object(src_main, "Notifier", lambda: notifier), \
+             mock.patch.object(src_main, "R2Uploader", lambda: _RecordingR2()), \
+             mock.patch("sys.argv", ["main", "--notify", "0", "--no-download"]), \
+             mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+            exit_code = src_main.main()
+
+        self.assertEqual(0, exit_code)
+        return upload_calls
+
+    def test_step5_writes_manifest_and_step5b_uploads_manifest_last(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            js_dir = Path(tmp) / "JS"
+            upload_calls = self._run_with_r2(js_dir)
+
+            manifest_path = js_dir / "manifest.json"
+            self.assertTrue(manifest_path.is_file())
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            self.assertEqual(4, manifest["totalCount"])
+            self.assertEqual(
+                [
+                    "data/v1/regulation.json",
+                    "data/v1/normative.json",
+                    "data/v1/specification.json",
+                    "data/v1/manifest.json",
+                ],
+                [key for _, key in upload_calls],
+            )
+            self.assertEqual(str(manifest_path), upload_calls[-1][0])
+
+    def test_step5b_skips_manifest_upload_when_any_data_json_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            js_dir = Path(tmp) / "JS"
+            upload_calls = self._run_with_r2(js_dir, fail_keys={"data/v1/normative.json"})
+
+            self.assertTrue((js_dir / "manifest.json").is_file())
+            self.assertEqual(
+                [
+                    "data/v1/regulation.json",
+                    "data/v1/normative.json",
+                    "data/v1/specification.json",
+                ],
+                [key for _, key in upload_calls],
+            )
 
 
 if __name__ == "__main__":

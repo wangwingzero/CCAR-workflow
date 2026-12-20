@@ -1,4 +1,7 @@
+import hashlib
 import json
+import os
+import stat
 import tempfile
 import unittest
 from pathlib import Path
@@ -712,6 +715,91 @@ class ApplyUrlMigrationsTests(unittest.TestCase):
             )
             # Confirm JS file is LF only
             self.assertNotIn("\r\n", (js_dir / "normative.js").read_text(encoding="utf-8"))
+
+
+class WriteDataManifestTests(unittest.TestCase):
+    def test_writes_exact_schema_counts_sha256_lf_and_mode(self):
+        from src.storage import _write_json_data, write_data_manifest
+
+        with tempfile.TemporaryDirectory() as tmp:
+            js_dir = Path(tmp) / "JS"
+            _write_json_data(js_dir / "regulation.json", [{"title": "R1"}])
+            _write_json_data(js_dir / "normative.json", [{"title": "N1"}, {"title": "N2"}])
+            _write_json_data(js_dir / "specification.json", [])
+
+            chmod_calls = []
+            real_chmod = os.chmod
+
+            def _spy_chmod(path, mode):
+                chmod_calls.append((str(path), mode))
+                return real_chmod(path, mode)
+
+            with mock.patch("src.storage.os.chmod", side_effect=_spy_chmod):
+                manifest = write_data_manifest(js_dir)
+
+            manifest_path = js_dir / "manifest.json"
+            raw_text = manifest_path.read_text(encoding="utf-8")
+            self.assertNotIn("\r\n", raw_text)
+            self.assertTrue(raw_text.endswith("\n"))
+            self.assertEqual(manifest, json.loads(raw_text))
+            self.assertTrue(chmod_calls)
+            self.assertEqual(0o644, chmod_calls[-1][1])
+            if os.name != "nt":
+                self.assertEqual(0o644, stat.S_IMODE(manifest_path.stat().st_mode))
+
+            self.assertEqual(
+                ["version", "source", "lastUpdated", "basePath", "files", "totalCount"],
+                list(manifest.keys()),
+            )
+            self.assertEqual(1, manifest["version"])
+            self.assertEqual("CAAC", manifest["source"])
+            self.assertEqual("data/v1", manifest["basePath"])
+            self.assertRegex(manifest["lastUpdated"], r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
+            self.assertEqual(3, manifest["totalCount"])
+            self.assertEqual(
+                ["regulation", "normative", "specification"],
+                list(manifest["files"].keys()),
+            )
+
+            for key, label, filename, count in (
+                ("regulation", "民航规章", "regulation.json", 1),
+                ("normative", "规范性文件", "normative.json", 2),
+                ("specification", "标准规范", "specification.json", 0),
+            ):
+                entry = manifest["files"][key]
+                expected_sha = hashlib.sha256((js_dir / filename).read_bytes()).hexdigest()
+                self.assertEqual(
+                    {
+                        "label": label,
+                        "filename": filename,
+                        "path": f"data/v1/{filename}",
+                        "count": count,
+                        "sha256": expected_sha,
+                    },
+                    entry,
+                )
+
+    def test_handles_missing_files_and_non_list_json_gracefully(self):
+        from src.storage import write_data_manifest
+
+        with tempfile.TemporaryDirectory() as tmp:
+            js_dir = Path(tmp) / "JS"
+            js_dir.mkdir(parents=True)
+            non_list_path = js_dir / "regulation.json"
+            non_list_bytes = b'{"not": "a list"}\n'
+            non_list_path.write_bytes(non_list_bytes)
+
+            manifest = write_data_manifest(js_dir)
+
+            self.assertEqual(0, manifest["totalCount"])
+            self.assertEqual(0, manifest["files"]["regulation"]["count"])
+            self.assertEqual(
+                hashlib.sha256(non_list_bytes).hexdigest(),
+                manifest["files"]["regulation"]["sha256"],
+            )
+            for missing_key in ("normative", "specification"):
+                self.assertEqual(0, manifest["files"][missing_key]["count"])
+                self.assertEqual("", manifest["files"][missing_key]["sha256"])
 
 
 if __name__ == "__main__":

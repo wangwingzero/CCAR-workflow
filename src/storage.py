@@ -5,12 +5,13 @@ State Storage Module
 Manages persistent storage and change detection for document state.
 """
 
+import hashlib
 import json
 import os
 import re
 import tempfile
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Optional
 
@@ -41,6 +42,12 @@ JS_EXPORT_CONFIG = {
         "export_name": "standardData",
         "doc_type": "标准规范",
     },
+}
+
+DATA_MANIFEST_FILES = {
+    "regulation": {"label": "民航规章", "filename": "regulation.json"},
+    "normative": {"label": "规范性文件", "filename": "normative.json"},
+    "specification": {"label": "标准规范", "filename": "specification.json"},
 }
 
 TRACKED_CHANGE_FIELDS = (
@@ -555,6 +562,46 @@ def _write_json_data(file_path: Path, records: list[dict]) -> None:
         encoding="utf-8",
         newline="\n",
     )
+
+
+def write_data_manifest(js_dir: str | Path = "JS") -> dict:
+    """Build and atomically write ``manifest.json`` for the exported JSON files."""
+    js_path = Path(js_dir)
+    manifest = {
+        "version": 1,
+        "source": "CAAC",
+        "lastUpdated": datetime.now(timezone.utc)
+        .replace(microsecond=0)
+        .isoformat()
+        .replace("+00:00", "Z"),
+        "basePath": "data/v1",
+        "files": {},
+        "totalCount": 0,
+    }
+
+    for data_type, info in DATA_MANIFEST_FILES.items():
+        local_path = js_path / info["filename"]
+        records = []
+        sha256 = ""
+        if local_path.exists():
+            raw = local_path.read_bytes()
+            sha256 = hashlib.sha256(raw).hexdigest()
+            parsed = json.loads(raw.decode("utf-8"))
+            if isinstance(parsed, list):
+                records = parsed
+
+        count = len(records)
+        manifest["files"][data_type] = {
+            "label": info["label"],
+            "filename": info["filename"],
+            "path": f"data/v1/{info['filename']}",
+            "count": count,
+            "sha256": sha256,
+        }
+        manifest["totalCount"] += count
+
+    atomic_write_json(str(js_path / "manifest.json"), manifest)
+    return manifest
 
 
 def _build_regulation_record(doc: Document, doc_type: str, pdf_url: str = "") -> dict:

@@ -50,6 +50,7 @@ class R2Uploader:
         ".pdf": "application/pdf",
         ".doc": "application/msword",
         ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        ".json": "application/json; charset=utf-8",
         ".txt": "text/plain; charset=utf-8",
     }
 
