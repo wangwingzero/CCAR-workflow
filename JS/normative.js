@@ -1,5 +1,17 @@
 var data = [
   {
+    "title": "智慧民航建设试点典型实践案例",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_cf41c4813d65445e80452eeba4c73659.html",
+    "doc_type": "规范性文件",
+    "validity": "",
+    "sign_date": "2026年12月24日",
+    "publish_date": "2026年12月24日",
+    "doc_number": "",
+    "office_unit": "发展计划司",
+    "file_number": "",
+    "pdf_url": "https://flighttoolbox.hudawang.cn/normative/%E6%99%BA%E6%85%A7%E6%B0%91%E8%88%AA%E5%BB%BA%E8%AE%BE%E8%AF%95%E7%82%B9%E5%85%B8%E5%9E%8B%E5%AE%9E%E8%B7%B5%E6%A1%88%E4%BE%8B.pdf"
+  },
+  {
     "title": "民用航空油料供应企业适航批准书合格审定程序",
     "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_0754e0921bcd43cf9dc3e582389760d6.html",
     "doc_type": "规范性文件",
