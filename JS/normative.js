@@ -1,6 +1,18 @@
 var data = [
   {
-    "title": "智慧民航建设试点典型实践案例",
+    "title": "智慧民航建设试点典型实践案例——上海虹桥机场智慧提升旅客出行体验，协同打通三方业务壁垒试点项目",
+    "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_0b23748e461a42b9bba8cd3e1c4c462d.html",
+    "doc_type": "规范性文件",
+    "validity": "",
+    "sign_date": "2026年12月24日",
+    "publish_date": "2026年12月25日",
+    "doc_number": "",
+    "office_unit": "发展计划司",
+    "file_number": "",
+    "pdf_url": "https://flighttoolbox.hudawang.cn/normative/%E6%99%BA%E6%85%A7%E6%B0%91%E8%88%AA%E5%BB%BA%E8%AE%BE%E8%AF%95%E7%82%B9%E5%85%B8%E5%9E%8B%E5%AE%9E%E8%B7%B5%E6%A1%88%E4%BE%8B%E2%80%94%E2%80%94%E4%B8%8A%E6%B5%B7%E8%99%B9%E6%A1%A5%E6%9C%BA%E5%9C%BA%E6%99%BA%E6%85%A7%E6%8F%90%E5%8D%87%E6%97%85%E5%AE%A2%E5%87%BA%E8%A1%8C%E4%BD%93%E9%AA%8C%EF%BC%8C%E5%8D%8F%E5%90%8C%E6%89%93%E9%80%9A%E4%B8%89%E6%96%B9%E4%B8%9A%E5%8A%A1%E5%A3%81%E5%9E%92%E8%AF%95%E7%82%B9%E9%A1%B9%E7%9B%AE.pdf"
+  },
+  {
+    "title": "智慧民航建设试点典型实践案例——北京首都机场多主体协同航班地面保障全流程业务效能优化试点项目",
     "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/gfxwj/art/2026/art_cf41c4813d65445e80452eeba4c73659.html",
     "doc_type": "规范性文件",
     "validity": "",
