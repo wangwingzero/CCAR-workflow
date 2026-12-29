@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-25T23:01:42.665473",
+  "last_update": "2026-12-30T00:00:08.161420",
   "records": {
     "regulation/交通运输部令2025年第9号运输类旋翼航空器适航规定.pdf": {
       "r2_url": "https://flighttoolbox.hudawang.cn/regulation/%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8%E4%BB%A42025%E5%B9%B4%E7%AC%AC9%E5%8F%B7%E8%BF%90%E8%BE%93%E7%B1%BB%E6%97%8B%E7%BF%BC%E8%88%AA%E7%A9%BA%E5%99%A8%E9%80%82%E8%88%AA%E8%A7%84%E5%AE%9A.pdf",
@@ -12012,6 +12012,14 @@
     "other/关于民航局属有关企业2025年工资分配信息披露通知.pdf": {
       "r2_url": "https://flighttoolbox.hudawang.cn/other/%E5%85%B3%E4%BA%8E%E6%B0%91%E8%88%AA%E5%B1%80%E5%B1%9E%E6%9C%89%E5%85%B3%E4%BC%81%E4%B8%9A2025%E5%B9%B4%E5%B7%A5%E8%B5%84%E5%88%86%E9%85%8D%E4%BF%A1%E6%81%AF%E6%8A%AB%E9%9C%B2%E9%80%9A%E7%9F%A5.pdf",
       "file_size": 169332
+    },
+    "specification/MH_T 2022-2026民航安全管理体系要求.pdf": {
+      "r2_url": "https://flighttoolbox.hudawang.cn/specification/MH_T%202022-2026%E6%B0%91%E8%88%AA%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86%E4%BD%93%E7%B3%BB%E8%A6%81%E6%B1%82.pdf",
+      "file_size": 975026
+    },
+    "specification/MH_T 3040-2026民用航空重要网络和信息系统商用密码应用要求.pdf": {
+      "r2_url": "https://flighttoolbox.hudawang.cn/specification/MH_T%203040-2026%E6%B0%91%E7%94%A8%E8%88%AA%E7%A9%BA%E9%87%8D%E8%A6%81%E7%BD%91%E7%BB%9C%E5%92%8C%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E5%95%86%E7%94%A8%E5%AF%86%E7%A0%81%E5%BA%94%E7%94%A8%E8%A6%81%E6%B1%82.pdf",
+      "file_size": 941296
     }
   }
 }

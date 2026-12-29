@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "CAAC",
-  "lastUpdated": "2026-12-28T18:03:33Z",
+  "lastUpdated": "2026-12-29T16:00:08Z",
   "basePath": "data/v1",
   "files": {
     "regulation": {
@@ -22,9 +22,9 @@
       "label": "标准规范",
       "filename": "specification.json",
       "path": "data/v1/specification.json",
-      "count": 1169,
-      "sha256": "f568cef2fe73afcc0cf512e28e0b0ea7cd47430a2cbc58462f8593f17b14ad9f"
+      "count": 1171,
+      "sha256": "d6d8cfdc34d11fc1d57ffe3ec30a2e8fe9ba7eb4054db9b42d8466a5108220f5"
     }
   },
-  "totalCount": 2869
+  "totalCount": 2871
 }

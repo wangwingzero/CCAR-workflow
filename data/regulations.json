@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-29T02:03:40.721034",
+  "last_check": "2026-12-30T00:00:19.828741",
   "documents": {
     "9": [
       {
@@ -14822,6 +14822,32 @@
     ],
     "15": [
       {
+        "title": "民航安全管理体系要求",
+        "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_b0ae437833ba454fa702e09dae85a37b.html",
+        "category": "标准规范",
+        "category_id": "15",
+        "doc_number": "MH/T 2022-2026",
+        "office_unit": "航空器适航审定司",
+        "sign_date": "2026-12-25",
+        "publish_date": "2026-12-29",
+        "validity": "有效",
+        "pdf_url": "https://www.caac.gov.cn/cms_files/filemanager/2113174473/attach/202612/58206DC19D5073F9553CE1251772A8EA.pdf",
+        "has_pdf": true
+      },
+      {
+        "title": "民用航空重要网络和信息系统商用密码应用要求",
+        "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_02a8c46bf7104434b9839ed58b710b73.html",
+        "category": "标准规范",
+        "category_id": "15",
+        "doc_number": "MH/T 3040-2026",
+        "office_unit": "航空器适航审定司",
+        "sign_date": "2026-12-25",
+        "publish_date": "2026-12-29",
+        "validity": "有效",
+        "pdf_url": "https://www.caac.gov.cn/cms_files/filemanager/2113174473/attach/202612/4FEF462B3C8A01610EC49CDA57F2E484.pdf",
+        "has_pdf": true
+      },
+      {
         "title": "航空5G AeroMACS技术应用要求 场面滑行引导可视化服务",
         "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_75336a56225b4494ab325b1918aa2826.html",
         "category": "标准规范",
@@ -27502,6 +27528,28 @@
     }
   ],
   "standards": [
+    {
+      "title": "民航安全管理体系要求",
+      "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_b0ae437833ba454fa702e09dae85a37b.html",
+      "validity": "有效",
+      "doc_number": "MH/T 2022-2026",
+      "office_unit": "航空器适航审定司",
+      "doc_type": "standard",
+      "sign_date": "2026-12-25",
+      "publish_date": "2026-12-29",
+      "pdf_url": "https://www.caac.gov.cn/cms_files/filemanager/2113174473/attach/202612/58206DC19D5073F9553CE1251772A8EA.pdf"
+    },
+    {
+      "title": "民用航空重要网络和信息系统商用密码应用要求",
+      "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_02a8c46bf7104434b9839ed58b710b73.html",
+      "validity": "有效",
+      "doc_number": "MH/T 3040-2026",
+      "office_unit": "航空器适航审定司",
+      "doc_type": "standard",
+      "sign_date": "2026-12-25",
+      "publish_date": "2026-12-29",
+      "pdf_url": "https://www.caac.gov.cn/cms_files/filemanager/2113174473/attach/202612/4FEF462B3C8A01610EC49CDA57F2E484.pdf"
+    },
     {
       "title": "航空5G AeroMACS技术应用要求 场面滑行引导可视化服务",
       "url": "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_75336a56225b4494ab325b1918aa2826.html",

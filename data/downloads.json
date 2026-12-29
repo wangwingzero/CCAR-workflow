@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-29T02:03:33.152458",
+  "last_update": "2026-12-30T00:00:02.694302",
   "records": {
     "https://www.caac.gov.cn/xxgk/fdzdgknr/zcjd/art/2025/art_912153093.html": {
       "relative_path": "regulation/解读丨《正常类旋翼航空器适航规定》.txt",
@@ -7200,6 +7200,14 @@
     "https://www.caac.gov.cn/xxgk/fdzdgknr/zcjd/art/2026/art_67732aa8388a4eddb77f94921d9e6a72.html": {
       "relative_path": "other/解读丨《运输机场专业工程施工重大事故隐患判定标准》.txt",
       "updated_at": "2026-12-29T02:03:33.152440"
+    },
+    "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_b0ae437833ba454fa702e09dae85a37b.html": {
+      "relative_path": "specification/MH_T 2022-2026民航安全管理体系要求.pdf",
+      "updated_at": "2026-12-29T23:59:35.992549"
+    },
+    "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_02a8c46bf7104434b9839ed58b710b73.html": {
+      "relative_path": "specification/MH_T 3040-2026民用航空重要网络和信息系统商用密码应用要求.pdf",
+      "updated_at": "2026-12-30T00:00:02.694273"
     }
   }
 }
