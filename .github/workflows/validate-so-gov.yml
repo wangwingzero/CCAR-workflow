@@ -90,6 +90,12 @@ jobs:
           days = max(int(os.environ.get("DAYS", "3")), 30)
           print(f"jpaas smoke window days = {days}")
 
+          def flatten(value, limit=None) -> str:
+              text = str(value if value is not None else "")
+              if limit is not None and len(text) > limit:
+                  text = text[:limit] + "..."
+              return text.replace("%", "%25").replace("\r", " ").replace("\n", " ").strip()
+
           def raw_probe():
               try:
                   from src import jpaas_api
@@ -111,7 +117,7 @@ jobs:
                       url,
                       params=params,
                       headers={
-                          "Referer": "https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/index.html",
+                          "Referer": "https://www.caac.gov.cn/xxgk/index.html",
                           "User-Agent": "Mozilla/5.0 Chrome/120.0",
                       },
                       timeout=25,
@@ -122,13 +128,16 @@ jobs:
               except Exception as probe_exc:
                   print("RAW jpaas probe failed:", repr(probe_exc))
 
+          core_ids = ("13", "14", "15")
           targets = [
               ("13", "民航规章"),
               ("14", "规范性文件"),
+              ("15", "标准规范"),
               ("9", "通知公告"),
           ]
           total = 0
           errors = []
+          tree_issues = []
           with JpaasListFetcher() as fetcher:
               for cid, name in targets:
                   t0 = time.monotonic()
@@ -143,19 +152,61 @@ jobs:
 
                   elapsed = time.monotonic() - t0
                   total += len(items)
-                  extra = ""
+                  raw_count = fetcher.last_raw_counts.get(cid, 0)
+                  extra = f" | raw_page1_rows={raw_count}"
                   if cid == "13":
                       ccar_count = sum(1 for x in items if "CCAR-" in (x.doc_number or "").upper())
-                      extra = f" | contains CCAR-: {ccar_count > 0} ({ccar_count}/{len(items)})"
+                      extra += (
+                          f" | reg_list_ok={fetcher.last_reg_list_ok}"
+                          f" (rows={fetcher.last_reg_list_rows})"
+                          f" | contains CCAR-: {ccar_count > 0} ({ccar_count}/{len(items)})"
+                      )
                   print(f"\n[{cid}] {name}: {len(items)} items in {elapsed:.2f}s{extra}")
                   for item in items[:5]:
                       print(f"  {item.publish_date or '-'} | {item.doc_number or '-'} | {item.title[:50]} | {item.url[:80]}")
 
+                  if cid in core_ids and raw_count <= 0:
+                      msg = f"signal-A raw_page1_rows={raw_count} (expected > 0)"
+                      print(f"  ERROR [{cid}] {name}: {msg}")
+                      errors.append((cid, name, msg))
+
+                  if cid == "13" and raw_count > 0 and fetcher.last_reg_list_ok is not True:
+                      reg_err = fetcher.last_reg_list_error or "last_reg_list_ok is not True"
+                      print(f"  ERROR [13] 民航规章: 民航规章_list check failed — {reg_err}")
+                      errors.append((cid, name, f"reg_list failed: {reg_err}"))
+
+              try:
+                  tree_issues = fetcher.check_sidebar_trees(["13", "14", "15"])
+              except Exception as exc:
+                  print(f"\nSidebar tree check raised unexpectedly: {exc!r}")
+                  traceback.print_exc()
+                  print(f"::warning::[tree_fetch_failed] sidebar tree check exception: {flatten(exc, limit=500)}")
+                  tree_issues = []
+
+          if tree_issues:
+              print(f"\nSidebar tree warnings ({len(tree_issues)}):")
+              has_key_alert = False
+              for issue in tree_issues:
+                  code = flatten(getattr(issue, "code", ""))
+                  cat_name = flatten(getattr(issue, "category_name", "") or getattr(issue, "category_id", ""))
+                  summary = flatten(getattr(issue, "summary", ""))
+                  detail = flatten(getattr(issue, "detail", ""), limit=500)
+                  marker = ""
+                  if code in ("tree_key_missing", "tree_key_empty"):
+                      has_key_alert = True
+                      marker = "[CRITICAL-TREE-KEY] "
+                  print(f"  {marker}[{code}] {cat_name}: {summary} | {detail}")
+                  print(f"::warning::{marker}[{code}] {cat_name}: {summary} | {detail}")
+              if has_key_alert:
+                  print("!!! 醒目预警: 检测到 tree_key_missing 或 tree_key_empty，官网左侧目录树结构可能已变化 !!!")
+          else:
+              print("\nSidebar tree check: OK (no warnings)")
+
           if errors or total == 0:
-              print(f"\njpaas smoke FAILED (errors={len(errors)}, total={total})")
+              print(f"\njpaas smoke FAILED (errors={len(errors)}, total={total}, tree_warnings={len(tree_issues)})")
               raw_probe()
               sys.exit(1)
-          print(f"\njpaas smoke PASSED (total={total})")
+          print(f"\njpaas smoke PASSED (total={total}, tree_warnings={len(tree_issues)})")
           PY
 
       - name: Live smoke test - search API

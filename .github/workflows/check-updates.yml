@@ -160,6 +160,10 @@ jobs:
           EMAIL_PASS: ${{ secrets.EMAIL_PASS }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           EMAIL_SENDER: ${{ secrets.EMAIL_SENDER }}
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+
+          # Core category health check report (read by the post-commit gate)
+          HEALTH_REPORT_PATH: ${{ runner.temp }}/caac-health-report.json
 
           # Notification - PushPlus
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
@@ -203,6 +207,10 @@ jobs:
 
           if [ "${{ github.event.inputs.repair_metadata }}" = "true" ]; then
             CMD+=(--repair-metadata)
+          fi
+
+          if [ -n "$HEALTH_REPORT_PATH" ]; then
+            CMD+=(--health-report "$HEALTH_REPORT_PATH")
           fi
 
           echo "Running: ${CMD[*]}"
@@ -366,6 +374,81 @@ jobs:
             echo "❌ Could not push state update after 3 attempts" >&2
             exit 1
           fi
+
+      - name: Check core category health
+        if: success() && github.event.inputs.backfill_r2 != 'true' && github.event.inputs.repair_metadata != 'true'
+        env:
+          HEALTH_REPORT_PATH: ${{ runner.temp }}/caac-health-report.json
+        run: |
+          uv run python - <<'PY'
+          import json
+          import os
+          import sys
+          from pathlib import Path
+
+          def flatten(value, limit=None) -> str:
+              text = str(value if value is not None else "")
+              if limit is not None and len(text) > limit:
+                  text = text[:limit] + "..."
+              return text.replace("%", "%25").replace("\r", " ").replace("\n", " ").strip()
+
+          report_path = Path(os.environ["HEALTH_REPORT_PATH"])
+          if not report_path.is_file():
+              print(f"::warning::Health report not found: {flatten(report_path)}")
+              print("Health report file was not generated; skipping core category health gate.")
+              sys.exit(0)
+
+          try:
+              report = json.loads(report_path.read_text(encoding="utf-8"))
+          except (OSError, json.JSONDecodeError) as exc:
+              print(f"::error::Failed to read health report ({flatten(report_path)}): {flatten(exc, limit=500)}")
+              sys.exit(1)
+
+          if not isinstance(report, dict):
+              print(f"::error::Invalid health report format (expected JSON object): {flatten(report_path)}")
+              sys.exit(1)
+
+          warnings = report.get("warnings") or []
+          errors = report.get("errors") or []
+
+          for item in warnings:
+              if isinstance(item, dict):
+                  code = flatten(item.get("code"))
+                  cat_name = flatten(item.get("category_name") or item.get("category_id"))
+                  summary = flatten(item.get("summary"))
+                  detail = flatten(item.get("detail"), limit=500)
+                  print(f"::warning::[{code}] {cat_name}: {summary} | {detail}")
+              else:
+                  print(f"::warning::{flatten(item, limit=500)}")
+
+          for item in errors:
+              if isinstance(item, dict):
+                  code = flatten(item.get("code"))
+                  cat_name = flatten(item.get("category_name") or item.get("category_id"))
+                  summary = flatten(item.get("summary"))
+                  detail = flatten(item.get("detail"), limit=500)
+                  print(f"::error::[{code}] {cat_name}: {summary} | {detail}")
+              else:
+                  print(f"::error::{flatten(item, limit=500)}")
+
+          print(
+              "Core category health summary: "
+              f"checked_categories={report.get('checked_categories', [])}, "
+              f"page_id_used={report.get('page_id_used', '')}, "
+              f"page_id_refreshed={report.get('page_id_refreshed', False)}, "
+              f"error_count={report.get('error_count', len(errors))}, "
+              f"warning_count={report.get('warning_count', len(warnings))}"
+          )
+
+          if errors:
+              print("Core category health check FAILED due to signal-A error(s).")
+              sys.exit(1)
+          if warnings:
+              print("Core category health check passed with signal-B warning(s).")
+          else:
+              print("Core category health check PASSED (all core categories healthy).")
+          sys.exit(0)
+          PY
 
       - name: Upload downloaded files
         if: always()
