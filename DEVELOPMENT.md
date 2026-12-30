@@ -218,7 +218,7 @@ The accompanying `.json` file contains the same array for direct HTTP loading;
    directly from R2 (legacy CI SSH push step and `STATIC_SSH_*` secrets retired)
 6. commit `data/` + `JS/` — **only when
    `github.repository == 'wangwingzero/CCAR-workflow'`**; forks skip this step
-   (see *Fork Workflow* below)
+   and should keep scheduled Actions disabled (see *Fork Workflow* below)
 7. upload `downloads/` as an artifact and prune old workflow runs
 
 `.github/workflows/validate-so-gov.yml` checks `classify_url` (both legacy and
@@ -284,9 +284,17 @@ The `Commit state update` step is therefore guarded:
         if: github.repository == 'wangwingzero/CCAR-workflow'
 ```
 
-A fork runs the crawl, uploads the artifact, and skips the commit, so it always
-stays fast-forwardable. To pull it up to date **discard** the fork's own state
-commits instead of merging them:
+Skipping `Commit state update` keeps a fork fast-forwardable by preventing
+branch divergence, **but** if the fork keeps scheduled Actions enabled, its
+`data/regulations.json` stays permanently frozen at the sync date. Because the
+crawler uses a 30-day lookback window for categories 13/14/15 (14 days for the
+remaining categories), a frozen state causes the same documents within the
+window to be repeatedly treated as "new" and emailed every day.
+
+Therefore, forks should keep scheduled Actions **disabled**. If you need email
+updates, add subscriber addresses to the upstream repository's `EMAIL_TO` Secret
+(comma-separated). To pull a diverged fork up to date, **discard** its own
+state commits instead of merging them:
 
 ```bash
 gh repo sync <owner>/CCAR-workflow --source wangwingzero/CCAR-workflow --force

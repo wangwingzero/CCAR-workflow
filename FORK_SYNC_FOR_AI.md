@@ -119,13 +119,14 @@ git ls-remote https://github.com/wangwingzero/CCAR-workflow.git main # 上游的
 ```
 
 两个 SHA 不同 → 确认需要同步，继续往下执行；相同 → 已经一致，可以跳过第 3 节（重置），
-但仍要执行第 2 节（停 Actions），否则下一次 cron 又会分叉。
+但仍要执行第 2 节（停 Actions 并保持禁用），否则下一次 cron 会继续分叉，或因 state 冻结导致每日重复发邮件。
 
 ---
 
-## 2. 操作一：先停掉 fork 的定时任务（顺序不能颠倒）
+## 2. 操作一：先停掉 fork 的定时任务（顺序不能颠倒，同步后保持禁用）
 
-> 若不停，同步完当天（或次日北京时间 15:25）又会被它自己写分叉。
+> 若不停，同步前旧版代码每天会继续写分叉；拿到上游守卫后若仍开启，会因 state 冻结导致每日重复发邮件。
+> 停用 Actions 后**不要在同步完成后重新开启**。
 
 **方式 A（网页，推荐给对方本人点一次）**
 `https://github.com/sunwocd/CCAR-workflow/settings/actions` → 选 **Disable actions**。
@@ -257,9 +258,9 @@ curl -sL "https://raw.githubusercontent.com/sunwocd/CCAR-workflow/main/src/searc
 
 ---
 
-## 5. 操作四：确认以后不会再分叉（上游已加防护）
+## 5. 操作四：确认拿到守卫，并保持 fork 的 Actions 禁用
 
-### 上游已经在代码层面修掉了根因
+### 守卫只防分叉，不防重复发邮件
 
 上游 `wangwingzero/CCAR-workflow` 的 `.github/workflows/check-updates.yml` 里，`Commit state update`
 这一步已经加了仓库名守卫：
@@ -272,12 +273,15 @@ curl -sL "https://raw.githubusercontent.com/sunwocd/CCAR-workflow/main/src/searc
 ```
 
 含义：**只有上游自己会提交 state；任何 fork 跑同一个 workflow 都会跳过这一步**（`github.repository`
-在 fork 里是 `sunwocd/CCAR-workflow`，条件为假）。所以只要 fork 同步到包含该守卫的版本，就**自动变成只读跟随**，
-不需要手工注释任何步骤。
+在 fork 里是 `sunwocd/CCAR-workflow`，条件为假）。这确实阻止了 fork 提交 state 造成分支分叉。
 
-### 因此操作四只剩"确认"这一件事
+⚠️ **但不要因此重新开启 fork 的每日定时 Actions**：一旦 fork 开启定时 Actions，跳过 `Commit state update`
+会让 fork 内的 `data/regulations.json` **永久冻结在同步当日**；而爬虫对 13/14/15 分类采用 **30 天**回溯窗
+（其余分类 **14 天**），冻结的 state 会让窗口内的同一批文件**每天都被重复判定为“新增”并重复发邮件**。
 
-同步完成后（此时 Actions 仍处于第 2 节所设的 disabled 状态），按顺序做：
+### 因此操作四的正确做法
+
+同步完成后（此时 Actions 仍处于第 2 节所设的 disabled 状态），按以下顺序处理：
 
 1. **确认 fork 拿到了守卫**：
 
@@ -287,23 +291,9 @@ curl -sL "https://raw.githubusercontent.com/sunwocd/CCAR-workflow/main/.github/w
 # 期望：输出 1 行（带行号）
 ```
 
-2. **重新启用 Actions**（此时已安全）：
-
-```bash
-gh api -X PUT repos/sunwocd/CCAR-workflow/actions/permissions -F enabled=true
-```
-
-   或在网页 `Settings → Actions → General` 选 **Allow all actions**。
-
-3. **手动跑一次验证**（可选但推荐）：
-
-```bash
-gh workflow run check-updates.yml --repo sunwocd/CCAR-workflow -f days=1 -f notify=0
-```
-
-   跑完后检查该 run 的日志里 **`Commit state update` 这一步应当是 skipped**，
-   并且 `https://github.com/wangwingzero/CCAR-workflow/compare/main...sunwocd:main` 仍然显示
-   `identical ahead=0 behind=0`。
+2. **保持 fork 的 Actions 为禁用状态（不要重新启用）**。
+   如需日常接收更新通知，正确方式是将收件邮箱加入上游主仓 `wangwingzero/CCAR-workflow` 的
+   `EMAIL_TO` Secret（支持英文逗号 `,` 分隔多收件人，由上游统一推送）。
 
 ### 若上面第 1 条确认失败（fork 版本里没有守卫）
 
@@ -317,6 +307,7 @@ gh workflow run check-updates.yml --repo sunwocd/CCAR-workflow -f days=1 -f noti
 
 ### 禁止项
 
+- **不要**重新启用 fork 的定时 Actions——跳过 `Commit state update` 会让 state 永久冻结，导致 14–30 天回溯窗口内的文件每天重复发邮件。
 - **不要**手工注释 fork 里的 `Commit state update` 步骤——上游守卫已覆盖，手工改只会引入新分叉。
 - **不要**给 fork 配置 `repo-sync/github-sync` 之类的自动同步 workflow：它与本仓库的每日 state 提交会互相打架。
 
@@ -348,5 +339,5 @@ gh run view <run-id> --repo wangwingzero/CCAR-workflow --log | grep -i "Commit s
 ## 7. 一句话总结给人类
 
 > fork 会分叉，是因为它自己也在每天提交自动生成的 state 文件，而上游同样在写同一批文件，双方数据必然冲突。
-> 上游现在已加守卫（只有 `wangwingzero/CCAR-workflow` 才提交 state），所以给 fork 的正确做法是：
-> **停 Actions → `gh repo sync --force` 把 main 硬重置为上游 → 验证 17/28/29 脏数据清零 → 重新启用 Actions**。
+> 上游守卫只阻止了 fork 提交 state 造成分叉；若 fork 仍开定时 Actions，`data/regulations.json` 会永久冻结并导致窗口内文件每天重复发邮件。
+> 所以给 fork 的正确做法是：**停 Actions（并保持禁用）→ `gh repo sync --force` 把 main 硬重置为上游 → 验证 17/28/29 脏数据清零 → 需接收邮件推送时改由上游主仓 `EMAIL_TO` 统一抄送/群发**。

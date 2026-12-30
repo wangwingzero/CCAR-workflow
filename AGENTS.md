@@ -11,7 +11,9 @@
 - `tests/` holds `unittest` tests (`test_*.py`).
 - `.github/workflows/check-updates.yml` defines the scheduled GitHub Actions job; `validate-so-gov.yml` validates the search-API integration.
   The `Commit state update` step is guarded by `github.repository == 'wangwingzero/CCAR-workflow'`, so
-  forks run the crawl but never commit state — see DEVELOPMENT.md → *Fork Workflow*.
+  forks skip state commits; forks should **keep scheduled Actions disabled** (otherwise the frozen state causes
+  daily duplicate email notifications, and multi-recipient subscriptions should use upstream `EMAIL_TO`) — see
+  DEVELOPMENT.md → *Fork Workflow*.
 
 ## Build, Test, and Development Commands
 
