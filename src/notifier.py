@@ -16,7 +16,7 @@ from email.mime.application import MIMEApplication
 from email.mime.base import MIMEBase
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
-from email.utils import formataddr
+from email.utils import format_datetime, formataddr
 from pathlib import Path
 from typing import Literal, Optional
 
@@ -183,10 +183,14 @@ class Notifier:
         
         # Support multiple recipients (comma-separated)
         recipients = [addr.strip() for addr in self.email_to.split(",") if addr.strip()]
+        if not recipients:
+            raise ValueError("Email configuration incomplete")
         
         msg["From"] = formataddr((Header(self.email_sender, "utf-8").encode(), self.email_user))
         msg["To"] = ", ".join(recipients)
         msg["Subject"] = Header(title, "utf-8")
+        beijing_tz = timezone(timedelta(hours=8))
+        msg["Date"] = format_datetime(datetime.now(beijing_tz))
         
         if self.email_smtp_host:
             smtp_server = self.email_smtp_host

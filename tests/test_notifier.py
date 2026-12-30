@@ -1,4 +1,9 @@
+import email
+import os
 import unittest
+from datetime import timedelta
+from email.utils import parsedate_to_datetime
+from unittest.mock import patch
 
 from src.crawler import Document
 from src.notifier import Notifier
@@ -91,6 +96,65 @@ class OtherCategorySummaryTests(unittest.TestCase):
 
         self.assertNotIn("其他分类新增", plain)
         self.assertNotIn("其他分类新增", html)
+
+
+class EmailSendingTests(unittest.TestCase):
+    """_send_email sets required headers and validates parsed recipients."""
+
+    def test_send_email_sets_beijing_rfc2822_date_header(self):
+        env = {
+            "EMAIL_USER": "sender@example.test",
+            "EMAIL_PASS": "test-password",
+            "EMAIL_TO": "reader@example.test",
+        }
+        with patch.dict(os.environ, env, clear=True), patch(
+            "smtplib.SMTP_SSL"
+        ) as mock_smtp:
+            server = mock_smtp.return_value.__enter__.return_value
+            Notifier()._send_email("测试主题", "测试正文")
+
+        mock_smtp.assert_called_once()
+        server.sendmail.assert_called_once()
+        raw_message = server.sendmail.call_args.args[2]
+        parsed = email.message_from_string(raw_message)
+        self.assertIsNotNone(parsed["Date"])
+        parsed_dt = parsedate_to_datetime(parsed["Date"])
+        self.assertEqual(timedelta(hours=8), parsed_dt.utcoffset())
+
+    def test_send_email_strips_multiple_recipients_and_trailing_comma(self):
+        env = {
+            "EMAIL_USER": "sender@example.test",
+            "EMAIL_PASS": "test-password",
+            "EMAIL_TO": " alice@example.test , bob@example.test , ",
+        }
+        with patch.dict(os.environ, env, clear=True), patch(
+            "smtplib.SMTP_SSL"
+        ) as mock_smtp:
+            server = mock_smtp.return_value.__enter__.return_value
+            Notifier()._send_email("测试主题", "测试正文")
+
+        server.sendmail.assert_called_once()
+        sender, recipients, raw_message = server.sendmail.call_args.args
+        parsed = email.message_from_string(raw_message)
+        self.assertEqual("sender@example.test", sender)
+        self.assertEqual(
+            ["alice@example.test", "bob@example.test"], recipients
+        )
+        self.assertEqual("alice@example.test, bob@example.test", parsed["To"])
+
+    def test_send_email_rejects_whitespace_and_commas_only_recipients(self):
+        env = {
+            "EMAIL_USER": "sender@example.test",
+            "EMAIL_PASS": "test-password",
+            "EMAIL_TO": " , , ",
+        }
+        with patch.dict(os.environ, env, clear=True), patch(
+            "smtplib.SMTP_SSL"
+        ) as mock_smtp:
+            with self.assertRaises(ValueError):
+                Notifier()._send_email("测试主题", "测试正文")
+
+        mock_smtp.assert_not_called()
 
 
 if __name__ == "__main__":
