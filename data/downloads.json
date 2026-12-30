@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-30T00:00:02.694302",
+  "last_update": "2026-12-30T23:28:43.039141",
   "records": {
     "https://www.caac.gov.cn/xxgk/fdzdgknr/zcjd/art/2025/art_912153093.html": {
       "relative_path": "regulation/解读丨《正常类旋翼航空器适航规定》.txt",
@@ -7208,6 +7208,14 @@
     "https://www.caac.gov.cn/xxgk/fdzdgknr/bzgf/xybz/art/2026/art_02a8c46bf7104434b9839ed58b710b73.html": {
       "relative_path": "specification/MH_T 3040-2026民用航空重要网络和信息系统商用密码应用要求.pdf",
       "updated_at": "2026-12-30T00:00:02.694273"
+    },
+    "https://www.caac.gov.cn/xxgk/fdzdgknr/zfgw/art/2016/art_1484372008.html": {
+      "relative_path": "other/民用航空空中交通通信导航监视设备使用许可目录.pdf",
+      "updated_at": "2026-12-30T23:28:36.657199"
+    },
+    "http://www.caac.gov.cn/cms_files/filemanager/2113174473/caachistory/XXGK/XXGK/ZFGW/201602/P020260409497176432819.pdf": {
+      "relative_path": "other/民用航空空中交通通信导航监视设备使用许可目录.pdf.pdf",
+      "updated_at": "2026-12-30T23:28:43.039114"
     }
   }
 }
