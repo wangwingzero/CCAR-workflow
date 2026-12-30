@@ -21,7 +21,14 @@ from loguru import logger
 from patchright.sync_api import sync_playwright
 
 from .search_api import SoGovSearch, SearchHit, SearchBannedError, classify_url, UNCLASSIFIED
-from .jpaas_api import JPAAS_CATEGORY_KEYS, JpaasListFetcher
+from .jpaas_api import (
+    CORE_CATEGORY_NAMES,
+    CORE_GUARDED_CATEGORIES,
+    CrawlHealthReport,
+    HealthIssue,
+    JPAAS_CATEGORY_KEYS,
+    JpaasListFetcher,
+)
 
 # CAAC website configuration
 BASE_URL = "https://www.caac.gov.cn"
@@ -364,6 +371,7 @@ class CaacCrawler:
         # Detail pages fetched for metadata are reused by the download step,
         # so each new document costs one page load instead of two.
         self._detail_html_by_url: dict[str, str] = {}
+        self.last_health_report: CrawlHealthReport = CrawlHealthReport()
 
     def _get_http_client(self) -> httpx.Client:
         """Get HTTP client (lazy loading)"""
@@ -689,10 +697,18 @@ class CaacCrawler:
         source-wide error logs a WARNING and returns whatever rows succeeded so
         the so-gov fallback can keep the run alive.
         """
-        categories = [cid for cid in JPAAS_CATEGORY_KEYS if cid in wanted]
+        core_first = [cid for cid in ("13", "14", "15") if cid in wanted and cid in JPAAS_CATEGORY_KEYS]
+        other_cats = [cid for cid in JPAAS_CATEGORY_KEYS if cid in wanted and cid not in CORE_GUARDED_CATEGORIES]
+        categories = core_first + other_cats
         if not categories:
+            self.last_health_report = CrawlHealthReport()
             return []
+        report = CrawlHealthReport(
+            checked_categories=[cid for cid in ("13", "14", "15") if cid in wanted]
+        )
+        self.last_health_report = report
         hits: list[SearchHit] = []
+        handled_core: set[str] = set()
         fetcher = None
         try:
             fetcher = JpaasListFetcher()
@@ -703,7 +719,72 @@ class CaacCrawler:
                     items = fetcher.fetch_recent(category_id, days=window)
                 except Exception as error:  # noqa: BLE001 - keep other categories and so-gov alive
                     logger.warning(f"[jpaas] list fetch failed for category {category_id}: {error}")
+                    if category_id in CORE_GUARDED_CATEGORIES:
+                        handled_core.add(category_id)
+                        cat_name = CORE_CATEGORY_NAMES.get(
+                            category_id, CATEGORIES.get(category_id, category_id)
+                        )
+                        report.add_issue(
+                            HealthIssue(
+                                severity="error",
+                                code="list_fetch_failed",
+                                category_id=category_id,
+                                category_name=cat_name,
+                                summary=f"{cat_name}({category_id}) 列表接口拉取失败",
+                                detail=f"category_id={category_id} window={window}d: {error}",
+                            )
+                        )
                     continue
+                if category_id in CORE_GUARDED_CATEGORIES:
+                    raw_counts = getattr(fetcher, "last_raw_counts", None)
+                    if (
+                        isinstance(raw_counts, dict)
+                        and category_id in raw_counts
+                        and raw_counts[category_id] == 0
+                    ):
+                        cat_name = CORE_CATEGORY_NAMES.get(
+                            category_id, CATEGORIES.get(category_id, category_id)
+                        )
+                        report.add_issue(
+                            HealthIssue(
+                                severity="error",
+                                code="list_empty_raw",
+                                category_id=category_id,
+                                category_name=cat_name,
+                                summary=f"{cat_name}({category_id}) 首包过滤前解析为 0 条",
+                                detail=(
+                                    f"category_id={category_id} "
+                                    f"keys={JPAAS_CATEGORY_KEYS.get(category_id, ())} "
+                                    "raw_page1_total=0"
+                                ),
+                            )
+                        )
+                    if category_id == "13" and getattr(fetcher, "last_reg_list_ok", None) is False:
+                        reg_error = str(getattr(fetcher, "last_reg_list_error", "") or "").strip()
+                        reg_rows = getattr(fetcher, "last_reg_list_rows", 0)
+                        cat_name = CORE_CATEGORY_NAMES.get("13", "民航规章")
+                        if reg_error:
+                            report.add_issue(
+                                HealthIssue(
+                                    severity="error",
+                                    code="reg_list_failed",
+                                    category_id="13",
+                                    category_name=cat_name,
+                                    summary=f"{cat_name}(13) 规章元数据列表接口拉取失败",
+                                    detail=f"tagId=民航规章_list: {reg_error}",
+                                )
+                            )
+                        else:
+                            report.add_issue(
+                                HealthIssue(
+                                    severity="error",
+                                    code="reg_list_empty",
+                                    category_id="13",
+                                    category_name=cat_name,
+                                    summary=f"{cat_name}(13) 规章元数据列表返回异常或空表",
+                                    detail=f"tagId=民航规章_list: rows={reg_rows}, valid_metadata=False",
+                                )
+                            )
                 logger.info(
                     f"[jpaas] category {CATEGORIES.get(category_id, category_id)} "
                     f"(ID: {category_id}): {len(items)} items in last {window} day(s)"
@@ -722,11 +803,68 @@ class CaacCrawler:
                             category_id=item.category_id or category_id,
                         )
                     )
+                if category_id in CORE_GUARDED_CATEGORIES:
+                    handled_core.add(category_id)
+            if report.checked_categories:
+                if callable(getattr(fetcher, "check_sidebar_trees", None)):
+                    try:
+                        tree_issues = fetcher.check_sidebar_trees(report.checked_categories)
+                        for issue in tree_issues:
+                            report.add_issue(issue)
+                    except Exception as tree_error:  # noqa: BLE001 - keep crawl alive
+                        report.add_issue(
+                            HealthIssue(
+                                severity="warning",
+                                code="tree_fetch_failed",
+                                category_id="",
+                                category_name="侧边栏栏目树",
+                                summary="侧边栏栏目树巡检异常",
+                                detail=str(tree_error),
+                            )
+                        )
+                pid = getattr(fetcher, "page_id", None)
+                if isinstance(pid, str) and pid:
+                    report.page_id_used = pid
+                if getattr(fetcher, "_page_id_refreshed", False) is True:
+                    report.page_id_refreshed = True
+                    report.add_issue(
+                        HealthIssue(
+                            severity="warning",
+                            code="page_id_drifted",
+                            category_id="",
+                            category_name="核心栏目接口",
+                            summary=f"JPAAS pageId 已漂移并自动切换至 {report.page_id_used}",
+                            detail=f"page_id_used={report.page_id_used}",
+                        )
+                    )
         except Exception as error:  # noqa: BLE001 - keep so-gov fallback alive
             logger.warning(f"[jpaas] list source unavailable: {error}")
+            for category_id in report.checked_categories:
+                if category_id in handled_core:
+                    continue
+                cat_name = CORE_CATEGORY_NAMES.get(
+                    category_id, CATEGORIES.get(category_id, category_id)
+                )
+                report.add_issue(
+                    HealthIssue(
+                        severity="error",
+                        code="list_fetch_failed",
+                        category_id=category_id,
+                        category_name=cat_name,
+                        summary=f"{cat_name}({category_id}) 列表源不可用",
+                        detail=f"jpaas list source unavailable: {error}",
+                    )
+                )
         finally:
             if fetcher is not None:
                 fetcher.close()
+
+        if report.has_errors:
+            codes = ", ".join(f"{i.category_id or '-'}:{i.code}" for i in report.errors)
+            logger.error(f"[jpaas] core health check ERRORS ({len(report.errors)}): {codes}")
+        if report.has_warnings:
+            codes = ", ".join(f"{i.category_id or '-'}:{i.code}" for i in report.warnings)
+            logger.warning(f"[jpaas] core health check WARNINGS ({len(report.warnings)}): {codes}")
         return hits
 
     def fetch_all_categories(
@@ -748,6 +886,7 @@ class CaacCrawler:
         Returns:
             {category_id: [Document, ...]}
         """
+        self.last_health_report = CrawlHealthReport()
         if category_ids is None:
             category_ids = list(CATEGORIES.keys())
         wanted = set(category_ids)

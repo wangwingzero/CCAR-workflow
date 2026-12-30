@@ -14,7 +14,7 @@ from src.crawler import (
     parse_detail_metadata,
     strip_attachment_extension,
 )
-from src.jpaas_api import JpaasItem
+from src.jpaas_api import HealthIssue, JpaasItem
 from src.search_api import SearchBannedError, SearchHit
 
 
@@ -569,6 +569,11 @@ class JpaasListHitFetchTests(unittest.TestCase):
         crawler = CaacCrawler()
         with mock.patch("src.crawler.JpaasListFetcher", side_effect=RuntimeError("down")):
             self.assertEqual([], crawler._fetch_jpaas_list_hits({"13"}, days=7))
+        self.assertTrue(crawler.last_health_report.has_errors)
+        self.assertEqual(
+            [("13", "list_fetch_failed")],
+            [(i.category_id, i.code) for i in crawler.last_health_report.errors],
+        )
 
     def test_converts_items_into_hits_with_category_and_window(self):
         seen_windows = {}
@@ -601,6 +606,169 @@ class JpaasListHitFetchTests(unittest.TestCase):
         self.assertEqual("CCAR-141-R4", by_cat["13"].doc_number)
         self.assertEqual("有效", by_cat["13"].validity)
         self.assertEqual("2026-12-16", by_cat["13"].doc_date)
+        self.assertFalse(crawler.last_health_report.has_issues)
+
+    def test_populates_health_report_for_signal_a_and_b_issues(self):
+        class HealthySignalFakeFetcher:
+            page_id = "DriftedPageId123"
+            _page_id_refreshed = True
+            last_raw_counts = {"13": 5, "14": 0, "15": 2}
+            last_reg_list_ok = False
+            last_reg_list_rows = 0
+            last_reg_list_error = "HTTP 503"
+
+            def fetch_recent(self, category_id, days=None):
+                if category_id == "15":
+                    raise RuntimeError("boom 15")
+                return []
+
+            def check_sidebar_trees(self, guarded_categories):
+                return [
+                    HealthIssue(
+                        severity="warning",
+                        code="tree_key_empty",
+                        category_id="14",
+                        category_name="规范性文件",
+                        summary="计数归零",
+                        detail="key=7 infoNum=0",
+                    )
+                ]
+
+            def close(self):
+                pass
+
+        crawler = CaacCrawler()
+        with mock.patch("src.crawler.JpaasListFetcher", return_value=HealthySignalFakeFetcher()):
+            crawler._fetch_jpaas_list_hits({"13", "14", "15"}, days=7)
+
+        report = crawler.last_health_report
+        self.assertEqual("DriftedPageId123", report.page_id_used)
+        self.assertTrue(report.page_id_refreshed)
+        self.assertEqual(["13", "14", "15"], report.checked_categories)
+        self.assertEqual(
+            {("13", "reg_list_failed"), ("14", "list_empty_raw"), ("15", "list_fetch_failed")},
+            {(i.category_id, i.code) for i in report.errors},
+        )
+        self.assertEqual(
+            {("", "page_id_drifted"), ("14", "tree_key_empty")},
+            {(i.category_id, i.code) for i in report.warnings},
+        )
+
+    def test_populates_reg_list_empty_and_tree_check_exception(self):
+        class RegEmptyAndTreeErrorFetcher:
+            page_id = "DOezZMFu10VTHYdG98M94"
+            _page_id_refreshed = False
+            last_raw_counts = {"13": 2}
+            last_reg_list_ok = False
+            last_reg_list_rows = 0
+            last_reg_list_error = ""
+
+            def fetch_recent(self, category_id, days=None):
+                return []
+
+            def check_sidebar_trees(self, guarded_categories):
+                raise RuntimeError("tree timeout")
+
+            def close(self):
+                pass
+
+        crawler = CaacCrawler()
+        with mock.patch("src.crawler.JpaasListFetcher", return_value=RegEmptyAndTreeErrorFetcher()):
+            crawler._fetch_jpaas_list_hits({"13"}, days=7)
+
+        report = crawler.last_health_report
+        self.assertEqual([("13", "reg_list_empty")], [(i.category_id, i.code) for i in report.errors])
+        self.assertEqual([("", "tree_fetch_failed")], [(i.category_id, i.code) for i in report.warnings])
+
+    def test_sidebar_tree_triggered_drift_and_core_category_priority(self):
+        fetch_order = []
+
+        class TreeDriftFetcher:
+            def __init__(self):
+                self.page_id = "DOezZMFu10VTHYdG98M94"
+                self._page_id_refreshed = False
+                self.last_raw_counts = {}
+
+            def fetch_recent(self, category_id, days=None):
+                fetch_order.append(category_id)
+                self.last_raw_counts[category_id] = 1
+                return []
+
+            def check_sidebar_trees(self, guarded_categories):
+                self.page_id = "NEW_PID_777"
+                self._page_id_refreshed = True
+                return []
+
+            def close(self):
+                pass
+
+        crawler = CaacCrawler()
+        with mock.patch("src.crawler.JpaasListFetcher", return_value=TreeDriftFetcher()):
+            crawler._fetch_jpaas_list_hits({"9", "10", "13", "14", "15"}, days=7)
+
+        self.assertEqual(["13", "14", "15", "9", "10"], fetch_order)
+        report = crawler.last_health_report
+        self.assertEqual("NEW_PID_777", report.page_id_used)
+        self.assertTrue(report.page_id_refreshed)
+        self.assertEqual([("", "page_id_drifted")], [(i.category_id, i.code) for i in report.warnings])
+
+    def test_magic_mock_fetcher_does_not_false_positive_drift(self):
+        fake_fetcher = mock.MagicMock()
+        fake_fetcher.fetch_recent.return_value = []
+        fake_fetcher.check_sidebar_trees.return_value = []
+
+        crawler = CaacCrawler()
+        with mock.patch("src.crawler.JpaasListFetcher", return_value=fake_fetcher):
+            crawler._fetch_jpaas_list_hits({"13"}, days=7)
+
+        report = crawler.last_health_report
+        self.assertFalse(report.page_id_refreshed)
+        self.assertIsInstance(report.page_id_used, str)
+        self.assertEqual([], report.warnings)
+
+    def test_outer_exception_only_reports_unhandled_core_categories(self):
+        class LateOuterErrorFetcher:
+            def __init__(self):
+                self.last_raw_counts = {}
+
+            def fetch_recent(self, category_id, days=None):
+                self.last_raw_counts[category_id] = 1
+                if category_id == "13":
+                    return []
+                if category_id == "14":
+                    raise RuntimeError("inner boom 14")
+                return [
+                    JpaasItem(title="ok", url="https://www.caac.gov.cn/15.html", category_id="15")
+                ]
+
+            def close(self):
+                pass
+
+        crawler = CaacCrawler()
+        with (
+            mock.patch("src.crawler.JpaasListFetcher", return_value=LateOuterErrorFetcher()),
+            mock.patch("src.crawler.SearchHit", side_effect=RuntimeError("outer hit boom")),
+        ):
+            crawler._fetch_jpaas_list_hits({"13", "14", "15"}, days=7)
+
+        self.assertEqual(
+            {("14", "list_fetch_failed"), ("15", "list_fetch_failed")},
+            {(i.category_id, i.code) for i in crawler.last_health_report.errors},
+        )
+
+    def test_fetch_all_categories_resets_health_report_each_run(self):
+        crawler = CaacCrawler()
+        crawler.last_health_report.add_issue(
+            HealthIssue("error", "list_empty_raw", "13", "民航规章", "stale", "old")
+        )
+        with (
+            mock.patch.object(crawler, "_fetch_jpaas_list_hits", return_value=[]),
+            mock.patch("src.crawler.SoGovSearch") as sogov_cls,
+        ):
+            sogov_cls.return_value.__enter__.return_value.search_recent.return_value = []
+            crawler.fetch_all_categories(category_ids=["9"], days=7)
+
+        self.assertFalse(crawler.last_health_report.has_issues)
 
 
 class FetchDetailHtmlFallbackTests(unittest.TestCase):

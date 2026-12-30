@@ -12,13 +12,14 @@
 
 from __future__ import annotations
 
+import html as html_lib
 import json
 import random
 import re
 import time
-from dataclasses import dataclass
-from datetime import date, timedelta
-from typing import Optional
+from dataclasses import asdict, dataclass, field
+from datetime import date, datetime, timedelta, timezone
+from typing import Iterable, Optional
 from urllib.parse import urljoin
 
 import httpx
@@ -29,6 +30,8 @@ from .search_api import normalize_caac_url
 from .was5_api import normalize_date
 
 BASE_URL = "https://www.caac.gov.cn"
+XXGK_INDEX_URL = "https://www.caac.gov.cn/xxgk/index.html"
+DEFAULT_PAGE_ID = "DOezZMFu10VTHYdG98M94"
 JPAAS_UNIT_URL = "https://www.caac.gov.cn/api-gateway/jpaas-publish-server/front/page/build/unit"
 # 注意官方接口参数拼写就是 "bulidstatic"，不可改为 "buildstatic"
 JPAAS_BASE_PARAMS: dict[str, str] = {
@@ -37,7 +40,7 @@ JPAAS_BASE_PARAMS: dict[str, str] = {
     "tplSetId": "amnivboUaoS4g1mqd2u8A",
     "pageType": "column",
     "editType": "null",
-    "pageId": "bM9vZhCHZxG2o47yi2M4p",
+    "pageId": DEFAULT_PAGE_ID,
     "unitType": "ajax-xxgk",
 }
 JPAAS_CATEGORY_KEYS: dict[str, tuple[str, ...]] = {
@@ -67,7 +70,16 @@ JPAAS_CATEGORY_KEYS: dict[str, tuple[str, ...]] = {
 
 TAG_COMBINATION = "组配分类list"
 TAG_REGULATION = "民航规章_list"
-DEFAULT_REFERER = "https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/index.html"
+TAG_COMBINATION_TREE = "组配分类子栏目"
+TAG_POLICY_TREE = "政策文件主题分类子栏目"
+CORE_GUARDED_CATEGORIES = frozenset({"13", "14", "15"})
+CORE_CATEGORY_NAMES = {
+    "13": "民航规章",
+    "14": "规范性文件",
+    "15": "标准规范",
+}
+DEFAULT_REFERER = XXGK_INDEX_URL
+BEIJING_TZ = timezone(timedelta(hours=8))
 DEFAULT_TIMEOUT = 25.0
 DEFAULT_MAX_PAGES = 10
 DEFAULT_REG_MAX_PAGES = 30
@@ -75,6 +87,153 @@ UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 )
+
+
+@dataclass
+class HealthIssue:
+    """Single health diagnostic finding for core guarded categories."""
+
+    severity: str
+    code: str
+    category_id: str
+    category_name: str
+    summary: str
+    detail: str
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
+class CrawlHealthReport:
+    """Aggregated health report for core guarded categories (13/14/15)."""
+
+    checked_categories: list[str] = field(default_factory=list)
+    page_id_used: str = DEFAULT_PAGE_ID
+    page_id_refreshed: bool = False
+    issues: list[HealthIssue] = field(default_factory=list)
+
+    @property
+    def errors(self) -> list[HealthIssue]:
+        return [issue for issue in self.issues if issue.severity == "error"]
+
+    @property
+    def warnings(self) -> list[HealthIssue]:
+        return [issue for issue in self.issues if issue.severity == "warning"]
+
+    @property
+    def has_errors(self) -> bool:
+        return any(issue.severity == "error" for issue in self.issues)
+
+    @property
+    def has_warnings(self) -> bool:
+        return any(issue.severity == "warning" for issue in self.issues)
+
+    @property
+    def has_issues(self) -> bool:
+        return bool(self.issues)
+
+    def add_issue(self, issue: HealthIssue) -> None:
+        key = (issue.severity, issue.code, issue.category_id, issue.detail)
+        for existing in self.issues:
+            if (existing.severity, existing.code, existing.category_id, existing.detail) == key:
+                return
+        self.issues.append(issue)
+
+    def to_dict(self) -> dict:
+        error_items = self.errors
+        warning_items = self.warnings
+        return {
+            "checked_at": datetime.now(BEIJING_TZ).isoformat(timespec="seconds"),
+            "checked_categories": list(self.checked_categories),
+            "page_id_used": self.page_id_used,
+            "page_id_refreshed": self.page_id_refreshed,
+            "has_errors": bool(error_items),
+            "has_warnings": bool(warning_items),
+            "error_count": len(error_items),
+            "warning_count": len(warning_items),
+            "errors": [item.to_dict() for item in error_items],
+            "warnings": [item.to_dict() for item in warning_items],
+        }
+
+
+def extract_page_id_from_xxgk_html(html: str) -> str:
+    """从 ``/xxgk/index.html`` 的 ``queryData`` 属性中提取 JPAAS ``pageId``。"""
+    if not isinstance(html, str) or not html:
+        return ""
+    fallback = ""
+    for match in re.finditer(r"""queryData\s*=\s*(["'])(.*?)\1""", html, flags=re.S | re.I):
+        block = match.group(2)
+        normalized = html_lib.unescape(block)
+        pid_match = re.search(
+            r"""(?<![A-Za-z0-9_-])pageId(?![A-Za-z0-9_-])(?:\\?["'])?\s*[:=]\s*(?:\\?["'])?([A-Za-z0-9_-]+)""",
+            normalized,
+        )
+        if not pid_match:
+            continue
+        candidate = pid_match.group(1).strip()
+        if not candidate or candidate.lower() in {"null", "none", "undefined"}:
+            continue
+        if TAG_COMBINATION in normalized or TAG_REGULATION in normalized:
+            return candidate
+        if not fallback:
+            fallback = candidate
+    return fallback
+
+
+def parse_sidebar_tree(html: str) -> dict[str, dict]:
+    """解析左侧栏 ``var treeStr = '...'`` 树形 JSON，返回 ``{key: {title, infoNum, enable}}``。"""
+    if not isinstance(html, str) or not html:
+        return {}
+    match = re.search(r"""var\s+treeStr\s*=\s*(['"])(.*?)\1""", html, flags=re.S)
+    if not match:
+        return {}
+    raw_text = match.group(2)
+    try:
+        parsed = json.loads(raw_text)
+    except (ValueError, TypeError):
+        try:
+            parsed = json.loads(raw_text.replace("#", '"'))
+        except (ValueError, TypeError):
+            return {}
+
+    nodes: dict[str, dict] = {}
+
+    def _walk(item) -> None:
+        if isinstance(item, list):
+            for child in item:
+                _walk(child)
+            return
+        if not isinstance(item, dict):
+            return
+        raw_key = item.get("key")
+        key = str(raw_key).strip() if raw_key is not None else ""
+        if key and key != "0":
+            raw_num = item.get("infoNum")
+            if isinstance(raw_num, bool) or raw_num is None:
+                info_num = 0
+            else:
+                try:
+                    info_num = int(raw_num)
+                except (ValueError, TypeError, OverflowError):
+                    info_num = 0
+            raw_enable = item.get("enable", True)
+            if isinstance(raw_enable, str):
+                enable = raw_enable.strip().lower() not in {"false", "0", "no", "off", ""}
+            else:
+                enable = bool(raw_enable)
+            nodes[key] = {
+                "title": str(item.get("title") or "").strip(),
+                "infoNum": info_num,
+                "enable": enable,
+            }
+        children = item.get("children")
+        if isinstance(children, list):
+            for child in children:
+                _walk(child)
+
+    _walk(parsed)
+    return nodes
 
 
 @dataclass
@@ -212,6 +371,13 @@ class JpaasListFetcher:
         self.max_delay = max_delay
         self._client = client
         self._has_requested = False
+        self.page_id = JPAAS_BASE_PARAMS["pageId"]
+        self._page_id_refreshed = False
+        self._page_id_refresh_attempted = False
+        self.last_raw_counts: dict[str, int] = {}
+        self.last_reg_list_ok: Optional[bool] = None
+        self.last_reg_list_rows: int = 0
+        self.last_reg_list_error: str = ""
 
     def __enter__(self) -> "JpaasListFetcher":
         return self
@@ -242,10 +408,62 @@ class JpaasListFetcher:
         high = max(low, self.max_delay)
         time.sleep(random.uniform(low, high))
 
-    def _fetch_unit_html(self, tag_id: str, param_json: dict, retries: int = 3) -> str:
+    def _refresh_page_id(self) -> Optional[str]:
+        if self._page_id_refresh_attempted:
+            return None
+        self._page_id_refresh_attempted = True
+        try:
+            response = None
+            for attempt in range(1, 3):
+                self._pace()
+                try:
+                    response = self.client.get(XXGK_INDEX_URL)
+                    self._has_requested = True
+                    break
+                except httpx.TransportError as exc:
+                    self._has_requested = True
+                    if attempt >= 2:
+                        logger.warning(f"[jpaas] refresh pageId transport error: {exc}")
+                        return None
+                    logger.warning(
+                        f"[jpaas] transient transport error refreshing pageId "
+                        f"(attempt {attempt}/2): {exc}; retrying..."
+                    )
+                    time.sleep(attempt * 1.0)
+            if response is None or getattr(response, "status_code", 0) != 200:
+                status = getattr(response, "status_code", None)
+                logger.warning(f"[jpaas] refresh pageId failed: HTTP {status}")
+                return None
+            html_text = getattr(response, "text", "")
+            if not isinstance(html_text, str):
+                html_text = ""
+            new_id = extract_page_id_from_xxgk_html(html_text)
+            if new_id and new_id != self.page_id:
+                old_id = self.page_id
+                self.page_id = new_id
+                self._page_id_refreshed = True
+                logger.warning(f"[jpaas] pageId drifted: {old_id} -> {new_id}, retrying with new pageId")
+                return new_id
+            return None
+        except Exception as exc:  # noqa: BLE001 - refresh must never mask original failure
+            logger.warning(f"[jpaas] refresh pageId error: {exc}")
+            return None
+
+    def _fetch_unit_html(
+        self,
+        tag_id: str,
+        param_json: Optional[dict] = None,
+        retries: int = 3,
+        include_unit_type: bool = True,
+        allow_page_id_refresh: bool = True,
+    ) -> str:
         params = dict(JPAAS_BASE_PARAMS)
+        params["pageId"] = self.page_id
+        if not include_unit_type:
+            params.pop("unitType", None)
         params["tagId"] = tag_id
-        params["paramJson"] = json.dumps(param_json, ensure_ascii=False)
+        if param_json is not None:
+            params["paramJson"] = json.dumps(param_json, ensure_ascii=False)
         last_error: Optional[Exception] = None
         response = None
         for attempt in range(1, max(1, retries) + 1):
@@ -267,16 +485,42 @@ class JpaasListFetcher:
         if response is None:
             raise last_error or RuntimeError(f"jpaas unit failed for tagId={tag_id}")
 
+        def _retry_if_refreshed() -> Optional[str]:
+            if allow_page_id_refresh and self._refresh_page_id():
+                return self._fetch_unit_html(
+                    tag_id,
+                    param_json=param_json,
+                    retries=retries,
+                    include_unit_type=include_unit_type,
+                    allow_page_id_refresh=False,
+                )
+            return None
+
         if response.status_code != 200:
+            retried = _retry_if_refreshed()
+            if retried is not None:
+                return retried
             raise RuntimeError(f"jpaas unit HTTP {response.status_code} for tagId={tag_id}")
 
-        payload = response.json()
+        try:
+            payload = response.json()
+        except ValueError as exc:
+            retried = _retry_if_refreshed()
+            if retried is not None:
+                return retried
+            raise RuntimeError(f"jpaas unit invalid JSON for tagId={tag_id}: {exc}") from exc
         if not isinstance(payload, dict) or not payload.get("success"):
+            retried = _retry_if_refreshed()
+            if retried is not None:
+                return retried
             msg = payload.get("message", "") if isinstance(payload, dict) else ""
             raise RuntimeError(f"jpaas unit rejected for tagId={tag_id}: {msg or 'success=false'}")
 
         data = payload.get("data")
         if not isinstance(data, dict) or not isinstance(data.get("html"), str):
+            retried = _retry_if_refreshed()
+            if retried is not None:
+                return retried
             raise RuntimeError(f"jpaas unit missing data.html for tagId={tag_id}")
         return data["html"]
 
@@ -291,6 +535,37 @@ class JpaasListFetcher:
             ),
         }
 
+    def _probe_regulation_list(self) -> None:
+        """淡季近 30 天无新规章时轻探测一次 ``民航规章_list`` 首包。"""
+        self.last_reg_list_error = ""
+        try:
+            html = self._fetch_unit_html(
+                TAG_REGULATION,
+                {"pageNo": 1, "pageSize": 5, "search": "{}"},
+            )
+            rows = parse_regulation_rows(html)
+            if not rows and self._refresh_page_id():
+                html = self._fetch_unit_html(
+                    TAG_REGULATION,
+                    {"pageNo": 1, "pageSize": 5, "search": "{}"},
+                    allow_page_id_refresh=False,
+                )
+                rows = parse_regulation_rows(html)
+        except Exception as error:  # noqa: BLE001 - health probe must not fail the run
+            self.last_reg_list_ok = False
+            self.last_reg_list_rows = 0
+            self.last_reg_list_error = str(error)
+            logger.warning(f"[jpaas] regulation list probe failed: {error}")
+            return
+
+        self.last_reg_list_rows = len(rows)
+        has_meta = any(row.doc_number or row.validity for row in rows)
+        self.last_reg_list_ok = bool(rows and has_meta)
+        if not self.last_reg_list_ok:
+            logger.warning(
+                f"[jpaas] regulation list probe returned invalid page 1: rows={len(rows)}, has_meta={has_meta}"
+            )
+
     def _merge_regulation_metadata(
         self,
         collected: dict[str, JpaasItem],
@@ -302,6 +577,9 @@ class JpaasListFetcher:
         matched_urls: set[str] = set()
         seen_urls: set[str] = set()
         reg_page_size = max(page_size, 20)
+        self.last_reg_list_ok = None
+        self.last_reg_list_rows = 0
+        self.last_reg_list_error = ""
 
         for page in range(1, max_pages + 1):
             try:
@@ -310,10 +588,48 @@ class JpaasListFetcher:
                     {"pageNo": page, "pageSize": reg_page_size, "search": "{}"},
                 )
             except Exception as error:  # noqa: BLE001 - 保留已抓到的组配列表条目
-                logger.warning(f"[jpaas] regulation list page {page} failed: {error}")
-                break
+                if page == 1 and self._refresh_page_id():
+                    try:
+                        html = self._fetch_unit_html(
+                            TAG_REGULATION,
+                            {"pageNo": 1, "pageSize": reg_page_size, "search": "{}"},
+                            allow_page_id_refresh=False,
+                        )
+                    except Exception as retry_error:  # noqa: BLE001
+                        self.last_reg_list_ok = False
+                        self.last_reg_list_rows = 0
+                        self.last_reg_list_error = str(retry_error)
+                        logger.warning(f"[jpaas] regulation list page 1 failed after refresh: {retry_error}")
+                        break
+                else:
+                    if page == 1:
+                        self.last_reg_list_ok = False
+                        self.last_reg_list_rows = 0
+                        self.last_reg_list_error = str(error)
+                    logger.warning(f"[jpaas] regulation list page {page} failed: {error}")
+                    break
 
             rows = parse_regulation_rows(html)
+            if page == 1 and not rows and self._refresh_page_id():
+                try:
+                    html = self._fetch_unit_html(
+                        TAG_REGULATION,
+                        {"pageNo": 1, "pageSize": reg_page_size, "search": "{}"},
+                        allow_page_id_refresh=False,
+                    )
+                    rows = parse_regulation_rows(html)
+                except Exception as retry_error:  # noqa: BLE001
+                    self.last_reg_list_ok = False
+                    self.last_reg_list_rows = 0
+                    self.last_reg_list_error = str(retry_error)
+                    logger.warning(f"[jpaas] regulation list page 1 retry failed: {retry_error}")
+                    break
+
+            if page == 1:
+                self.last_reg_list_rows = len(rows)
+                has_meta = any(row.doc_number or row.validity for row in rows)
+                self.last_reg_list_ok = bool(rows and has_meta)
+
             if not rows:
                 break
 
@@ -340,6 +656,89 @@ class JpaasListFetcher:
             if stop_on_short_page and _is_short_page(len(rows), reg_page_size):
                 break
 
+    def check_sidebar_trees(self, guarded_categories: Iterable[str]) -> list[HealthIssue]:
+        """信号 B：校验左侧栏两棵栏目树中核心分类节点的存在性与计数。"""
+        guarded_set = set(guarded_categories)
+        targets = [cid for cid in ("13", "14", "15") if cid in guarded_set]
+        if not targets:
+            return []
+
+        issues: list[HealthIssue] = []
+        merged_nodes: dict[str, dict] = {}
+        all_trees_ok = True
+
+        for tag_id in (TAG_COMBINATION_TREE, TAG_POLICY_TREE):
+            try:
+                html = self._fetch_unit_html(
+                    tag_id,
+                    param_json=None,
+                    include_unit_type=False,
+                )
+            except Exception as error:  # noqa: BLE001 - continue checking remaining tree
+                all_trees_ok = False
+                issues.append(
+                    HealthIssue(
+                        severity="warning",
+                        code="tree_fetch_failed",
+                        category_id="",
+                        category_name="侧边栏栏目树",
+                        summary=f"侧边栏栏目树「{tag_id}」拉取失败",
+                        detail=f"tagId={tag_id}: {error}",
+                    )
+                )
+                continue
+
+            nodes = parse_sidebar_tree(html)
+            if not nodes:
+                all_trees_ok = False
+                issues.append(
+                    HealthIssue(
+                        severity="warning",
+                        code="tree_fetch_failed",
+                        category_id="",
+                        category_name="侧边栏栏目树",
+                        summary=f"侧边栏栏目树「{tag_id}」解析为空",
+                        detail=f"tagId={tag_id}: parsed 0 sidebar nodes",
+                    )
+                )
+                continue
+
+            for key, node in nodes.items():
+                if key not in merged_nodes or node["infoNum"] > merged_nodes[key]["infoNum"]:
+                    merged_nodes[key] = node
+
+        for cid in targets:
+            category_name = CORE_CATEGORY_NAMES.get(cid, cid)
+            for key in JPAAS_CATEGORY_KEYS.get(cid, ()):
+                node = merged_nodes.get(key)
+                if node is None:
+                    if all_trees_ok:
+                        issues.append(
+                            HealthIssue(
+                                severity="warning",
+                                code="tree_key_missing",
+                                category_id=cid,
+                                category_name=category_name,
+                                summary=f"{category_name}({cid}) 侧边栏节点 key={key} 缺失",
+                                detail=f"category_id={cid} key={key} not found in sidebar trees",
+                            )
+                        )
+                    continue
+                info_num = node.get("infoNum", 0)
+                if info_num <= 0:
+                    issues.append(
+                        HealthIssue(
+                            severity="warning",
+                            code="tree_key_empty",
+                            category_id=cid,
+                            category_name=category_name,
+                            summary=f"{category_name}({cid}) 侧边栏节点 key={key} 计数归零",
+                            detail=f"category_id={cid} key={key} title={node.get('title', '')} infoNum={info_num}",
+                        )
+                    )
+
+        return issues
+
     def fetch_recent(
         self,
         category_id: str,
@@ -352,11 +751,18 @@ class JpaasListFetcher:
         if not keys:
             return []
 
+        self.last_raw_counts.pop(category_id, None)
+        if category_id == "13":
+            self.last_reg_list_ok = None
+            self.last_reg_list_rows = 0
+            self.last_reg_list_error = ""
+
         cutoff = ""
         if days is not None and days > 0:
             cutoff = (_today() - timedelta(days=days)).isoformat()
         page_limit = max_pages if max_pages is not None and max_pages > 0 else DEFAULT_MAX_PAGES
         collected: dict[str, JpaasItem] = {}
+        raw_page1_total = 0
 
         for key in keys:
             seen_for_key: set[str] = set()
@@ -366,6 +772,20 @@ class JpaasListFetcher:
                     self._combination_param(key, page, page_size),
                 )
                 rows = parse_combination_rows(html, category_id)
+                if (
+                    page == 1
+                    and not rows
+                    and category_id in CORE_GUARDED_CATEGORIES
+                    and self._refresh_page_id()
+                ):
+                    html = self._fetch_unit_html(
+                        TAG_COMBINATION,
+                        self._combination_param(key, 1, page_size),
+                        allow_page_id_refresh=False,
+                    )
+                    rows = parse_combination_rows(html, category_id)
+                if page == 1:
+                    raw_page1_total += len(rows)
                 if not rows:
                     break
 
@@ -398,16 +818,21 @@ class JpaasListFetcher:
                 if not dated and page >= 2:
                     break
 
-        if category_id == "13" and collected:
-            reg_limit = (
-                max_pages if max_pages is not None and max_pages > 0 else DEFAULT_REG_MAX_PAGES
-            )
-            self._merge_regulation_metadata(
-                collected,
-                page_size=page_size,
-                max_pages=reg_limit,
-                stop_on_short_page=True,
-            )
+        self.last_raw_counts[category_id] = raw_page1_total
+
+        if category_id == "13":
+            if collected:
+                reg_limit = (
+                    max_pages if max_pages is not None and max_pages > 0 else DEFAULT_REG_MAX_PAGES
+                )
+                self._merge_regulation_metadata(
+                    collected,
+                    page_size=page_size,
+                    max_pages=reg_limit,
+                    stop_on_short_page=True,
+                )
+            elif raw_page1_total > 0:
+                self._probe_regulation_list()
 
         items = list(collected.values())
         items.sort(key=lambda item: item.publish_date, reverse=True)
