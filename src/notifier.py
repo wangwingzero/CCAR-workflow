@@ -26,6 +26,38 @@ from loguru import logger
 from .crawler import Document, generate_filename, CATEGORIES
 
 
+def _get_health_field(obj, key: str, default=""):
+    """Read a field from either a dict or an attribute-bearing object."""
+    if isinstance(obj, dict):
+        return obj.get(key, default)
+    return getattr(obj, key, default)
+
+
+def _extract_health_issues(health_report) -> tuple[list[dict], list[dict]]:
+    """Normalize errors/warnings from a CrawlHealthReport-like object or dict."""
+    if not health_report:
+        return [], []
+
+    def _normalize_items(items, default_severity: str) -> list[dict]:
+        if not isinstance(items, (list, tuple)):
+            return []
+        normalized: list[dict] = []
+        for item in items:
+            normalized.append({
+                "severity": str(_get_health_field(item, "severity", default_severity) or default_severity),
+                "code": str(_get_health_field(item, "code", "") or ""),
+                "category_id": str(_get_health_field(item, "category_id", "") or ""),
+                "category_name": str(_get_health_field(item, "category_name", "") or ""),
+                "summary": str(_get_health_field(item, "summary", "") or ""),
+                "detail": str(_get_health_field(item, "detail", "") or ""),
+            })
+        return normalized
+
+    errors = _normalize_items(_get_health_field(health_report, "errors", []), "error")
+    warnings = _normalize_items(_get_health_field(health_report, "warnings", []), "warning")
+    return errors, warnings
+
+
 class Notifier:
     """Notification manager"""
 
@@ -34,6 +66,7 @@ class Notifier:
         self.email_user = os.getenv("EMAIL_USER")
         self.email_pass = os.getenv("EMAIL_PASS")
         self.email_to = os.getenv("EMAIL_TO") or self.email_user
+        self.alert_email_to = os.getenv("ALERT_EMAIL_TO")
         self.email_sender = os.getenv("EMAIL_SENDER", "CAAC 文件监控")
         # SMTP host/port: explicit override falls back to smtp.<domain>:465 (SSL)
         self.email_smtp_host = os.getenv("EMAIL_SMTP_HOST")
@@ -132,9 +165,11 @@ class Notifier:
         content: str,
         msg_type: Literal["text", "html"] = "text",
         attachments: Optional[list[str]] = None,
+        to_addrs: Optional[str] = None,
     ):
         """Send email notification"""
-        if not self.email_user or not self.email_pass or not self.email_to:
+        target_to = to_addrs if to_addrs is not None else self.email_to
+        if not self.email_user or not self.email_pass or not target_to:
             raise ValueError("Email configuration incomplete")
         
         msg = MIMEMultipart("mixed")
@@ -182,7 +217,7 @@ class Notifier:
                     logger.warning(f"Failed to add attachment {file_path}: {e}")
         
         # Support multiple recipients (comma-separated)
-        recipients = [addr.strip() for addr in self.email_to.split(",") if addr.strip()]
+        recipients = [addr.strip() for addr in target_to.split(",") if addr.strip()]
         if not recipients:
             raise ValueError("Email configuration incomplete")
         
@@ -290,6 +325,7 @@ class Notifier:
         max_docs_per_category: int = 50,
         updated_urls: Optional[set[str]] = None,
         other_updates: Optional[dict[str, int]] = None,
+        health_report=None,
     ) -> tuple[str, str, str]:
         """Format update notification message
 
@@ -301,12 +337,14 @@ class Notifier:
             other_updates: Optional mapping of category name to the number of new
                 documents detected outside --notify-categories. Rendered as one
                 summary line so a "0 条" heartbeat still proves the job ran.
+            health_report: Optional CrawlHealthReport-like object or dict.
 
         Returns:
             (title, plain text content, HTML content)
         """
         updated_urls = updated_urls or set()
         other_updates = other_updates or {}
+        health_errors, health_warnings = _extract_health_issues(health_report)
         total = sum(len(docs) for docs in documents_by_category.values())
         updated_total = sum(
             1 for docs in documents_by_category.values() for doc in docs
@@ -316,7 +354,12 @@ class Notifier:
         timestamp = datetime.now(beijing_tz)
 
         # Title
-        title = f"📋 CAAC 文件更新通知 ({total} 条)"
+        if health_errors:
+            title = f"⚠️ [栏目采集异常] CAAC 文件更新通知 ({total} 条)"
+        elif health_warnings:
+            title = f"⚠️ [栏目结构预警] CAAC 文件更新通知 ({total} 条)"
+        else:
+            title = f"📋 CAAC 文件更新通知 ({total} 条)"
 
         # Truncate for display
         truncated = {}
@@ -333,6 +376,18 @@ class Notifier:
             ),
             "",
         ]
+        if health_errors:
+            lines.append("【栏目采集异常提醒】")
+            for issue in health_errors:
+                lines.append(f"  • {issue['summary'] or issue['detail'] or issue['code']}")
+            lines.append("其余正常分类文件采集与推送不受影响。")
+            lines.append("")
+        if health_warnings:
+            lines.append("【栏目结构预警】")
+            for issue in health_warnings:
+                lines.append(f"  • {issue['summary'] or issue['detail'] or issue['code']}")
+            lines.append("当前采集暂未中断，请留意官网栏目变动。")
+            lines.append("")
         other_total = sum(other_updates.values())
         if other_total:
             breakdown = "、".join(
@@ -376,6 +431,7 @@ class Notifier:
             documents_by_category,
             updated_urls=updated_urls,
             other_updates=other_updates,
+            health_report=health_report,
         )
 
         return title, text_content, html_content
@@ -387,6 +443,7 @@ class Notifier:
         full_counts: Optional[dict] = None,
         updated_urls: Optional[set[str]] = None,
         other_updates: Optional[dict[str, int]] = None,
+        health_report=None,
     ) -> str:
         """Generate HTML email content - Apple style clean design
 
@@ -396,14 +453,20 @@ class Notifier:
             full_counts: Original full dict for accurate counts (optional)
             updated_urls: URLs of documents whose metadata changed (marked "更新")
             other_updates: New documents outside --notify-categories (summary only)
+            health_report: Optional CrawlHealthReport-like object or dict
         """
         updated_urls = updated_urls or set()
         other_updates = other_updates or {}
+        health_errors, health_warnings = _extract_health_issues(health_report)
         if full_counts is None:
             full_counts = documents_by_category
         total = sum(len(docs) for docs in full_counts.values())
         
-        if total > 0:
+        if health_errors:
+            status_icon = "!"
+            status_bg = "#FF3B30"
+            status_text = "检测完成（部分栏目异常）" if total > 0 else "部分栏目采集异常"
+        elif total > 0:
             status_icon = "✓"
             status_bg = "#34C759"
             status_text = "检测完成"
@@ -557,6 +620,32 @@ class Notifier:
                 <div style="font-size: 11px; color: #86868B; margin-top: 2px;">{cat_name}</div>
             </div>'''
         
+        health_alert_html = ""
+        if health_errors:
+            items_html = "".join(
+                f'<li style="margin: 4px 0;">{html.escape(issue["summary"] or issue["detail"] or issue["code"])}</li>'
+                for issue in health_errors
+            )
+            health_alert_html += f'''
+    <!-- Core category crawl error alert -->
+    <div style="background: #FFF2F2; border: 1px solid #FFCCC7; color: #CF1322; border-radius: 12px; padding: 14px 18px; margin-bottom: 12px;">
+        <div style="font-size: 14px; font-weight: 600; margin-bottom: 6px;">【栏目采集异常提醒】</div>
+        <ul style="margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.5;">{items_html}</ul>
+        <div style="font-size: 12px; margin-top: 8px;">其余正常分类文件采集与推送不受影响。</div>
+    </div>'''
+        if health_warnings:
+            items_html = "".join(
+                f'<li style="margin: 4px 0;">{html.escape(issue["summary"] or issue["detail"] or issue["code"])}</li>'
+                for issue in health_warnings
+            )
+            health_alert_html += f'''
+    <!-- Core category structure warning -->
+    <div style="background: #FFFBE6; border: 1px solid #FFE58F; color: #AD6800; border-radius: 12px; padding: 14px 18px; margin-bottom: 12px;">
+        <div style="font-size: 14px; font-weight: 600; margin-bottom: 6px;">【栏目结构预警】</div>
+        <ul style="margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.5;">{items_html}</ul>
+        <div style="font-size: 12px; margin-top: 8px;">当前采集暂未中断，请留意官网栏目变动。</div>
+    </div>'''
+
         # Summary card for new documents outside --notify-categories. This keeps
         # the "0 条" heartbeat informative without listing unrelated documents.
         other_updates_html = ""
@@ -600,6 +689,8 @@ class Notifier:
         </div>
     </div>
 
+    {health_alert_html}
+
     {other_updates_html}
 
     {category_cards}
@@ -614,3 +705,118 @@ class Notifier:
 </html>'''
 
         return html_doc
+
+    def format_admin_alert_email(self, health_report) -> tuple[str, str, str]:
+        """Format technical alert email for administrator recipients."""
+        errors, warnings = _extract_health_issues(health_report)
+        checked_at = str(_get_health_field(health_report, "checked_at", "") or "").strip()
+        if not checked_at and callable(getattr(health_report, "to_dict", None)):
+            try:
+                serialized = health_report.to_dict()
+                if isinstance(serialized, dict):
+                    checked_at = str(serialized.get("checked_at", "") or "").strip()
+            except Exception:
+                checked_at = ""
+        if not checked_at:
+            beijing_tz = timezone(timedelta(hours=8))
+            checked_at = datetime.now(beijing_tz).isoformat(timespec="seconds")
+        checked_categories_raw = _get_health_field(health_report, "checked_categories", [])
+        checked_categories = (
+            ", ".join(str(item) for item in checked_categories_raw)
+            if isinstance(checked_categories_raw, (list, tuple))
+            else ""
+        )
+        page_id_used = str(_get_health_field(health_report, "page_id_used", "") or "")
+        page_id_refreshed = bool(_get_health_field(health_report, "page_id_refreshed", False))
+
+        if errors:
+            title = f"🚨 [CAAC 技术告警] 核心栏目采集异常 ({len(errors)} 异常 / {len(warnings)} 预警)"
+            banner_bg = "#FFF2F2"
+            banner_border = "#FFCCC7"
+            banner_color = "#CF1322"
+            heading = "CAAC 核心栏目采集技术告警"
+        else:
+            title = f"⚠️ [CAAC 技术预警] 核心栏目结构变动 ({len(warnings)} 预警)"
+            banner_bg = "#FFFBE6"
+            banner_border = "#FFE58F"
+            banner_color = "#AD6800"
+            heading = "CAAC 核心栏目结构技术预警"
+
+        all_issues = [*errors, *warnings]
+        issue_lines = []
+        issue_rows_html = []
+        for issue in all_issues:
+            category = " ".join(
+                part for part in (issue["category_id"], issue["category_name"]) if part
+            ) or "-"
+            line = (
+                f"[{issue['severity']}] {issue['code']} | {category} | "
+                f"{issue['summary']} | {issue['detail']}"
+            )
+            issue_lines.append(line)
+            row_color = "#CF1322" if issue["severity"] == "error" else "#AD6800"
+            issue_rows_html.append(
+                f'<li style="margin: 6px 0; color: {row_color}; word-break: break-all;">'
+                f"{html.escape(line)}</li>"
+            )
+
+        text_lines = [
+            heading,
+            f"checked_at: {checked_at}",
+            f"checked_categories: {checked_categories}",
+            f"page_id_used: {page_id_used}",
+            f"page_id_refreshed: {page_id_refreshed}",
+            "",
+            "issues:",
+            *(f"  - {line}" for line in issue_lines),
+        ]
+        text_content = "\n".join(text_lines)
+
+        issues_html = "".join(issue_rows_html)
+        html_content = f'''<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="margin: 0; padding: 24px 16px; background-color: #F5F5F7; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;">
+<div style="max-width: 680px; margin: 0 auto; background: #FFFFFF; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.05);">
+    <div style="background: {banner_bg}; border: 1px solid {banner_border}; color: {banner_color}; border-radius: 8px; padding: 12px 16px; margin-bottom: 16px;">
+        <h1 style="margin: 0; font-size: 18px; font-weight: 600;">{html.escape(heading)}</h1>
+    </div>
+    <table style="width: 100%; border-collapse: collapse; font-size: 13px; color: #1D1D1F; margin-bottom: 16px;">
+        <tr><td style="padding: 6px 8px; font-weight: 600; width: 170px;">checked_at</td><td style="padding: 6px 8px;">{html.escape(checked_at)}</td></tr>
+        <tr><td style="padding: 6px 8px; font-weight: 600;">checked_categories</td><td style="padding: 6px 8px;">{html.escape(checked_categories)}</td></tr>
+        <tr><td style="padding: 6px 8px; font-weight: 600;">page_id_used</td><td style="padding: 6px 8px;">{html.escape(page_id_used)}</td></tr>
+        <tr><td style="padding: 6px 8px; font-weight: 600;">page_id_refreshed</td><td style="padding: 6px 8px;">{html.escape(str(page_id_refreshed))}</td></tr>
+    </table>
+    <div style="font-size: 14px; font-weight: 600; color: #1D1D1F; margin-bottom: 8px;">异常与预警明细</div>
+    <ul style="margin: 0; padding-left: 18px; font-size: 12px; line-height: 1.6; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;">{issues_html}</ul>
+</div>
+</body>
+</html>'''
+
+        return title, text_content, html_content
+
+    def send_admin_alert(self, health_report) -> bool:
+        """Send a technical alert email to ALERT_EMAIL_TO when configured."""
+        if not self.alert_email_to or not self.alert_email_to.strip():
+            return False
+        recipients = [addr.strip() for addr in self.alert_email_to.split(",") if addr.strip()]
+        if not recipients:
+            return False
+        if not self.email_user or not self.email_pass:
+            return False
+
+        errors, warnings = _extract_health_issues(health_report)
+        if not errors and not warnings:
+            return False
+
+        try:
+            title, _, html_content = self.format_admin_alert_email(health_report)
+            self._send_email(title, html_content, "html", to_addrs=self.alert_email_to)
+            logger.success(f"[AdminAlert] Push succeeded -> {', '.join(recipients)}")
+            return True
+        except Exception as e:
+            logger.error(f"[AdminAlert] Push failed: {e}")
+            return False

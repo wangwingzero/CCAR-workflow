@@ -7,12 +7,14 @@ from unittest import mock
 
 from src import main as src_main
 from src.crawler import Document
+from src.jpaas_api import CrawlHealthReport, HealthIssue
 from src.main import (
     MAX_DOWNLOAD_ATTEMPTS,
     _carry_over_known_metadata,
     _collect_metadata_repair_targets,
     _filter_documents_by_category,
     _find_missing_r2_urls,
+    _has_health_issues,
     _load_download_retries,
     _parse_category_filter,
     _retry_documents_by_category,
@@ -21,6 +23,7 @@ from src.main import (
     _select_metadata_backfilled_documents,
     _select_notify_attachments,
     _update_download_retries,
+    _write_health_report,
 )
 from src.storage import ChangeResult, StorageState
 
@@ -850,6 +853,344 @@ class ManifestAndR2JsonUploadTests(unittest.TestCase):
             self.assertIsNone(sent)
             self.assertFalse((js_dir / "manifest.json").exists())
             self.assertEqual([], upload_calls)
+
+
+class _HealthReportStub:
+    def __init__(self, errors=None, warnings=None):
+        self.checked_at = "2026-12-30T10:00:00+08:00"
+        self.checked_categories = ["13", "14", "15"]
+        self.page_id_used = "DOezZMFu10VTHYdG98M94"
+        self.page_id_refreshed = False
+        self.errors = list(errors or [])
+        self.warnings = list(warnings or [])
+        self.has_errors = bool(self.errors)
+        self.has_warnings = bool(self.warnings)
+        self.has_issues = self.has_errors or self.has_warnings
+
+    def to_dict(self):
+        return {
+            "checked_at": self.checked_at,
+            "checked_categories": self.checked_categories,
+            "page_id_used": self.page_id_used,
+            "page_id_refreshed": self.page_id_refreshed,
+            "has_errors": self.has_errors,
+            "has_warnings": self.has_warnings,
+            "has_issues": self.has_issues,
+            "errors": self.errors,
+            "warnings": self.warnings,
+        }
+
+
+class _HealthFakeNotifier:
+    def __init__(self, fail_send=False):
+        self.sent = None
+        self.admin_alerts = []
+        self.fail_send = fail_send
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *args):
+        return False
+
+    def format_update_message(
+        self, docs_by_category, updated_urls=None, other_updates=None, health_report=None
+    ):
+        self.sent = {
+            "categories": sorted(docs_by_category),
+            "health_report": health_report,
+        }
+        return ("title", "text", "html")
+
+    def send_all(self, title, text, html, attachments=None):
+        if self.fail_send:
+            raise RuntimeError("notify down")
+        return {"Email": True}
+
+    def send_admin_alert(self, health_report):
+        self.admin_alerts.append(health_report)
+        return True
+
+
+class HealthReportFlowTests(unittest.TestCase):
+    def _error_report(self):
+        return _HealthReportStub(
+            errors=[
+                {
+                    "severity": "error",
+                    "code": "empty_page",
+                    "category_id": "13",
+                    "category_name": "民航规章",
+                    "summary": "民航规章第1页为空",
+                    "detail": "raw_count=0",
+                }
+            ]
+        )
+
+    def _warning_report(self):
+        return _HealthReportStub(
+            warnings=[
+                {
+                    "severity": "warning",
+                    "code": "page_id_drift",
+                    "category_id": "14",
+                    "category_name": "规范性文件",
+                    "summary": "pageId 漂移",
+                    "detail": "old->new",
+                }
+            ]
+        )
+
+    def test_notify_zero_with_zero_new_still_sends_alert_and_writes_report(self):
+        for report in (self._error_report(), self._warning_report()):
+            with tempfile.TemporaryDirectory() as tmp:
+                tmp_path = Path(tmp)
+                report_path = tmp_path / "health.json"
+                storage = _FakeStorage("data/regulations.json", stored_categories=("14",))
+                crawler = _FakeCrawler(storage)
+                crawler.fetch_all_categories = lambda category_ids, perpage: {
+                    "14": [make_doc("https://example.test/14/known", "14")]
+                }
+                crawler.last_health_report = report
+                notifier = _HealthFakeNotifier()
+
+                with mock.patch.object(src_main, "JS_DIR", tmp_path / "JS"), \
+                     mock.patch.object(src_main, "Storage", return_value=storage), \
+                     mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                     mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                     mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                     mock.patch(
+                         "sys.argv",
+                         [
+                             "main",
+                             "--notify",
+                             "0",
+                             "--no-download",
+                             "--health-report",
+                             str(report_path),
+                         ],
+                     ), \
+                     mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                    exit_code = src_main.main()
+
+                self.assertEqual(0, exit_code)
+                self.assertIsNotNone(notifier.sent)
+                self.assertIs(report, notifier.sent["health_report"])
+                self.assertEqual([report], notifier.admin_alerts)
+                self.assertIsNotNone(storage.updated_state)
+                self.assertTrue(report_path.is_file())
+                written = json.loads(report_path.read_text(encoding="utf-8"))
+                self.assertEqual(report.has_errors, written["has_errors"])
+                self.assertEqual(report.has_warnings, written["has_warnings"])
+
+    def test_zero_docs_with_health_issues_writes_report_alerts_and_returns_one(self):
+        for fail_send in (False, True):
+            with tempfile.TemporaryDirectory() as tmp:
+                tmp_path = Path(tmp)
+                report_path = tmp_path / "health.json"
+                storage = _FakeStorage("data/regulations.json", stored_categories=("13",))
+                crawler = _FakeCrawler(storage)
+                crawler.fetch_all_categories = lambda category_ids, perpage: {}
+                report = self._error_report()
+                crawler.last_health_report = report
+                notifier = _HealthFakeNotifier(fail_send=fail_send)
+
+                with mock.patch.object(src_main, "JS_DIR", tmp_path / "JS"), \
+                     mock.patch.object(src_main, "Storage", return_value=storage), \
+                     mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                     mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                     mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                     mock.patch(
+                         "sys.argv",
+                         [
+                             "main",
+                             "--notify",
+                             "0",
+                             "--no-download",
+                             "--health-report",
+                             str(report_path),
+                         ],
+                     ), \
+                     mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                    exit_code = src_main.main()
+
+                self.assertEqual(1, exit_code)
+                self.assertTrue(report_path.is_file())
+                self.assertIsNotNone(notifier.sent)
+                self.assertIs(report, notifier.sent["health_report"])
+                self.assertEqual([report], notifier.admin_alerts)
+                self.assertIsNone(storage.updated_state)
+
+    def test_zero_docs_report_write_failure_still_sends_both_alerts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            storage = _FakeStorage("data/regulations.json", stored_categories=("13",))
+            crawler = _FakeCrawler(storage)
+            crawler.fetch_all_categories = lambda category_ids, perpage: {}
+            report = self._error_report()
+            crawler.last_health_report = report
+            notifier = _HealthFakeNotifier()
+
+            with mock.patch.object(src_main, "JS_DIR", tmp_path / "JS"), \
+                 mock.patch.object(src_main, "Storage", return_value=storage), \
+                 mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                 mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                 mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                 mock.patch.object(src_main, "_write_health_report", side_effect=OSError("disk full")), \
+                 mock.patch("sys.argv", ["main", "--notify", "0", "--no-download", "--health-report", str(tmp_path / "h.json")]), \
+                 mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                exit_code = src_main.main()
+
+            self.assertEqual(1, exit_code)
+            self.assertIsNotNone(notifier.sent)
+            self.assertEqual([report], notifier.admin_alerts)
+
+    def test_zero_docs_skips_alerts_on_dry_run_or_no_notify(self):
+        for flag in ("--dry-run", "--no-notify"):
+            with tempfile.TemporaryDirectory() as tmp:
+                tmp_path = Path(tmp)
+                report_path = tmp_path / "health.json"
+                storage = _FakeStorage("data/regulations.json", stored_categories=("13",))
+                crawler = _FakeCrawler(storage)
+                crawler.fetch_all_categories = lambda category_ids, perpage: {}
+                crawler.last_health_report = self._error_report()
+                notifier = _HealthFakeNotifier()
+
+                with mock.patch.object(src_main, "JS_DIR", tmp_path / "JS"), \
+                     mock.patch.object(src_main, "Storage", return_value=storage), \
+                     mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                     mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                     mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                     mock.patch("sys.argv", ["main", flag, "--no-download", "--health-report", str(report_path)]), \
+                     mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                    exit_code = src_main.main()
+
+                self.assertEqual(1, exit_code)
+                self.assertTrue(report_path.is_file())
+                self.assertIsNone(notifier.sent)
+                self.assertEqual([], notifier.admin_alerts)
+
+    def test_has_health_issues_handles_magicmock_and_real_report_dict(self):
+        self.assertFalse(_has_health_issues(mock.MagicMock()))
+        clean_real = CrawlHealthReport(checked_categories=["13", "14", "15"])
+        self.assertFalse(_has_health_issues(clean_real))
+        self.assertFalse(_has_health_issues(clean_real.to_dict()))
+        warn_real = CrawlHealthReport(
+            checked_categories=["13"],
+            issues=[HealthIssue("warning", "page_id_drifted", "", "核心栏目", "漂移", "old->new")],
+        )
+        self.assertTrue(_has_health_issues(warn_real))
+        self.assertTrue(_has_health_issues(warn_real.to_dict()))
+
+    def test_cli_health_report_overrides_env_creates_parents_and_uses_lf(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            env_path = tmp_path / "env_report.json"
+            cli_path = tmp_path / "nested" / "dir" / "cli_report.json"
+            storage = _FakeStorage("data/regulations.json", stored_categories=("14",))
+            crawler = _FakeCrawler(storage)
+            crawler.fetch_all_categories = lambda category_ids, perpage: {
+                "14": [make_doc("https://example.test/14/known", "14")]
+            }
+            crawler.last_health_report = self._warning_report()
+            notifier = _HealthFakeNotifier()
+
+            with mock.patch.object(src_main, "JS_DIR", tmp_path / "JS"), \
+                 mock.patch.object(src_main, "Storage", return_value=storage), \
+                 mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                 mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                 mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                 mock.patch("sys.argv", ["main", "--notify", "0", "--no-download", "--health-report", str(cli_path)]), \
+                 mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": "", "HEALTH_REPORT_PATH": str(env_path)}):
+                exit_code = src_main.main()
+
+            self.assertEqual(0, exit_code)
+            self.assertFalse(env_path.exists())
+            self.assertTrue(cli_path.is_file())
+            self.assertNotIn(b"\r", cli_path.read_bytes())
+
+    def test_write_health_report_skips_blank_path_and_step7_write_failure_returns_zero(self):
+        _write_health_report("   ", self._error_report())
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            storage = _FakeStorage("data/regulations.json", stored_categories=("14",))
+            crawler = _FakeCrawler(storage)
+            crawler.fetch_all_categories = lambda category_ids, perpage: {
+                "14": [make_doc("https://example.test/14/known", "14")]
+            }
+            crawler.last_health_report = self._warning_report()
+            notifier = _HealthFakeNotifier()
+
+            with mock.patch.object(src_main, "JS_DIR", tmp_path / "JS"), \
+                 mock.patch.object(src_main, "Storage", return_value=storage), \
+                 mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                 mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                 mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                 mock.patch.object(src_main, "_write_health_report", side_effect=OSError("readonly")), \
+                 mock.patch("sys.argv", ["main", "--notify", "0", "--no-download", "--health-report", str(tmp_path / "h.json")]), \
+                 mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                self.assertEqual(0, src_main.main())
+
+    def test_repair_metadata_does_not_alert_or_write_health_report(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            report_path = tmp_path / "health.json"
+            storage = _FakeStorage("data/regulations.json", stored_categories=("13",))
+            crawler = _FakeCrawler(storage)
+            crawler.last_health_report = self._error_report()
+            notifier = _HealthFakeNotifier()
+
+            with mock.patch.object(src_main, "JS_DIR", tmp_path / "JS"), \
+                 mock.patch.object(src_main, "Storage", return_value=storage), \
+                 mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                 mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                 mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                 mock.patch.object(src_main, "_collect_metadata_repair_targets", return_value=({}, set())), \
+                 mock.patch("sys.argv", ["main", "--repair-metadata", "--health-report", str(report_path)]), \
+                 mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                exit_code = src_main.main()
+
+            self.assertEqual(0, exit_code)
+            self.assertFalse(report_path.exists())
+            self.assertIsNone(notifier.sent)
+            self.assertEqual([], notifier.admin_alerts)
+
+    def test_days_mode_with_zero_filtered_still_writes_health_report(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            report_path = tmp_path / "health.json"
+            storage = _FakeStorage("data/regulations.json", stored_categories=("14",))
+            crawler = _FakeCrawler(storage)
+            doc = make_doc("https://example.test/14/old", "14")
+            doc.publish_date = "2020-01-01"
+            crawler.fetch_all_categories = lambda category_ids, perpage: {"14": [doc]}
+            report = self._warning_report()
+            crawler.last_health_report = report
+            notifier = _HealthFakeNotifier()
+
+            with mock.patch.object(src_main, "JS_DIR", tmp_path / "JS"), \
+                 mock.patch.object(src_main, "Storage", return_value=storage), \
+                 mock.patch.object(src_main, "CaacCrawler", lambda: crawler), \
+                 mock.patch.object(src_main, "Notifier", lambda: notifier), \
+                 mock.patch.object(src_main, "R2Uploader", lambda: _FakeR2()), \
+                 mock.patch(
+                     "sys.argv",
+                     [
+                         "main",
+                         "--days",
+                         "3",
+                         "--no-download",
+                         "--health-report",
+                         str(report_path),
+                     ],
+                 ), \
+                 mock.patch.dict("os.environ", {"NOTIFY_CATEGORIES": ""}):
+                exit_code = src_main.main()
+
+            self.assertEqual(0, exit_code)
+            self.assertTrue(report_path.is_file())
+            written = json.loads(report_path.read_text(encoding="utf-8"))
+            self.assertTrue(written["has_warnings"])
 
 
 if __name__ == "__main__":

@@ -284,6 +284,37 @@ def _save_download_retries(path: str, records: dict[str, dict]) -> None:
     )
 
 
+def _has_health_issues(health_report) -> bool:
+    """Return True only when a health report explicitly records errors or warnings."""
+    if not health_report:
+        return False
+    if isinstance(health_report, dict):
+        has_flag = health_report.get("has_issues")
+        errors = health_report.get("errors")
+        warnings = health_report.get("warnings")
+    else:
+        has_flag = getattr(health_report, "has_issues", None)
+        errors = getattr(health_report, "errors", None)
+        warnings = getattr(health_report, "warnings", None)
+    if has_flag is True:
+        return True
+    if isinstance(errors, (list, tuple)) and errors:
+        return True
+    if isinstance(warnings, (list, tuple)) and warnings:
+        return True
+    return False
+
+
+def _write_health_report(path: str | None, health_report) -> None:
+    """Persist the core category health report JSON atomically when requested."""
+    clean_path = path.strip() if isinstance(path, str) else ""
+    if not clean_path or health_report is None:
+        return
+    payload = health_report.to_dict() if hasattr(health_report, "to_dict") else health_report
+    atomic_write_json(clean_path, payload)
+    logger.info(f"Health report written: {clean_path}")
+
+
 def _retry_documents_by_category(
     retries: dict[str, dict],
     all_documents: dict[str, list[Document]],
@@ -469,6 +500,13 @@ def parse_args() -> argparse.Namespace:
              "and re-read 文号/有效性 for rows missing them, re-syncing files under "
              "{文号}{标题}.pdf. Skips the crawl and never notifies.",
     )
+    parser.add_argument(
+        "--health-report",
+        type=str,
+        default=os.getenv("HEALTH_REPORT_PATH"),
+        metavar="PATH",
+        help="Write core category crawl health report JSON to PATH (used by CI checks).",
+    )
     return parser.parse_args()
 
 
@@ -564,6 +602,8 @@ def main() -> int:
         with CaacCrawler() as crawler, Notifier() as notifier, R2Uploader() as r2:
             # 1. Crawl document list from all categories
             stored_documents = storage.load().documents
+            health_report = None
+            has_health_issues = False
             if args.repair_metadata:
                 logger.info("Step 1/7: Repair-metadata mode, collecting damaged 13/14/15 rows (no crawl)...")
                 all_documents, attachment_only_urls = _collect_metadata_repair_targets(stored_documents)
@@ -581,10 +621,29 @@ def main() -> int:
             else:
                 logger.info("Step 1/7: Crawling document list...")
                 all_documents = crawler.fetch_all_categories(category_ids, args.perpage)
+                health_report = getattr(crawler, "last_health_report", None)
+                has_health_issues = _has_health_issues(health_report)
 
                 total_docs = sum(len(docs) for docs in all_documents.values())
                 if total_docs == 0:
                     logger.error("No documents fetched, may be blocked by anti-crawler")
+                    try:
+                        _write_health_report(args.health_report, health_report)
+                    except Exception as report_exc:
+                        logger.warning(f"Failed to write health report: {report_exc}")
+                    if not args.dry_run and not args.no_notify and has_health_issues:
+                        try:
+                            title, text_content, html_content = notifier.format_update_message(
+                                {}, health_report=health_report
+                            )
+                            notifier.send_all(title, text_content, html_content)
+                        except Exception as notify_exc:
+                            logger.warning(f"Failed to send zero-docs health alert: {notify_exc}")
+                        if hasattr(notifier, "send_admin_alert"):
+                            try:
+                                notifier.send_admin_alert(health_report)
+                            except Exception as admin_exc:
+                                logger.warning(f"Failed to send zero-docs admin alert: {admin_exc}")
                     return 1
 
                 logger.info(f"Fetch complete: {total_docs} documents from {len(all_documents)} categories")
@@ -655,6 +714,10 @@ def main() -> int:
                 total_filtered = sum(len(docs) for docs in filtered_documents.values())
                 if total_filtered == 0:
                     logger.info(f"No documents published in last {args.days} days")
+                    try:
+                        _write_health_report(args.health_report, health_report)
+                    except Exception as report_exc:
+                        logger.warning(f"Failed to write health report: {report_exc}")
                     return 0
                 
                 logger.info(f"Last {args.days} days: {total_filtered} documents")
@@ -1073,7 +1136,8 @@ def main() -> int:
                 notify_total = sum(len(docs) for docs in notify_target_documents.values())
                 # --notify 1 means a daily heartbeat email even with nothing new,
                 # including when the only changes were outside --notify-categories.
-                if args.notify == 0 and notify_total == 0:
+                # Health alerts always bypass --notify 0 so outages are never muted.
+                if args.notify == 0 and notify_total == 0 and not has_health_issues:
                     logger.info("Step 6/7: Skipping notifications (no new documents)")
                 else:
                     logger.info("Step 6/7: Sending notifications...")
@@ -1085,10 +1149,15 @@ def main() -> int:
                         cat_name = CATEGORIES.get(cat_id, f"未知分类({cat_id})")
                         docs_by_category[cat_name] = docs
 
+                    format_kwargs = {
+                        "updated_urls": updated_urls or None,
+                        "other_updates": other_updates or None,
+                    }
+                    if has_health_issues:
+                        format_kwargs["health_report"] = health_report
                     title, text_content, html_content = notifier.format_update_message(
                         docs_by_category,
-                        updated_urls=updated_urls or None,
-                        other_updates=other_updates or None,
+                        **format_kwargs,
                     )
 
                     notify_attachments = _select_notify_attachments(
@@ -1111,6 +1180,9 @@ def main() -> int:
 
                         if success_count == 0 and failed_count > 0:
                             logger.warning("All notification channels failed (non-fatal)")
+
+                    if has_health_issues and hasattr(notifier, "send_admin_alert"):
+                        notifier.send_admin_alert(health_report)
             else:
                 logger.info("Step 6/7: Skipping notifications")
 
@@ -1118,6 +1190,11 @@ def main() -> int:
             if not args.days and not args.backfill_r2 and not args.dry_run:
                 logger.info("Step 7/7: Updating state file...")
                 storage.update_state(all_documents)
+
+            try:
+                _write_health_report(args.health_report, health_report)
+            except Exception as report_exc:
+                logger.warning(f"Failed to write health report: {report_exc}")
             
             total_target = sum(len(docs) for docs in notify_target_documents.values())
             logger.info("=" * 50)
